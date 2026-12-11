@@ -2,6 +2,7 @@
 
 - `openai_compatible` — любая модель за OpenAI-совместимым API (routerai.ru, Qwen и т.п):
   адрес и ключ — из переменных окружения, имена которых заданы в конфиге;
+- `gigachat` — прямой доступ к GigaChat API Сбера (OAuth 2.0 по Basic-ключу из окружения);
 - `anthropic` — Claude через официальный SDK (ручной цикл, без beta-раннера);
 - `scripted` — детерминированный офлайн-провайдер для демо и тестов (ответы модели из JSON).
 
@@ -14,9 +15,15 @@ from __future__ import annotations
 
 import json
 import os
+import ssl
+import time
+import uuid
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Protocol
+
+import requests
+from requests.adapters import HTTPAdapter
 
 from .config import AgentConfig
 
@@ -176,6 +183,205 @@ class OpenAICompatLLM:
                 for call_id, text, is_error in results]
 
 
+class _SystemTLSAdapter(HTTPAdapter):
+    """TLS-адаптер на системном хранилище сертификатов (Russian Trusted Root CA в Windows)."""
+
+    def __init__(self, cafile: str | None = None, **kwargs: Any) -> None:
+        self._cafile = cafile
+        super().__init__(**kwargs)
+
+    def init_poolmanager(self, *args: Any, **kwargs: Any) -> Any:
+        ctx = ssl.create_default_context()
+        if self._cafile:
+            ctx.load_verify_locations(cafile=self._cafile)
+        kwargs["ssl_context"] = ctx
+        return super().init_poolmanager(*args, **kwargs)
+
+
+def make_gigachat_session() -> tuple[requests.Session, bool]:
+    """Создать HTTP-сессию для GigaChat с системной проверкой TLS (или по GIGACHAT_CA_BUNDLE)."""
+    if os.environ.get("GIGACHAT_VERIFY_SSL", "").strip().lower() in ("0", "false", "no"):
+        return requests.Session(), False
+    cafile = (os.environ.get("GIGACHAT_CA_BUNDLE") or os.environ.get("REQUESTS_CA_BUNDLE") or "").strip() or None
+    session = requests.Session()
+    session.mount("https://", _SystemTLSAdapter(cafile=cafile))
+    return session, True
+
+
+class GigaChatLLM:
+    """Прямой провайдер GigaChat API Сбера (OAuth 2.0 + chat/completions + functions)."""
+
+    def __init__(self, cfg: AgentConfig, session: Any = None, verify: bool | None = None) -> None:
+        self.cfg = cfg
+        self._creds = os.environ.get(cfg.credentials_env, "").strip()
+        if session is None and not self._creds:
+            raise ValueError(
+                f"задайте {cfg.credentials_env} (ключ авторизации GigaChat) в .env или окружении"
+            )
+        self._scope = os.environ.get(cfg.scope_env, "").strip() or cfg.gigachat_scope
+        if not cfg.oauth_url.startswith("https://") or not cfg.gigachat_api_url.startswith("https://"):
+            raise ValueError("oauth_url и gigachat_api_url должны начинаться с https://")
+        if session is None:
+            self.session, self._verify = make_gigachat_session()
+        else:
+            self.session = session
+            self._verify = True if verify is None else verify
+        self._token: str | None = None
+        self._token_expires_at: float = 0.0
+        self._seq: int = 0
+        self._call_names: dict[str, str] = {}
+
+    def _map_request_error(self, exc: Exception, stage: str) -> LLMError:
+        if isinstance(exc, requests.Timeout):
+            return LLMError("API не ответил вовремя" if stage == "chat" else "OAuth GigaChat не ответил вовремя")
+        if isinstance(exc, requests.exceptions.SSLError):
+            return LLMError(
+                "ошибка TLS при подключении к GigaChat: установите сертификат Russian Trusted Root CA "
+                "или задайте GIGACHAT_CA_BUNDLE"
+            )
+        if isinstance(exc, requests.ConnectionError):
+            return LLMError("нет сети до API")
+        return LLMError(f"ошибка сети GigaChat ({type(exc).__name__})")
+
+    def _get_token(self, *, force: bool = False) -> str:
+        if not force and self._token and time.time() < self._token_expires_at:
+            return self._token
+        try:
+            resp = self.session.post(
+                self.cfg.oauth_url,
+                headers={
+                    "Content-Type": "application/x-www-form-urlencoded",
+                    "Accept": "application/json",
+                    "RqUID": str(uuid.uuid4()),
+                    "Authorization": f"Basic {self._creds}",
+                },
+                data={"scope": self._scope},
+                timeout=self.cfg.request_timeout_s,
+                verify=self._verify,
+            )
+        except requests.RequestException as exc:
+            raise self._map_request_error(exc, "oauth") from exc
+        if resp.status_code in (401, 403):
+            raise LLMError(
+                f"нет доступа к GigaChat OAuth: проверьте {self.cfg.credentials_env} и {self.cfg.scope_env}"
+            )
+        if resp.status_code == 429:
+            raise LLMError("превышен лимит запросов API, повторите позже")
+        if resp.status_code >= 400:
+            raise LLMError(f"ошибка GigaChat OAuth {resp.status_code}: {resp.text[:300]}")
+        try:
+            data = resp.json()
+            token = data["access_token"]
+        except (ValueError, TypeError, KeyError) as exc:
+            raise LLMError("некорректный ответ GigaChat OAuth") from exc
+        if not isinstance(token, str) or not token:
+            raise LLMError("GigaChat OAuth вернул пустой access_token")
+        expires_at = data.get("expires_at")
+        if isinstance(expires_at, (int, float)) and expires_at > 0:
+            self._token_expires_at = float(expires_at) / 1000.0 - 60.0
+        else:
+            self._token_expires_at = time.time() + 1500.0
+        self._token = token
+        return token
+
+    def _post_chat(self, payload: dict[str, Any], token: str) -> Any:
+        url = f"{self.cfg.gigachat_api_url.rstrip('/')}/chat/completions"
+        try:
+            return self.session.post(
+                url,
+                headers={
+                    "Accept": "application/json",
+                    "Content-Type": "application/json",
+                    "Authorization": f"Bearer {token}",
+                },
+                json=payload,
+                timeout=self.cfg.request_timeout_s,
+                verify=self._verify,
+            )
+        except requests.RequestException as exc:
+            raise self._map_request_error(exc, "chat") from exc
+
+    def create(self, *, system: str, messages: list[dict], tools: list[dict]) -> LLMResponse:
+        gc_messages = ([{"role": "system", "content": system}] if system else []) + list(messages)
+        gc_functions = [
+            {"name": t["name"], "description": t["description"], "parameters": t["input_schema"]}
+            for t in tools
+        ]
+        payload: dict[str, Any] = {
+            "model": self.cfg.model,
+            "messages": gc_messages,
+            "max_tokens": self.cfg.max_tokens,
+        }
+        if gc_functions:
+            payload["functions"] = gc_functions
+            payload["function_call"] = "auto"
+
+        token = self._get_token()
+        resp = self._post_chat(payload, token)
+        if resp.status_code == 401:
+            token = self._get_token(force=True)
+            resp = self._post_chat(payload, token)
+        if resp.status_code in (401, 403):
+            raise LLMError(f"нет доступа к API GigaChat: проверьте {self.cfg.credentials_env}")
+        if resp.status_code == 429:
+            raise LLMError("превышен лимит запросов API, повторите позже")
+        if resp.status_code >= 400:
+            raise LLMError(f"ошибка API {resp.status_code}: {resp.text[:300]}")
+        try:
+            data = resp.json()
+        except ValueError as exc:
+            raise LLMError("некорректный JSON от API GigaChat") from exc
+        choices = data.get("choices") or []
+        if not choices:
+            raise LLMError("API вернул пустой ответ")
+        choice = choices[0]
+        msg = choice.get("message") or {}
+        text = msg.get("content") or ""
+        calls: list[ToolCall] = []
+        fc = msg.get("function_call")
+        if isinstance(fc, dict) and fc.get("name"):
+            name = str(fc["name"])
+            raw_args = fc.get("arguments", {})
+            if isinstance(raw_args, str):
+                try:
+                    args: Any = json.loads(raw_args or "{}")
+                except json.JSONDecodeError:
+                    args = raw_args
+            else:
+                args = raw_args
+            call_id = f"{name}_{self._seq}"
+            self._seq += 1
+            self._call_names[call_id] = name
+            calls.append(ToolCall(call_id, name, args))
+
+        assistant_msg: dict[str, Any] = {"role": "assistant", "content": text}
+        if isinstance(fc, dict):
+            assistant_msg["function_call"] = fc
+        if msg.get("functions_state_id"):
+            assistant_msg["functions_state_id"] = msg["functions_state_id"]
+        mapped = {"length": "max_tokens", "blacklist": "refusal"}.get(choice.get("finish_reason") or "", "end_turn")
+        return LLMResponse(assistant_msg, "tool_use" if calls else mapped, text, calls)
+
+    def assistant_message(self, response: LLMResponse) -> dict:
+        return response.content
+
+    def tool_messages(self, results: list[ToolResult]) -> list[dict]:
+        # GigaChat принимает в role="function" только валидный JSON-объект в строке content.
+        out: list[dict] = []
+        for call_id, text, is_error in results:
+            name = self._call_names.get(call_id, call_id)
+            if is_error:
+                content = json.dumps({"error": text}, ensure_ascii=False)
+            else:
+                try:
+                    parsed = json.loads(text)
+                    content = text if isinstance(parsed, dict) else json.dumps({"result": parsed}, ensure_ascii=False)
+                except json.JSONDecodeError:
+                    content = json.dumps({"result": text}, ensure_ascii=False)
+            out.append({"role": "function", "name": name, "content": content})
+        return out
+
+
 class ScriptedLLM(_ContentBlocksMixin):
     """Воспроизводит заранее записанные ответы модели: шаг за шагом, без сети."""
 
@@ -207,6 +413,8 @@ class ScriptedLLM(_ContentBlocksMixin):
 def make_llm(cfg: AgentConfig) -> LLM:
     if cfg.provider == "openai_compatible":
         return OpenAICompatLLM(cfg)
+    if cfg.provider == "gigachat":
+        return GigaChatLLM(cfg)
     if cfg.provider == "anthropic":
         return AnthropicLLM(cfg)
     if cfg.provider == "scripted":

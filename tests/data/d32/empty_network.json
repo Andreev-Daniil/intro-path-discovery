@@ -1,0 +1,38 @@
+{
+  "owner": {
+    "id": "me",
+    "first_name": "Alex",
+    "last_name": "Demo",
+    "profile_url": "",
+    "connected_on": null,
+    "affiliations": [
+      {
+        "kind": "position",
+        "name": "Northwind Capital",
+        "norm": "northwind capital",
+        "start": "2016-01-01",
+        "end": "2020-12-31",
+        "role": "Analyst"
+      },
+      {
+        "kind": "position",
+        "name": "Vector Institute",
+        "norm": "vector institute",
+        "start": "2021-01-01",
+        "end": null,
+        "role": "Research Engineer"
+      },
+      {
+        "kind": "education",
+        "name": "University of Toronto",
+        "norm": "university of toronto",
+        "start": "2010-01-01",
+        "end": "2014-12-31",
+        "role": "BSc"
+      }
+    ],
+    "works": [],
+    "interactions": []
+  },
+  "contacts": []
+}

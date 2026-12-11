@@ -1,9 +1,11 @@
-# Рабочий конфиг агента: модель за OpenAI-совместимым API (routerai.ru).
-# Ключ и адрес API здесь НЕ хранятся: в .env заданы переменные с именами из api_key_env / base_url_env.
-provider = "openai_compatible"
-model = "qwen/qwen3.8-27b"   # поменяйте модель здесь — код не меняется
-api_key_env = "API_KEY"      # имя переменной окружения с ключом
-base_url_env = "API_LINK"    # имя переменной окружения с адресом API
+# Рабочий конфиг агента: прямой доступ к GigaChat API Сбера.
+# Ключ авторизации здесь НЕ хранится: в .env заданы переменные с именами из credentials_env / scope_env.
+provider = "gigachat"
+model = "GigaChat-2-Max"     # поменяйте модель здесь — код не меняется
+credentials_env = "GIGACHAT_CREDENTIALS"  # имя переменной окружения с ключом авторизации
+scope_env = "GIGACHAT_SCOPE"              # имя переменной окружения со scope (GIGACHAT_API_PERS и т.п.)
+oauth_url = "https://ngw.devices.sberbank.ru:9443/api/v2/oauth"
+gigachat_api_url = "https://gigachat.devices.sberbank.ru/api/v1"
 
 max_tokens = 4000
 request_timeout_s = 120

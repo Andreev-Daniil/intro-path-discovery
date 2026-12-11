@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import os
+import uuid
 from pathlib import Path
 from typing import Any, Callable
 
@@ -96,14 +97,26 @@ def _default_get(url: str, headers: dict | None = None, timeout: float = 8.0) ->
     return response
 
 
-def check_online(env: dict | None = None, get: Callable[..., Any] = _default_get) -> list[dict]:
+def _default_gigachat_post(url: str, headers: dict, data: dict, timeout: float = 8.0) -> Any:
+    from .agent.llm import make_gigachat_session
+
+    session, verify = make_gigachat_session()
+    with session:
+        return session.post(url, headers=headers, data=data, timeout=timeout, verify=verify)
+
+
+def check_online(
+    env: dict | None = None,
+    get: Callable[..., Any] = _default_get,
+    *,
+    cfg: Any = None,
+    post: Callable[..., Any] | None = None,
+) -> list[dict]:
     """Доступность онлайн-сервисов. Значения ключей не возвращаются — только «задан / нет»."""
     env = os.environ if env is None else env
     from .agent.config import AgentConfig
 
-    cfg = AgentConfig()
-    key = (env.get(cfg.api_key_env) or "").strip()
-    link = (env.get(cfg.base_url_env) or "").strip().rstrip("/")
+    cfg = AgentConfig() if cfg is None else cfg
     sec_agent = (env.get("SEC_USER_AGENT") or "").strip()
     out: list[dict] = []
 
@@ -119,14 +132,46 @@ def check_online(env: dict | None = None, get: Callable[..., Any] = _default_get
             return False, f"доступ отклонён ({status}) — проверьте ключ"
         return (status < 500), f"ответ {status}"
 
-    if not key or not link:
-        add("Модель (OpenAI-совместимый API)", False,
-            f"не заданы {cfg.api_key_env} и/или {cfg.base_url_env} в .env")
-    elif not link.startswith("https://"):
-        add("Модель (OpenAI-совместимый API)", False, f"{cfg.base_url_env} должен начинаться с https://")
+    if cfg.provider == "gigachat":
+        creds = (env.get(cfg.credentials_env) or "").strip()
+        scope = (env.get(cfg.scope_env) or "").strip() or cfg.gigachat_scope
+        if not creds:
+            add("Модель (GigaChat API)", False, f"не задан {cfg.credentials_env} в .env")
+        elif not cfg.oauth_url.startswith("https://"):
+            add("Модель (GigaChat API)", False, "oauth_url должен начинаться с https://")
+        else:
+            sender = post or _default_gigachat_post
+            try:
+                resp = sender(
+                    cfg.oauth_url,
+                    headers={
+                        "Content-Type": "application/x-www-form-urlencoded",
+                        "Accept": "application/json",
+                        "RqUID": str(uuid.uuid4()),
+                        "Authorization": f"Basic {creds}",
+                    },
+                    data={"scope": scope},
+                    timeout=8.0,
+                )
+                status = resp.status_code
+                if status in (401, 403):
+                    ok, detail = False, f"доступ отклонён ({status}) — проверьте ключ"
+                else:
+                    ok, detail = (status < 500), f"ответ {status}"
+            except LIVE_ERRORS as exc:
+                ok, detail = False, f"нет связи: {type(exc).__name__}"
+            add("Модель (GigaChat API)", ok, f"ключ задан; {detail}")
     else:
-        ok, detail = probe(f"{link}/models", {"Authorization": f"Bearer {key}"})
-        add("Модель (OpenAI-совместимый API)", ok or "404" in detail, f"ключ и адрес заданы; {detail}")
+        key = (env.get(cfg.api_key_env) or "").strip()
+        link = (env.get(cfg.base_url_env) or "").strip().rstrip("/")
+        if not key or not link:
+            add("Модель (OpenAI-совместимый API)", False,
+                f"не заданы {cfg.api_key_env} и/или {cfg.base_url_env} в .env")
+        elif not link.startswith("https://"):
+            add("Модель (OpenAI-совместимый API)", False, f"{cfg.base_url_env} должен начинаться с https://")
+        else:
+            ok, detail = probe(f"{link}/models", {"Authorization": f"Bearer {key}"})
+            add("Модель (OpenAI-совместимый API)", ok or "404" in detail, f"ключ и адрес заданы; {detail}")
     if not sec_agent or "@" not in sec_agent:
         add("SEC EDGAR", False, "не задан SEC_USER_AGENT («Имя Фамилия email») в .env")
     else:

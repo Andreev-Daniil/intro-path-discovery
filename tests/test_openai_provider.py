@@ -4,6 +4,7 @@ from datetime import date
 from pathlib import Path
 from types import SimpleNamespace as NS
 
+import httpx
 import openai
 import pytest
 
@@ -86,14 +87,14 @@ def test_finish_reasons_are_mapped(tmp_path):
 
 
 def _status_error(cls, code):
-    return cls("boom", response=NS(status_code=code, headers={}, request=None), body=None)
+    return cls("boom", response=httpx.Response(code, request=httpx.Request("GET", "https://example.test")), body=None)
 
 
 @pytest.mark.parametrize("error,fragment", [
     (_status_error(openai.AuthenticationError, 401), "нет доступа"),
     (_status_error(openai.RateLimitError, 429), "лимит запросов"),
-    (openai.APITimeoutError(request=NS()), "не ответил вовремя"),
-    (openai.APIConnectionError(request=NS()), "нет сети"),
+    (openai.APITimeoutError(request=httpx.Request("GET", "https://example.test")), "не ответил вовремя"),
+    (openai.APIConnectionError(request=httpx.Request("GET", "https://example.test")), "нет сети"),
     (_status_error(openai.InternalServerError, 500), "ошибка API 500"),
 ])
 def test_api_failures_end_the_run_gracefully(tmp_path, error, fragment):

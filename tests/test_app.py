@@ -241,16 +241,15 @@ def test_agent_tab_online_mode_is_always_first_and_default():
     assert mode.value.startswith("Онлайн") and mode.options[0] == mode.value
     assert [o for o in mode.options if o.startswith("Офлайн")] == mode.options[2:]
     # без ключа интерфейс прямо говорит, что нужно настроить для онлайн-режима (значения ключей не показываются)
-    assert any("Онлайн-режим не настроен" in w.value and "API_KEY" in w.value for w in at.warning)
+    assert any("Онлайн-режим не настроен" in w.value and "GIGACHAT_CREDENTIALS" in w.value for w in at.warning)
 
 
 def test_agent_tab_live_mode_without_key_shows_the_problem(monkeypatch, tmp_path):
-    monkeypatch.delenv("API_KEY", raising=False)
-    monkeypatch.delenv("API_LINK", raising=False)
+    monkeypatch.delenv("GIGACHAT_CREDENTIALS", raising=False)
     at, runner = _agent_flow(monkeypatch, tmp_path, "Онлайн: живая модель (config/agent.toml)")
     runner.join(10)
     at.run()
-    assert not at.exception and any("API_KEY" in e.value for e in at.error)
+    assert not at.exception and any("GIGACHAT_CREDENTIALS" in e.value for e in at.error)
 
 
 def test_overview_lists_ready_scenarios():

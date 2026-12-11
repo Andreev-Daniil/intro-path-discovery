@@ -1,9 +1,11 @@
-# Живое демо: настоящая модель + инструменты, но первый вызов enrich_target падает по таймауту
+# Живое демо: настоящая модель (GigaChat) + инструменты, но первый вызов enrich_target падает по таймауту
 # (имитация сбоя SEC). Агент должен сам повторить вызов и продолжить.
-provider = "openai_compatible"
-model = "qwen/qwen3.8-27b"
-api_key_env = "API_KEY"
-base_url_env = "API_LINK"
+provider = "gigachat"
+model = "GigaChat-2-Max"
+credentials_env = "GIGACHAT_CREDENTIALS"
+scope_env = "GIGACHAT_SCOPE"
+oauth_url = "https://ngw.devices.sberbank.ru:9443/api/v2/oauth"
+gigachat_api_url = "https://gigachat.devices.sberbank.ru/api/v1"
 
 max_tokens = 4000
 max_steps = 8

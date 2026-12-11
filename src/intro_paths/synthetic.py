@@ -376,6 +376,7 @@ def _write_export_zip(export: Path, zip_path: Path) -> None:
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_STORED) as zf:
         for path in sorted(export.glob("*.csv")):
             info = zipfile.ZipInfo(f"Basic_LinkedInDataExport/{path.name}", date_time=(2026, 11, 15, 0, 0, 0))
+            info.create_system = 0  # Fixed ZIP metadata across Windows/macOS/Linux.
             info.compress_type = zipfile.ZIP_STORED
             info.external_attr = 0o644 << 16
             zf.writestr(info, path.read_bytes())

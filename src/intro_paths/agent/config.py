@@ -10,7 +10,7 @@ import tomllib
 from dataclasses import dataclass, fields
 from pathlib import Path
 
-PROVIDERS = ("openai_compatible", "anthropic", "scripted")
+PROVIDERS = ("openai_compatible", "anthropic", "gigachat", "scripted")
 ENRICHMENT = ("snapshot", "live")
 EFFORTS = ("low", "medium", "high", "xhigh", "max")
 
@@ -18,9 +18,14 @@ EFFORTS = ("low", "medium", "high", "xhigh", "max")
 @dataclass(frozen=True)
 class AgentConfig:
     provider: str = "openai_compatible"
-    model: str = "qwen/qwen3.8-27b"
+    model: str = "sber/gigachat-4"
     api_key_env: str = "API_KEY"  # ИМЯ переменной окружения с ключом (сам ключ в конфиг не пишем)
     base_url_env: str = "API_LINK"  # имя переменной с адресом API, например https://routerai.ru/api/v1
+    credentials_env: str = "GIGACHAT_CREDENTIALS"  # имя переменной с Basic-ключом GigaChat
+    scope_env: str = "GIGACHAT_SCOPE"  # имя переменной со scope (GIGACHAT_API_PERS и т.п.)
+    gigachat_scope: str = "GIGACHAT_API_PERS"
+    oauth_url: str = "https://ngw.devices.sberbank.ru:9443/api/v2/oauth"
+    gigachat_api_url: str = "https://gigachat.devices.sberbank.ru/api/v1"
     effort: str = "medium"
     fallbacks: bool = True  # серверный запасной маршрут при отказе классификатора безопасности
     max_tokens: int = 16000
@@ -52,6 +57,9 @@ class AgentConfig:
             raise ValueError("result_max_chars слишком мал (минимум 200)")
         if self.provider == "scripted" and not self.script:
             raise ValueError("для provider = scripted нужен путь script")
+        if self.provider == "gigachat":
+            if not self.oauth_url.startswith("https://") or not self.gigachat_api_url.startswith("https://"):
+                raise ValueError("oauth_url и gigachat_api_url должны начинаться с https://")
         return self
 
 
