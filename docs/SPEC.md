@@ -109,11 +109,11 @@
 
 ## Конфиг
 
-`config/agent.toml`: `provider`, `model`, `api_key_env`, `base_url_env`, `max_steps`, `tool_timeout_s`,
-`result_max_chars`, `max_intro_requests`, пути к данным, режим обогащения. Ни ключа, ни адреса API в конфиге
-нет — только **имена** переменных окружения (`API_KEY`, `API_LINK` в `.env`).
+`config/agent.toml`: `provider`, `model`, `credentials_env`, `scope_env`, `api_key_env`, `base_url_env`, `max_steps`,
+`tool_timeout_s`, `result_max_chars`, `max_intro_requests`, пути к данным, режим обогащения. Ни ключа, ни адреса API
+в конфиге нет — только **имена** переменных окружения (`GIGACHAT_CREDENTIALS`, `GIGACHAT_SCOPE`, `API_KEY`, `API_LINK` в `.env`).
 
-Провайдеры: `openai_compatible` (по умолчанию `qwen/qwen3.8-27b` через routerai.ru), `anthropic`
+Провайдеры: `gigachat` (по умолчанию `GigaChat-2-Max` через прямой API Сбера), `openai_compatible`, `anthropic`
 (`config/agent.anthropic.toml`), `scripted` (офлайн-демо и тесты). Смена модели или провайдера — правка
 конфига без изменения кода.
 

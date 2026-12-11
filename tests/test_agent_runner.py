@@ -64,12 +64,11 @@ def test_answer_without_a_question_is_ignored(tmp_path):
 
 
 def test_config_problem_is_reported_not_swallowed(tmp_path, monkeypatch):
-    monkeypatch.delenv("API_KEY", raising=False)
-    monkeypatch.delenv("API_LINK", raising=False)
+    monkeypatch.delenv("GIGACHAT_CREDENTIALS", raising=False)
     runner = AgentRunner(cfg_for("agent", tmp_path), "привет", NET, TODAY).start()
     runner.join(10)
-    assert runner.result is None and "API_KEY" in runner.error
-    assert any(e.kind == "error" and "API_KEY" in e.text for e in runner.snapshot())
+    assert runner.result is None and "GIGACHAT_CREDENTIALS" in runner.error
+    assert any(e.kind == "error" and "GIGACHAT_CREDENTIALS" in e.text for e in runner.snapshot())
 
 
 def test_runner_with_injected_llm_and_timeout_recovery(tmp_path):

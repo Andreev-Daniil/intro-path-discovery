@@ -184,3 +184,29 @@ def test_status_explains_what_is_missing_or_broken():
     assert "доступ отклонён" in bad[0]["detail"] and not bad[0]["ok"]
     insecure = check_online({"API_KEY": "k", "API_LINK": "http://r.example"}, make_get({"openalex": 200, "crossref": 200}))
     assert "https://" in insecure[0]["detail"]
+
+
+def test_status_reports_gigachat_without_leaking_secrets():
+    from intro_paths.agent.config import AgentConfig
+
+    cfg = AgentConfig(provider="gigachat", model="GigaChat-2-Max")
+    get = make_get({"sec.gov": 200, "openalex": 200, "crossref": 200})
+    missing = check_online({}, get, cfg=cfg)
+    assert missing[0]["name"] == "Модель (GigaChat API)" and not missing[0]["ok"]
+    assert "GIGACHAT_CREDENTIALS" in missing[0]["detail"]
+
+    seen = []
+
+    def fake_post(url, headers=None, data=None, timeout=8.0):
+        seen.append((url, headers, data))
+        return NS(status_code=200)
+
+    env = {"GIGACHAT_CREDENTIALS": "super-secret-b64", "GIGACHAT_SCOPE": "GIGACHAT_API_PERS",
+           "SEC_USER_AGENT": "Jane Doe jane@example.com"}
+    ok_items = check_online(env, get, cfg=cfg, post=fake_post)
+    assert ok_items[0]["ok"] and "super-secret-b64" not in json.dumps(ok_items)
+    assert seen[0][0] == cfg.oauth_url and seen[0][1]["Authorization"] == "Basic super-secret-b64"
+    assert seen[0][2] == {"scope": "GIGACHAT_API_PERS"}
+
+    bad_items = check_online(env, get, cfg=cfg, post=lambda *a, **kw: NS(status_code=401))
+    assert not bad_items[0]["ok"] and "доступ отклонён" in bad_items[0]["detail"]

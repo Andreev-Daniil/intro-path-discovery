@@ -275,8 +275,8 @@ def test_intro_requests_are_capped_per_session(tmp_path):
 
 def test_provider_and_model_come_from_config():
     cfg = load_config(ROOT / "config/agent.toml")
-    assert (cfg.provider, cfg.model) == ("openai_compatible", "qwen/qwen3.8-27b")
-    assert (cfg.api_key_env, cfg.base_url_env) == ("API_KEY", "API_LINK")  # имена переменных, не значения
+    assert (cfg.provider, cfg.model) == ("gigachat", "GigaChat-2-Max")
+    assert (cfg.credentials_env, cfg.scope_env) == ("GIGACHAT_CREDENTIALS", "GIGACHAT_SCOPE")
     claude = load_config(ROOT / "config/agent.anthropic.toml")
     assert (claude.provider, claude.model) == ("anthropic", "claude-opus-5-5")
     assert load_config(ROOT / "config/agent.demo.toml").provider == "scripted"
@@ -323,7 +323,10 @@ def test_spec_mentions_defaults_that_exist_in_code():
 
 
 def test_no_secrets_in_repository_files():
-    secret = re.compile(r"sk-ant-[A-Za-z0-9_-]{10,}|ANTHROPIC_API_KEY\s*=\s*\S{10,}|li_at\s*=\s*\S{20,}|JSESSIONID\s*=\s*\"?ajax:\d{6,}")
+    secret = re.compile(
+        r"sk-ant-[A-Za-z0-9_-]{10,}|ANTHROPIC_API_KEY\s*=\s*\S{10,}|GIGACHAT_CREDENTIALS[ \t]*=[ \t]*\S{10,}"
+        r"|li_at\s*=\s*\S{20,}|JSESSIONID\s*=\s*\"?ajax:\d{6,}"
+    )
     scanned = 0
     for pattern in ("src/**/*.py", "tests/**/*.py", "config/*", "docs/*.md", "README.md", ".env.example",
                     "pyproject.toml", "scripts/*.py", "data/demo/**/*.json"):

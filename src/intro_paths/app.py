@@ -429,7 +429,7 @@ AGENT_MODES = {
     "Онлайн: живая модель (config/agent.toml)": (
         "agent.toml", "Кто из моих контактов может представить меня Contoso Labs? Подготовь запрос лучшему кандидату.",
         "Настоящая модель и онлайн-данные (SEC EDGAR / OpenAlex / Crossref; при сбое — офлайн-снимок). Платно; "
-        "результаты инструментов (имена контактов, сигналы) уходят провайдеру. Нужны `API_KEY` и `API_LINK` в `.env`."),
+        "результаты инструментов (имена контактов, сигналы) уходят провайдеру. Нужен `GIGACHAT_CREDENTIALS` в `.env`."),
     "Онлайн: живая модель + имитация сбоя SEC": (
         "agent.demo-live.toml", "Кто из моих контактов может представить меня Contoso Labs? Подготовь запрос лучшему кандидату.",
         "Настоящая модель (платно); первый вызов SEC падает по таймауту — смотрите, как агент выходит из ошибки."),
@@ -444,7 +444,19 @@ AGENT_MODES = {
 
 def online_ready() -> tuple[bool, str]:
     """Заданы ли ключ и адрес модели (значения не показываем)."""
-    cfg = AgentConfig()
+    cfg = load_config(ROOT / "config/agent.toml")
+    if cfg.provider == "gigachat":
+        has_creds = bool((os.environ.get(cfg.credentials_env) or "").strip())
+        if has_creds:
+            return True, "Онлайн-режим готов: ключ GigaChat задан."
+        return False, (
+            f"Онлайн-режим не настроен: задайте {cfg.credentials_env} в `.env` "
+            "(проверка — вкладка «Источники и приватность»)."
+        )
+    if cfg.provider == "anthropic":
+        if (os.environ.get("ANTHROPIC_API_KEY") or "").strip():
+            return True, "Онлайн-режим готов: ключ Anthropic задан."
+        return False, "Онлайн-режим не настроен: задайте ANTHROPIC_API_KEY в `.env`."
     has_key = bool((os.environ.get(cfg.api_key_env) or "").strip())
     has_link = bool((os.environ.get(cfg.base_url_env) or "").strip())
     if has_key and has_link:
@@ -581,7 +593,7 @@ def tab_sources(demo_key, network, target):
         st.warning(f"Сеть принудительно отключена переменной {OFFLINE_ENV}.")
     if st.button("Проверить соединение", key="check_online"):
         with st.spinner("Проверяю сервисы…"):
-            for item in check_online():
+            for item in check_online(cfg=load_config(ROOT / "config/agent.toml")):
                 (st.success if item["ok"] else st.error)(f"{item['name']}: {item['detail']}")
     if demo_key is not None:
         st.caption("Цель демо-набора запрашивается онлайн и кэшируется на час; при сбое подставляется снимок.")
