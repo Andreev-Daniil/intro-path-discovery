@@ -16,13 +16,13 @@ import random
 import re
 import zipfile
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from .models import Affiliation, Coauthor, Insider, Period, Target, Work
 from .names import is_same_person
 from .network import build_network
-from .normalize import normalize_org
+from .normalize import normalize_org, normalize_text
 from .store import load_target, save_network, save_target
 
 TODAY = date(2026, 11, 15)
@@ -382,7 +382,12 @@ def _write_export_zip(export: Path, zip_path: Path) -> None:
             zf.writestr(info, path.read_bytes())
 
 
-def generate(out_dir: Path, *, seed: int = 7, snapshots_dir: Path | None = None) -> dict:
+def generate(out_dir: Path, *, seed: int = 7, snapshots_dir: Path | None = None,
+             profile: str = "demo", contacts: int | None = None) -> dict:
+    if profile == "ru":
+        return _generate_ru(Path(out_dir), seed=seed, contacts=contacts or RU_CONTACTS)
+    if profile != "demo":
+        raise ValueError(f"неизвестный профиль генерации: {profile!r} (demo | ru)")
     out = Path(out_dir)
     snaps = Path(snapshots_dir) if snapshots_dir else out / "snapshots"
     apple, hinton = _snapshot(snaps / "apple_target.json"), _snapshot(snaps / "hinton_target.json")
@@ -476,3 +481,431 @@ def generate(out_dir: Path, *, seed: int = 7, snapshots_dir: Path | None = None)
     (out / "DISCLAIMER.md").write_text(DISCLAIMER, encoding="utf-8", newline="\n")
     return {"contacts": len(specs), "messages": len(messages), "invitations": len(invites),
             "scenarios": sorted({s.tag for s in specs})}
+
+
+# =========================================================================================
+# RU-профиль: русскоязычный синтетический набор + масштабирование.
+# Все люди и связи вымышлены; цели fictional=True (в онлайн-источниках их искать нельзя).
+# Детерминирован: один seed и contacts дают побайтово одинаковые файлы. Не требует снимков
+# SEC/OpenAlex — все цели вымышлены. Дефолтный набор проекта (data/ru).
+
+RU_TODAY = date(2026, 12, 1)
+RU_CONTACTS = 1500
+RU_OWNER = ("Алексей", "Демо")
+
+RU_DISCLAIMER = """# СИНТЕТИЧЕСКИЕ ДАННЫЕ (RU-профиль)
+
+Этот набор создан генератором `intro-paths synth --profile ru` для демонстрации, тестов
+и нагрузочных прогонов.
+
+- Все люди, связи, должности, места учёбы, сообщения и приглашения **вымышлены**.
+- Цели (Волга-Банк, ТехноСфера, Мария Соколова, Глобекс Корпорация) и их инсайдеры/работы
+  вымышлены полностью и помечены `fictional=True`: онлайн-источники (SEC EDGAR, OpenAlex)
+  к ним не обращаются.
+- Названия реальных компаний (Сбер, Яндекс, Газпром и т.п.) использованы только как
+  работодатели вымышленных людей и не утверждают фактов о реальных сотрудниках.
+- Ссылки на профили имеют вид `https://www.linkedin.com/in/ru-…` и не ведут на реальные профили.
+- Набор содержит намеренные edge-кейсы (тёзки, транслитерация, алиасы организаций,
+  холодные и устаревшие связи) — см. scenarios.json и тесты test_synthetic_ru.py.
+- Не публикуйте этот набор как реальную сеть знакомств.
+"""
+
+_TRANSLIT = {
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d", "е": "e", "ё": "e", "ж": "zh",
+    "з": "z", "и": "i", "й": "i", "к": "k", "л": "l", "м": "m", "н": "n", "о": "o",
+    "п": "p", "р": "r", "с": "s", "т": "t", "у": "u", "ф": "f", "х": "kh", "ц": "ts",
+    "ч": "ch", "ш": "sh", "щ": "shch", "ъ": "", "ы": "y", "ь": "", "э": "e", "ю": "iu", "я": "ia",
+}
+
+
+def _translit(text: str) -> str:
+    return "".join(_TRANSLIT.get(ch, ch) for ch in text.lower())
+
+
+def _ru_slug(first: str, last: str) -> str:
+    base = re.sub(r"[^a-z0-9]+", "-", f"{_translit(first)}-{_translit(last)}").strip("-")
+    return f"ru-{base}"
+
+
+RU_FIRST_M = ["Александр", "Дмитрий", "Максим", "Сергей", "Андрей", "Алексей", "Иван", "Михаил",
+              "Никита", "Артём", "Илья", "Кирилл", "Роман", "Виктор", "Павел", "Егор", "Тимур",
+              "Денис", "Антон", "Глеб", "Олег", "Владимир", "Константин", "Семён", "Леонид", "Пётр",
+              "Борис", "Вадим", "Георгий", "Захар", "Игнат", "Лев", "Марк", "Матвей", "Платон",
+              "Руслан", "Савелий", "Степан", "Фёдор", "Эдуард", "Юрий", "Ярослав"]
+RU_FIRST_F = ["Анна", "Мария", "Елена", "Ольга", "Наталья", "Ирина", "Екатерина", "Татьяна",
+              "Полина", "Алиса", "Дарья", "Ксения", "София", "Вера", "Людмила", "Галина",
+              "Марина", "Юлия", "Кристина", "Надежда", "Светлана", "Оксана", "Лариса", "Нина",
+              "Алёна", "Валерия", "Виктория", "Диана", "Ева", "Жанна", "Злата", "Инна", "Кира",
+              "Лидия", "Милана", "Регина", "Снежана", "Таисия", "Ульяна", "Элина"]
+RU_LAST_M = ["Соколов", "Петров", "Иванов", "Кузнецов", "Морозов", "Волков", "Орлов", "Лебедев",
+             "Козлов", "Новиков", "Смирнов", "Фёдоров", "Попов", "Егоров", "Николаев", "Степанов",
+             "Захаров", "Борисов", "Королёв", "Гусев", "Киселёв", "Максимов", "Поляков", "Сорокин",
+             "Виноградов", "Мельников", "Белов", "Комаров", "Овчинников", "Селезнёв", "Панов",
+             "Рыбаков", "Абрамов", "Воронов", "Мухин", "Беляев", "Тарасов", "Громов", "Филатов", "Давыдов",
+             "Богданов", "Воробьёв", "Гаврилов", "Денисов", "Ефимов", "Жуков", "Зайцев", "Игнатов",
+             "Калинин", "Лазарев", "Медведев", "Назаров", "Осипов", "Прохоров", "Родионов", "Савельев",
+             "Титов", "Уваров", "Фомин", "Хохлов", "Царёв", "Чернов", "Шестаков", "Щербаков", "Юдин", "Яковлев"]
+
+
+def _female_last(last: str) -> str:
+    if last.endswith("ский"):
+        return last[:-4] + "ская"
+    if last.endswith(("ов", "ев", "ин")):
+        return last + "а"
+    return last + "а"
+
+
+# Работодатели вымышленных людей: реальные бренды как фон + вымышленные компании сценариев.
+RU_EMPLOYERS = [
+    ("Сбер", 110), ("Яндекс", 95), ("Газпром", 70), ("VK", 55), ("Ozon", 55), ("МТС", 45),
+    ("Ростелеком", 35), ("Лукойл", 35), ("Тинькофф", 45), ("Wildberries", 45), ("Росатом", 25),
+    ("Сколтех", 20), ("Волга-Банк", 70), ("ТехноСфера", 60), ("Нева-Софт", 50),
+    ("Север-Логистика", 35), ("Гринвич-Медиа", 30), ("Проза-Пресс", 25), ("Лесной Банк", 40),
+    ("Онега-Ритейл", 30), ("Ладога-Телеком", 25),
+]
+RU_SCHOOLS = ["НИУ ВШЭ", "МГУ", "МФТИ", "СПбГУ", "ИТМО", "НГУ", "УрФУ", "КФУ",
+              "МГТУ им. Баумана", "РЭУ им. Плеханова"]
+
+# Дополнительные вузы и генератор вымышленных компаний: много НЕБОЛЬШИХ сообществ (≤25),
+# чтобы граф имел реалистичную кластеризацию и сообщества, а не звезду из гигантских хабов.
+RU_EXTRA_SCHOOLS = ["НИЯУ МИФИ", "МАИ", "МЭИ", "МИСиС", "РУДН", "Финансовый университет",
+                    "РАНХиГС", "Сеченовский университет", "МГЮА", "ГУУ", "МИРЭА",
+                    "Московский Политех", "Станкин", "МГСУ", "МАДИ", "Университет Иннополис",
+                    "ЮФУ", "ДВФУ", "СФУ", "БФУ", "ННГУ", "ЮУрГУ", "ТГУ", "ТПУ", "ОмГУ",
+                    "РГУ нефти и газа", "ВАВТ", "МГАВМиБ", "Казанский НИТУ", "УГАТУ"]
+RU_ORG_PREFIXES = ["Нева", "Онега", "Ладога", "Волга", "Север", "Гринвич", "Проза", "Лесной",
+                   "Балт", "Кама", "Вятка", "Дон", "Кубань", "Урал", "Сибирь", "Таврида",
+                   "Сокол", "Заря", "Импульс", "Квант", "Вектор", "Орион", "Титан", "Аргус",
+                   "Борей", "Гелиос", "Вега", "Альтаир", "Дельта", "Омега"]
+RU_ORG_SUFFIXES = ["Софт", "Ритейл", "Телеком", "Медиа", "Банк", "Консалтинг", "Логистика",
+                   "Энерго", "Строй", "Торг", "Пром", "Тех", "Лаб", "Групп", "Холдинг",
+                   "Сервис", "Системы", "Решения", "Капитал", "Инвест"]
+RU_SCENARIO_ORGS = ["Волга-Банк", "ТехноСфера", "Нева-Софт", "Север-Логистика", "Гринвич-Медиа",
+                    "Проза-Пресс", "Лесной Банк", "Онега-Ритейл", "Ладога-Телеком"]
+RU_REAL_BRANDS = ["Сбер", "Яндекс", "Газпром", "VK", "Ozon", "МТС", "Ростелеком", "Лукойл",
+                  "Тинькофф", "Wildberries", "Росатом", "Сколтех"]
+COMMUNITY_CAP = 25  # больше — и inferred-рёбра контакт↔контакт не строятся (MAX_GROUP_FOR_INFERRED)
+
+RU_SCENARIOS = [
+    {"id": "volga", "title": "Руководитель цели и тёплые коллеги", "target": "Волга-Банк", "kind": "company",
+     "what": "офицер цели из инсайдеров плюс общий работодатель; переписка поднимает силу",
+     "top": "Марина Коваленко", "codes": ["insider_officer", "same_employer"]},
+    {"id": "techno", "title": "Член совета директоров", "target": "ТехноСфера", "kind": "company",
+     "what": "контакт сидит в совете директоров цели — самый весомый сигнал (0.9)",
+     "top": "Роман Мельников", "codes": ["same_board"]},
+    {"id": "sokolova", "title": "Однокурсница и соавтор", "target": "Мария Соколова", "kind": "person",
+     "what": "общий вуз и общие статьи: несколько сигналов складываются",
+     "top": "Анна Орлова", "codes": ["same_school", "coauthor"]},
+    {"id": "globex_ru", "title": "Путей нет", "target": "Глобекс Корпорация", "kind": "company",
+     "what": "ни у кого из контактов нет связи с целью: система честно говорит «ничего не найдено»",
+     "found": 0, "codes": []},
+]
+
+
+def _ru_named(first, last, company, position, tag, note, msgs, last_msg, connected, history, **kw) -> Spec:
+    return Spec(first, last, company, position, tag, note, connected, msgs, last_msg, history=history, **kw)
+
+
+def _ru_specs(rnd: random.Random, contacts: int) -> tuple[list[Spec], dict[str, Target]]:
+    def d(y, m=1, day=1) -> date:
+        return date(y, m, day)
+
+    recent = d(2026, 11, 10)
+    stale = d(2024, 5, 20)
+    hse = ("education", "НИУ ВШЭ", d(2010, 9, 1), d(2014, 6, 1), "BSc")
+
+    specs: list[Spec] = [
+        # --- Волга-Банк: руководитель, коллеги, тёзки ---
+        _ru_named("Марина", "Коваленко", "Волга-Банк", "CEO", "obvious_insider_current",
+                  "руководитель цели и ваш контакт: место работы подтверждает имя", 7, recent, d(2019, 3, 14),
+                  [("position", "Волга-Банк", d(2012, 1, 1), None, "CEO")]),
+        _ru_named("Дмитрий", "Соколов", "Волга-Банк", "Analyst", "obvious_current_colleague",
+                  "работает в цели сейчас, регулярно переписываетесь", 9, recent, d(2020, 6, 2),
+                  [("position", "Волга-Банк", d(2019, 1, 1), None, "Analyst")]),
+        _ru_named("Ольга", "Волкова", "Нева-Софт", "Product Lead", "obvious_former_colleague",
+                  "работала в цели в те же годы; сейчас в другой компании", 6, recent, d(2021, 2, 11),
+                  [("position", "Волга-Банк", d(2016, 1, 1), d(2020, 12, 1), "Analyst"),
+                   ("position", "Нева-Софт", d(2021, 1, 1), None, "Product Lead")]),
+        _ru_named("Семён", "Алдашин", "Волга-Банк", "Associate", "obvious_cold_colleague",
+                  "работает в цели, но вы почти не общались: сила ниже из-за холодной связи", 0, None, d(2018, 9, 5),
+                  [("position", "Волга-Банк", d(2017, 1, 1), None, "Associate")]),
+        _ru_named("Ирина", "Белова", "Нева-Софт", "Consultant", "obvious_name_only",
+                  "тёзка директора цели: совпало только имя, вес ×0.5", 3, d(2026, 8, 3), d(2022, 4, 18),
+                  [("position", "Нева-Софт", d(2020, 1, 1), None, "Consultant")]),
+        _ru_named("Ирина", "Белова", "Волга-Банк", "Risk Manager", "obvious_homonym_corroborated",
+                  "однофамилица директора цели, но работает в цели: имя подтверждено местом работы", 0, None,
+                  d(2017, 5, 1), [("position", "Волга-Банк", d(2016, 1, 1), None, "Risk Manager")]),
+        # --- алиасы организаций ---
+        _ru_named("Пётр", "Легалов", "ПАО Волга-Банк", "Manager", "ru_alias_legal_form",
+                  "правовая форма «ПАО» нормализуется: работодатель совпадает с целью", 4, d(2026, 10, 1),
+                  d(2019, 7, 1), [("position", "ПАО Волга-Банк", d(2018, 1, 1), None, "Manager")]),
+        _ru_named("Алиса", "Синономова", "Волгабанк", "Analyst", "ru_alias_gap",
+                  "алиас «Волгабанк» без дефиса НЕ склеивается с «Волга-Банк»: сигнал не находится (пробел entity resolution)",
+                  5, recent, d(2020, 1, 1), [("position", "Волгабанк", d(2019, 1, 1), None, "Analyst")]),
+        # --- транслитерация: один человек в двух профилях ---
+        _ru_named("Иван", "Петров", "ТехноСфера", "Engineer", "ru_translit_cyrillic",
+                  "кириллический профиль; латинский двойник ниже не склеивается с ним", 2, d(2026, 9, 1),
+                  d(2019, 4, 1), [("position", "ТехноСфера", d(2018, 1, 1), None, "Engineer")]),
+        _ru_named("Ivan", "Petrov", "ТехноСфера", "Engineer", "ru_translit_latin",
+                  "латинский двойник кириллического профиля: система видит двух разных людей (пробел)", 2,
+                  d(2026, 9, 1), d(2019, 4, 1), [("position", "ТехноСфера", d(2018, 1, 1), None, "Engineer")]),
+        # --- Мария Соколова: однокурсники, коллеги, соавторы ---
+        _ru_named("Анна", "Орлова", "Нева-Софт", "Data Scientist", "obvious_classmate_coauthor",
+                  "училась с целью в НИУ ВШЭ и написала с ней две статьи", 8, recent, d(2015, 10, 3),
+                  [hse, ("position", "Нева-Софт", d(2019, 1, 1), None, "Data Scientist")],
+                  works=[Work("RU-W1", "Ранжирование путей знакомства в профессиональных сетях", 2023),
+                         Work("RU-W2", "Noisy-OR для слабых социальных связей", 2024)]),
+        _ru_named("Anna", "Orlova", "Нева-Софт", "Data Scientist", "ru_translit_alias_gap",
+                  "латинский двойник Анны Орловой с вузом «HSE University»: ни имя, ни алиас вуза не совпадают (пробел)",
+                  3, recent, d(2016, 3, 1),
+                  [("education", "HSE University", d(2010, 9, 1), d(2014, 6, 1), "BSc"),
+                   ("position", "Нева-Софт", d(2019, 1, 1), None, "Data Scientist")]),
+        _ru_named("Виктор", "Галеев", "ТехноСфера", "Researcher", "obvious_colleague_coauthor",
+                  "коллега цели в ТехноСфере и соавтор; общие работы приложены", 4, d(2026, 9, 9), d(2019, 11, 4),
+                  [("position", "ТехноСфера", d(2018, 6, 1), None, "Researcher")],
+                  works=[Work("RU-W1", "Ранжирование путей знакомства в профессиональных сетях", 2023),
+                         Work("RU-W3", "Тёплые знакомства в масштабе", 2022)]),
+        _ru_named("Полина", "Нечаева", "Проза-Пресс", "ML Engineer", "obvious_classmate_coauthor",
+                  "однокурсница цели и соавтор одной статьи (подтверждено вузом)", 2, stale, d(2016, 2, 8),
+                  [hse, ("position", "Проза-Пресс", d(2018, 1, 1), None, "ML Engineer")]),
+        _ru_named("Леонид", "Брандт", "Онега-Ритейл", "Analyst", "obvious_coauthor_name_only",
+                  "соавтор из списка статей, но места работы и вуза не совпадают: только имя, ×0.5", 1,
+                  d(2024, 6, 1), d(2021, 8, 30), [("position", "Онега-Ритейл", d(2020, 1, 1), None, "Analyst")]),
+        _ru_named("Екатерина", "Морозова", "Лесной Банк", "Risk Analyst", "obvious_classmate",
+                  "однокурсница цели: общий вуз и годы учёбы", 5, d(2026, 10, 2), d(2016, 9, 12),
+                  [hse, ("position", "Лесной Банк", d(2016, 1, 1), None, "Risk Analyst")]),
+        _ru_named("Тимур", "Хадаев", "Север-Логистика", "Engineer", "obvious_classmate",
+                  "однокурсник цели", 0, None, d(2017, 3, 3),
+                  [hse, ("position", "Север-Логистика", d(2015, 1, 1), None, "Engineer")]),
+        # --- ТехноСфера: совет директоров ---
+        _ru_named("Роман", "Мельников", "Лесной Банк", "Managing Director", "obvious_board_member",
+                  "сидит в совете директоров цели: самый сильный сигнал (0.9)", 8, recent, d(2017, 5, 9),
+                  [("position", "Лесной Банк", d(2014, 1, 1), None, "Managing Director"),
+                   ("board", "ТехноСфера", d(2019, 1, 1), None, "Член совета директоров")]),
+        _ru_named("Анна", "Бродская", "Проза-Пресс", "Editor", "obvious_former_board",
+                  "была в совете директоров цели в 2013–2017", 4, d(2026, 9, 1), d(2018, 7, 21),
+                  [("position", "Проза-Пресс", d(2017, 6, 1), None, "Editor"),
+                   ("board", "ТехноСфера", d(2013, 1, 1), d(2017, 12, 1), "Член совета директоров")]),
+    ]
+
+    # Фамилии сценарных людей исключаем из filler-пула, чтобы не создать случайных
+    # совпадений с инсайдерами/соавторами целей.
+    exclude_last: set[str] = set()
+    for s in specs:
+        exclude_last.add(normalize_text(s.last))
+        exclude_last.add(normalize_text(_female_last(s.last)))
+    for name in ("Марина Коваленко", "Пётр Линдквист", "Ирина Белова", "Томас Рейес",
+                 "Анна Орлова", "Виктор Галеев", "Полина Нечаева", "Леонид Брандт", "Семён Окунев",
+                 "Мария Соколова"):
+        exclude_last.add(normalize_text(name.split()[-1]))
+
+    people = {(s.first, s.last) for s in specs}
+    fillers = max(0, contacts - len(specs))
+
+    # Сообщества = небольшие организации/вузы (≤ COMMUNITY_CAP). Много сообществ +
+    # пересечение членства (триадическое замыкание) дают реалистичные кластеризацию,
+    # сообщества и small-world — калибровка под SNAP com-DBLP / email-Eu-core.
+    fictional_orgs = [f"{p}-{s}" for p in RU_ORG_PREFIXES for s in RU_ORG_SUFFIXES
+                      if f"{p}-{s}" not in RU_SCENARIO_ORGS][:120]
+    org_pool = RU_SCENARIO_ORGS + RU_REAL_BRANDS + fictional_orgs
+    school_pool = RU_SCHOOLS + RU_EXTRA_SCHOOLS
+    org_disp = {normalize_org(n): n for n in org_pool}
+    school_disp = {normalize_org(n): n for n in school_pool}
+    org_count: dict[str, int] = {n: 0 for n in org_disp}
+    school_count: dict[str, int] = {n: 0 for n in school_disp}
+    for s in specs:  # резервируем ёмкость под сценарных людей
+        for kind, name, _a, _b, _role in s.history:
+            if kind in ("position", "board"):
+                k = normalize_org(name)
+                if k in org_count:
+                    org_count[k] += 1
+            elif kind == "education":
+                k = normalize_org(name)
+                if k in school_count:
+                    school_count[k] += 1
+    techno_norm = normalize_org("ТехноСфера")
+    hse_norm = normalize_org("НИУ ВШЭ")
+
+    def pick(counts, chosen, exclude=()):
+        cands = [n for n in counts if counts[n] < COMMUNITY_CAP and n not in chosen and n not in exclude]
+        if not cands:
+            return None
+        weights = [counts[n] + 1 for n in cands]  # предпочтительное присоединение (rich-get-richer)
+        return rnd.choices(cands, weights=weights, k=1)[0]
+
+    for _ in range(fillers):
+        # Уникальность имени стараемся сохранить, но при больших масштабах пул исчерпывается:
+        # после 100 попыток допускаем тёзку (slug разрулит дедуп). Запрет сценарных фамилий — всегда.
+        for _attempt in range(100):
+            female = rnd.random() < 0.5
+            first = rnd.choice(RU_FIRST_F if female else RU_FIRST_M)
+            last_m = rnd.choice(RU_LAST_M)
+            last = _female_last(last_m) if female else last_m
+            if normalize_text(last) in exclude_last:
+                continue
+            if (first, last) not in people or _attempt == 99:
+                people.add((first, last))
+                break
+
+        # 1–3 организации: текущая + прошлые (мостики между сообществами)
+        n_org = 1 + (rnd.random() < 0.5) + (rnd.random() < 0.2)
+        orgs: list[str] = []
+        for _ in range(n_org):
+            k = pick(org_count, set(orgs))
+            if k is None:
+                break
+            org_count[k] += 1
+            orgs.append(k)
+        if not orgs:
+            orgs = [min(org_count, key=lambda n: org_count[n])]
+            org_count[orgs[0]] += 1
+        employer = org_disp[orgs[0]]
+        start = rnd.randint(2010, 2023)
+        # Текущая компания уже в Connections.csv — в enrichment кладём только прошлые места и вузы,
+        # иначе аффилиация дублируется и размер сообщества в графе удваивается (> cap → нет рёбер).
+        history = []
+        for k in orgs[1:]:
+            history.append(("position", org_disp[k], d(start - 4, 1, 1), d(start - 1, 12, 1), "Специалист"))
+
+        # 0–2 вуза; ТехноСфера + НИУ ВШЭ одновременно не даём (иначе filler конкурирует с топом Соколовой)
+        n_school = (rnd.random() < 0.65) + (rnd.random() < 0.2)
+        schools: list[str] = []
+        excl = (hse_norm,) if techno_norm in orgs else ()
+        for _ in range(n_school):
+            k = pick(school_count, set(schools), exclude=excl)
+            if k is None:
+                break
+            school_count[k] += 1
+            schools.append(k)
+        for k in schools:
+            school = school_disp[k]
+            if school == "НИУ ВШЭ" and rnd.random() < 0.15:
+                school = "Высшая школа экономики"  # алиас: с «НИУ ВШЭ» не склеится
+            ys = rnd.randint(2003, 2016)
+            history.append(("education", school, d(ys, 9, 1), d(ys + 4, 6, 1), "BSc"))
+
+        msgs = rnd.choice([0, 0, 0, 1, 2, 4, 6, 9])
+        last_msg = (date(2026, rnd.randint(7, 11), rnd.randint(1, 14)) if msgs >= 3
+                    else date(2024, rnd.randint(1, 12), rnd.randint(1, 28)) if msgs else None)
+        specs.append(Spec(first, last, employer, "Специалист", "filler",
+                          "вымышленный контакт: сообщество организаций/вузов",
+                          date(rnd.randint(2015, 2025), rnd.randint(1, 12), rnd.randint(1, 28)),
+                          msgs, last_msg, invited=rnd.random() < 0.75, history=history))
+
+    def pos(name, start=None):
+        return Affiliation("position", name, normalize_org(name), Period(start, None), "")
+
+    def person_work(id_, title, year, *authors):
+        return Work(id_, title, year, "", "", tuple(Coauthor(n, "", tuple(i)) for n, i in authors))
+
+    volga = Target("Волга-Банк", [pos("Волга-Банк", d(2009, 1, 1))], kind="company", insiders=[
+        Insider("Марина Коваленко", False, True, "CEO", d(2019, 1, 10), d(2026, 6, 2)),
+        Insider("Пётр Линдквист", False, True, "CFO", d(2019, 1, 10), d(2026, 6, 2)),
+        Insider("Ирина Белова", True, False, "", d(2020, 3, 1), d(2026, 3, 15)),
+        Insider("Томас Рейес", True, False, "", d(2021, 5, 1), d(2026, 3, 15)),
+    ])
+    techno = Target("ТехноСфера", [
+        pos("ТехноСфера", d(2011, 1, 1)),
+        Affiliation("board", "ТехноСфера", normalize_org("ТехноСфера"), Period(d(2011, 1, 1), None), "")],
+        kind="company")
+    sokolova = Target("Мария Соколова", [
+        Affiliation("education", "НИУ ВШЭ", normalize_org("НИУ ВШЭ"), Period(d(2010, 9, 1), d(2014, 6, 1)), "BSc"),
+        Affiliation("position", "ТехноСфера", normalize_org("ТехноСфера"), Period(d(2018, 6, 1), None), "CTO")],
+        kind="person", works=[
+        person_work("RU-W1", "Ранжирование путей знакомства в профессиональных сетях", 2023,
+                    ("Анна Орлова", ["НИУ ВШЭ"]), ("Виктор Галеев", ["ТехноСфера"]), ("Полина Нечаева", ["НИУ ВШЭ"])),
+        person_work("RU-W2", "Noisy-OR для слабых социальных связей", 2024,
+                    ("Анна Орлова", ["НИУ ВШЭ"]), ("Леонид Брандт", [])),
+        person_work("RU-W3", "Тёплые знакомства в масштабе", 2022,
+                    ("Виктор Галеев", ["ТехноСфера"]), ("Семён Окунев", ["ТехноСфера"])),
+    ])
+    globex = Target("Глобекс Корпорация", [pos("Глобекс Корпорация", d(2009, 1, 1))], kind="company")
+    targets = {"volga": volga, "techno": techno, "sokolova": sokolova, "globex_ru": globex}
+    for t in targets.values():
+        t.fictional = True
+    return specs, targets
+
+
+def _assign_ru_slugs(specs: list[Spec]) -> None:
+    seen: dict[str, int] = {}
+    for s in specs:
+        base = _ru_slug(s.first, s.last)
+        seen[base] = seen.get(base, 0) + 1
+        s.slug = base + (f"-{seen[base]}" if seen[base] > 1 else "")
+
+
+def _generate_ru(out: Path, *, seed: int, contacts: int) -> dict:
+    rnd = random.Random(seed)
+    specs, targets = _ru_specs(random.Random(seed * 1000 + 1), contacts)
+    _assign_ru_slugs(specs)
+
+    export = out / "export"
+    export.mkdir(parents=True, exist_ok=True)
+    (out / "targets").mkdir(exist_ok=True)
+    owner_url = f"https://www.linkedin.com/in/{_ru_slug(*RU_OWNER)}/"
+    url = lambda s: f"https://www.linkedin.com/in/{s.slug}/"  # noqa: E731
+
+    _write_csv(export / "Profile.csv",
+               ["First Name", "Last Name", "Maiden Name", "Address", "Birth Date", "Headline",
+                "Summary", "Industry", "Zip Code", "Geo Location", "Twitter Handles", "Websites",
+                "Instant Messengers"],
+               [[RU_OWNER[0], RU_OWNER[1], "", "", "", "Research Engineer", "СИНТЕТИЧЕСКИЙ профиль (вымышлен)",
+                 "Information Technology", "", "Москва", "", "", ""]])
+    _write_csv(export / "Positions.csv",
+               ["Company Name", "Title", "Description", "Location", "Started On", "Finished On"],
+               [["Волга-Банк", "Analyst", "", "Москва", "Jan 2016", "Dec 2020"],
+                ["ТехноСфера", "Research Engineer", "", "Москва", "Jan 2021", ""]])
+    _write_csv(export / "Education.csv",
+               ["School Name", "Start Date", "End Date", "Notes", "Degree Name", "Activities"],
+               [["НИУ ВШЭ", "2010", "2014", "", "BSc", ""]])
+    _write_csv(export / "Connections.csv",
+               ["First Name", "Last Name", "URL", "Email Address", "Company", "Position", "Connected On"],
+               [[s.first, s.last, url(s), "", s.company, s.position, _fmt(s.connected, "%d %b %Y")]
+                for s in specs],
+               preamble='Notes:\n"Синтетический экспорт: все данные вымышлены."\n\n')
+
+    messages, invites = [], []
+    for s in specs:
+        for k in range(s.messages):
+            sent = (RU_TODAY - timedelta(days=1)
+                    if s.last_msg and s.last_msg.year == RU_TODAY.year else s.last_msg)
+            d = date(sent.year, max(1, sent.month - (k % 3)), max(1, sent.day - k % 7)) if sent else RU_TODAY
+            mine = k % 2 == 0
+            messages.append([f"conv-{s.slug}", "", RU_OWNER[0] if mine else s.first,
+                             owner_url if mine else url(s), s.first if mine else RU_OWNER[0],
+                             url(s) if mine else owner_url, d.strftime("%Y-%m-%d 10:00:00 UTC"),
+                             "", "(синтетическое сообщение)", "INBOX"])
+        if s.invited:
+            invites.append([RU_OWNER[0], s.first, s.connected.strftime("%Y-%m-%d"), "", "OUTGOING",
+                            owner_url, url(s)])
+    _write_csv(export / "Messages.csv",
+               ["CONVERSATION ID", "CONVERSATION TITLE", "FROM", "SENDER PROFILE URL", "TO",
+                "RECIPIENT PROFILE URLS", "DATE", "SUBJECT", "CONTENT", "FOLDER"], messages)
+    _write_csv(export / "Invitations.csv",
+               ["From", "To", "Sent At", "Message", "Direction", "inviterProfileUrl", "inviteeProfileUrl"],
+               invites)
+
+    enrich_rows = [[s.slug, kind, name, _fmt(a, "%Y-%m"), _fmt(b, "%Y-%m"), role]
+                   for s in specs for kind, name, a, b, role in s.history]
+    _write_csv(out / "enrichment.csv", ["person_id", "kind", "name", "start", "end", "role"], enrich_rows)
+
+    for key, target in targets.items():
+        save_target(target, out / "targets" / f"{key}.json")
+    (out / "demo_scenarios.json").write_text(
+        json.dumps(RU_SCENARIOS, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
+    _write_export_zip(export, out / "linkedin_export_ru.zip")
+
+    network = build_network(export, out / "enrichment.csv")
+    by_slug = {s.slug: s for s in specs}
+    for contact in network.contacts.values():
+        spec = by_slug[contact.id]
+        if spec.works:
+            contact.works = list(spec.works)
+    save_network(network, out / "network.json")
+
+    scenarios = {s.slug: {"tag": s.tag, "note": s.note} for s in specs}
+    (out / "scenarios.json").write_text(
+        json.dumps(scenarios, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
+    (out / "DISCLAIMER.md").write_text(RU_DISCLAIMER, encoding="utf-8", newline="\n")
+    return {"contacts": len(specs), "messages": len(messages), "invitations": len(invites),
+            "scenarios": sorted({s.tag for s in specs}), "profile": "ru"}

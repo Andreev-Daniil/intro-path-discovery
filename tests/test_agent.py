@@ -275,8 +275,11 @@ def test_intro_requests_are_capped_per_session(tmp_path):
 
 def test_provider_and_model_come_from_config():
     cfg = load_config(ROOT / "config/agent.toml")
-    assert (cfg.provider, cfg.model) == ("gigachat", "GigaChat-2-Max")
-    assert (cfg.credentials_env, cfg.scope_env) == ("GIGACHAT_CREDENTIALS", "GIGACHAT_SCOPE")
+    assert (cfg.provider, cfg.model) == ("router_ai", "sber/gigachat-4")
+    assert (cfg.api_key_env, cfg.base_url_env) == ("API_KEY", "API_LINK")
+    giga2 = load_config(ROOT / "config/agent.gigachat2.toml")
+    assert (giga2.provider, giga2.model) == ("gigachat", "GigaChat-2-Max")
+    assert (giga2.credentials_env, giga2.scope_env) == ("GIGACHAT_CREDENTIALS", "GIGACHAT_SCOPE")
     claude = load_config(ROOT / "config/agent.anthropic.toml")
     assert (claude.provider, claude.model) == ("anthropic", "claude-opus-5-5")
     assert load_config(ROOT / "config/agent.demo.toml").provider == "scripted"

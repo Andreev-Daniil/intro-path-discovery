@@ -1,0 +1,15 @@
+{
+  "target": "ТехноСфера",
+  "aliases": ["TechnoSfera"],
+  "fictional": true,
+  "note": "Вымышленная RU демо-цель: только локальный снимок",
+  "hits": [
+    {
+      "title": "ТехноСфера открывает направление корпоративных ИИ-агентов",
+      "snippet": "Совет директоров ТехноСферы утвердил стратегию развития B2B-платформы и привлечения технологических партнёров.",
+      "source_domain": "technosfera.example",
+      "url": "https://technosfera.example/news/ai-platform",
+      "published_at": "2026-10-14"
+    }
+  ]
+}

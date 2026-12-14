@@ -1,0 +1,15 @@
+{
+  "target": "Northwind Capital",
+  "aliases": ["Northwind"],
+  "fictional": true,
+  "note": "Вымышленная демо-цель: только локальный снимок",
+  "hits": [
+    {
+      "title": "Northwind Capital launches Fund III focused on B2B SaaS and AI infrastructure",
+      "snippet": "Northwind Capital запустила третий фонд объёмом $120M для инвестиций в B2B SaaS и инфраструктуру надёжных ИИ-агентов.",
+      "source_domain": "northwind.example",
+      "url": "https://northwind.example/fund-iii",
+      "published_at": "2026-10-12"
+    }
+  ]
+}

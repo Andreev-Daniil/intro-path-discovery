@@ -1,0 +1,2039 @@
+person_id,kind,name,start,end,role
+ru-marina-kovalenko,position,Волга-Банк,2012-01,,CEO
+ru-dmitrii-sokolov,position,Волга-Банк,2019-01,,Analyst
+ru-olga-volkova,position,Волга-Банк,2016-01,2020-12,Analyst
+ru-olga-volkova,position,Нева-Софт,2021-01,,Product Lead
+ru-semen-aldashin,position,Волга-Банк,2017-01,,Associate
+ru-irina-belova,position,Нева-Софт,2020-01,,Consultant
+ru-irina-belova-2,position,Волга-Банк,2016-01,,Risk Manager
+ru-petr-legalov,position,ПАО Волга-Банк,2018-01,,Manager
+ru-alisa-sinonomova,position,Волгабанк,2019-01,,Analyst
+ru-ivan-petrov,position,ТехноСфера,2018-01,,Engineer
+ru-ivan-petrov-2,position,ТехноСфера,2018-01,,Engineer
+ru-anna-orlova,education,НИУ ВШЭ,2010-09,2014-06,BSc
+ru-anna-orlova,position,Нева-Софт,2019-01,,Data Scientist
+ru-anna-orlova-2,education,HSE University,2010-09,2014-06,BSc
+ru-anna-orlova-2,position,Нева-Софт,2019-01,,Data Scientist
+ru-viktor-galeev,position,ТехноСфера,2018-06,,Researcher
+ru-polina-nechaeva,education,НИУ ВШЭ,2010-09,2014-06,BSc
+ru-polina-nechaeva,position,Проза-Пресс,2018-01,,ML Engineer
+ru-leonid-brandt,position,Онега-Ритейл,2020-01,,Analyst
+ru-ekaterina-morozova,education,НИУ ВШЭ,2010-09,2014-06,BSc
+ru-ekaterina-morozova,position,Лесной Банк,2016-01,,Risk Analyst
+ru-timur-khadaev,education,НИУ ВШЭ,2010-09,2014-06,BSc
+ru-timur-khadaev,position,Север-Логистика,2015-01,,Engineer
+ru-roman-melnikov,position,Лесной Банк,2014-01,,Managing Director
+ru-roman-melnikov,board,ТехноСфера,2019-01,,Член совета директоров
+ru-anna-brodskaia,position,Проза-Пресс,2017-06,,Editor
+ru-anna-brodskaia,board,ТехноСфера,2013-01,2017-12,Член совета директоров
+ru-svetlana-ignatova,position,Север-Логистика,2009-01,2012-12,Специалист
+ru-aleksandr-belov,position,Волга-Банк,2014-01,2017-12,Специалист
+ru-timur-nazarov,education,Сеченовский университет,2012-09,2016-06,BSc
+ru-timur-nazarov,education,ТГУ,2014-09,2018-06,BSc
+ru-zlata-fomina,education,Сеченовский университет,2005-09,2009-06,BSc
+ru-platon-novikov,position,Ладога-Софт,2016-01,2019-12,Специалист
+ru-ivan-denisov,position,Нева-Медиа,2013-01,2016-12,Специалист
+ru-ivan-denisov,education,СФУ,2009-09,2013-06,BSc
+ru-vadim-egorov,position,Газпром,2016-01,2019-12,Специалист
+ru-vadim-egorov,education,НИУ ВШЭ,2004-09,2008-06,BSc
+ru-boris-iakovlev,position,Онега-Торг,2017-01,2020-12,Специалист
+ru-boris-iakovlev,education,МАИ,2006-09,2010-06,BSc
+ru-boris-iakovlev,education,УГАТУ,2013-09,2017-06,BSc
+ru-fedor-medvedev,education,Сеченовский университет,2016-09,2020-06,BSc
+ru-zlata-kiseleva,position,Ozon,2010-01,2013-12,Специалист
+ru-platon-egorov,position,Ладога-Холдинг,2018-01,2021-12,Специалист
+ru-taisiia-shcherbakova,education,ЮФУ,2004-09,2008-06,BSc
+ru-denis-tarasov,position,Гринвич-Логистика,2006-01,2009-12,Специалист
+ru-denis-tarasov,education,ГУУ,2003-09,2007-06,BSc
+ru-oksana-medvedeva,education,МИРЭА,2014-09,2018-06,BSc
+ru-eduard-shestakov,position,Волга-Холдинг,2007-01,2010-12,Специалист
+ru-eduard-shestakov,education,МАИ,2012-09,2016-06,BSc
+ru-gleb-maksimov,education,ННГУ,2006-09,2010-06,BSc
+ru-snezhana-mukhina,position,Онега-Пром,2014-01,2017-12,Специалист
+ru-milana-voronova,position,Север-Энерго,2018-01,2021-12,Специалист
+ru-milana-voronova,education,РУДН,2007-09,2011-06,BSc
+ru-eduard-zhukov,position,Север-Капитал,2017-01,2020-12,Специалист
+ru-eduard-zhukov,education,ГУУ,2007-09,2011-06,BSc
+ru-sergei-gromov,education,НИУ ВШЭ,2009-09,2013-06,BSc
+ru-iurii-smirnov,position,Ладога-Сервис,2006-01,2009-12,Специалист
+ru-ekaterina-uvarova,position,Волга-Решения,2010-01,2013-12,Специалист
+ru-platon-popov,position,Онега-Решения,2018-01,2021-12,Специалист
+ru-platon-popov,education,ТГУ,2005-09,2009-06,BSc
+ru-viktoriia-zhukova,education,Станкин,2010-09,2014-06,BSc
+ru-viktoriia-osipova,position,Нева-Медиа,2008-01,2011-12,Специалист
+ru-viktoriia-osipova,position,Проза-Телеком,2008-01,2011-12,Специалист
+ru-timur-ivanov,position,Ладога-Банк,2019-01,2022-12,Специалист
+ru-aleksei-borisov,position,Нева-Ритейл,2008-01,2011-12,Специалист
+ru-aleksei-borisov,education,ТГУ,2011-09,2015-06,BSc
+ru-aleksei-borisov,education,МГУ,2010-09,2014-06,BSc
+ru-sofiia-saveleva,position,Ozon,2009-01,2012-12,Специалист
+ru-sofiia-saveleva,education,Сеченовский университет,2006-09,2010-06,BSc
+ru-kira-borisova,position,Волга-Банк,2018-01,2021-12,Специалист
+ru-kira-borisova,education,НИЯУ МИФИ,2003-09,2007-06,BSc
+ru-petr-efimov,education,Казанский НИТУ,2006-09,2010-06,BSc
+ru-olga-ovchinnikova,position,Ладога-Логистика,2009-01,2012-12,Специалист
+ru-olga-ovchinnikova,education,ЮФУ,2004-09,2008-06,BSc
+ru-oksana-nazarova,position,Ладога-Пром,2011-01,2014-12,Специалист
+ru-georgii-filatov,education,Сеченовский университет,2005-09,2009-06,BSc
+ru-georgii-filatov,education,Финансовый университет,2005-09,2009-06,BSc
+ru-timur-khokhlov,position,Ладога-Софт,2014-01,2017-12,Специалист
+ru-timur-khokhlov,education,ТПУ,2016-09,2020-06,BSc
+ru-zakhar-lazarev,position,Ладога-Лаб,2016-01,2019-12,Специалист
+ru-zakhar-lazarev,education,НИУ ВШЭ,2012-09,2016-06,BSc
+ru-artem-volkov,education,ИТМО,2015-09,2019-06,BSc
+ru-svetlana-tarasova,position,Гринвич-Инвест,2010-01,2013-12,Специалист
+ru-svetlana-tarasova,position,Север-Капитал,2010-01,2013-12,Специалист
+ru-andrei-lazarev,position,Гринвич-Инвест,2007-01,2010-12,Специалист
+ru-ignat-lazarev,position,Ладога-Пром,2010-01,2013-12,Специалист
+ru-ignat-lazarev,education,МГТУ им. Баумана,2011-09,2015-06,BSc
+ru-ignat-lazarev,education,МАИ,2006-09,2010-06,BSc
+ru-eva-ignatova,position,Ладога-Пром,2013-01,2016-12,Специалист
+ru-boris-iudin,position,Север-Капитал,2008-01,2011-12,Специалист
+ru-viktoriia-gromova,position,Онега-Энерго,2016-01,2019-12,Специалист
+ru-viktoriia-gromova,position,Гринвич-Лаб,2016-01,2019-12,Специалист
+ru-viktoriia-gromova,education,РАНХиГС,2012-09,2016-06,BSc
+ru-diana-fedorova,position,Ладога-Сервис,2016-01,2019-12,Специалист
+ru-diana-fedorova,education,СФУ,2009-09,2013-06,BSc
+ru-oleg-morozov,position,Ладога-Ритейл,2013-01,2016-12,Специалист
+ru-oleg-morozov,position,Волга-Ритейл,2013-01,2016-12,Специалист
+ru-uliana-bogdanova,position,Росатом,2018-01,2021-12,Специалист
+ru-uliana-bogdanova,education,МГТУ им. Баумана,2012-09,2016-06,BSc
+ru-timur-beliaev,position,Гринвич-Медиа,2010-01,2013-12,Специалист
+ru-timur-beliaev,education,НИУ ВШЭ,2012-09,2016-06,BSc
+ru-timur-beliaev,education,Станкин,2008-09,2012-06,BSc
+ru-alena-bogdanova,education,Сеченовский университет,2016-09,2020-06,BSc
+ru-leonid-iakovlev,education,ТГУ,2006-09,2010-06,BSc
+ru-ilia-denisov,position,Волга-Пром,2014-01,2017-12,Специалист
+ru-ilia-denisov,education,УГАТУ,2015-09,2019-06,BSc
+ru-irina-gromova,position,Гринвич-Системы,2007-01,2010-12,Специалист
+ru-irina-gromova,education,РАНХиГС,2014-09,2018-06,BSc
+ru-ruslan-ivanov,position,Проза-Банк,2016-01,2019-12,Специалист
+ru-ruslan-ivanov,position,Ладога-Банк,2016-01,2019-12,Специалист
+ru-diana-panova,position,Лесной Банк,2007-01,2010-12,Специалист
+ru-diana-panova,position,Гринвич-Капитал,2007-01,2010-12,Специалист
+ru-diana-panova,education,РАНХиГС,2014-09,2018-06,BSc
+ru-timur-lazarev,position,Ладога-Системы,2006-01,2009-12,Специалист
+ru-timur-lazarev,education,РЭУ им. Плеханова,2003-09,2007-06,BSc
+ru-denis-voronov,position,МТС,2015-01,2018-12,Специалист
+ru-ekaterina-poliakova,position,Яндекс,2008-01,2011-12,Специалист
+ru-ekaterina-poliakova,education,МГЮА,2003-09,2007-06,BSc
+ru-ignat-mukhin,education,РАНХиГС,2003-09,2007-06,BSc
+ru-liudmila-chernova,education,РАНХиГС,2005-09,2009-06,BSc
+ru-viktor-morozov,position,Онега-Пром,2009-01,2012-12,Специалист
+ru-viktor-morozov,education,МГУ,2005-09,2009-06,BSc
+ru-artem-orlov,education,МАДИ,2010-09,2014-06,BSc
+ru-eduard-morozov,position,Ладога-Пром,2006-01,2009-12,Специалист
+ru-eduard-morozov,education,Сеченовский университет,2004-09,2008-06,BSc
+ru-eva-borisova,education,НИУ ВШЭ,2013-09,2017-06,BSc
+ru-lidiia-novikova,position,Ладога-Системы,2009-01,2012-12,Специалист
+ru-snezhana-prokhorova,position,Ладога-Банк,2016-01,2019-12,Специалист
+ru-dmitrii-egorov,position,Гринвич-Инвест,2012-01,2015-12,Специалист
+ru-dmitrii-egorov,education,Станкин,2012-09,2016-06,BSc
+ru-mark-gusev,education,Сеченовский университет,2009-09,2013-06,BSc
+ru-elina-gavrilova,education,СФУ,2016-09,2020-06,BSc
+ru-uliana-egorova,education,НИУ ВШЭ,2016-09,2020-06,BSc
+ru-viktor-kozlov,education,СФУ,2014-09,2018-06,BSc
+ru-fedor-sorokin,position,Лукойл,2018-01,2021-12,Специалист
+ru-fedor-sorokin,education,РАНХиГС,2009-09,2013-06,BSc
+ru-platon-chernov,position,ТехноСфера,2016-01,2019-12,Специалист
+ru-platon-chernov,position,Волга-Сервис,2016-01,2019-12,Специалист
+ru-platon-chernov,education,МАИ,2016-09,2020-06,BSc
+ru-elena-koroleva,position,Яндекс,2015-01,2018-12,Специалист
+ru-elena-koroleva,education,ННГУ,2013-09,2017-06,BSc
+ru-dmitrii-borisov,position,ТехноСфера,2007-01,2010-12,Специалист
+ru-dmitrii-borisov,education,МИРЭА,2007-09,2011-06,BSc
+ru-dmitrii-borisov,education,МАДИ,2015-09,2019-06,BSc
+ru-zakhar-osipov,position,Волга-Телеком,2017-01,2020-12,Специалист
+ru-zakhar-osipov,education,МГУ,2009-09,2013-06,BSc
+ru-zakhar-osipov,education,ННГУ,2016-09,2020-06,BSc
+ru-eva-iakovleva,position,Гринвич-Капитал,2019-01,2022-12,Специалист
+ru-galina-zaitseva,education,ТГУ,2003-09,2007-06,BSc
+ru-galina-zaitseva,education,МЭИ,2013-09,2017-06,BSc
+ru-savelii-stepanov,position,Волга-Ритейл,2014-01,2017-12,Специалист
+ru-savelii-stepanov,education,РАНХиГС,2003-09,2007-06,BSc
+ru-leonid-medvedev,education,ОмГУ,2016-09,2020-06,BSc
+ru-leonid-medvedev,education,Сеченовский университет,2012-09,2016-06,BSc
+ru-petr-ivanov,education,МАДИ,2010-09,2014-06,BSc
+ru-petr-ivanov,education,ТГУ,2009-09,2013-06,BSc
+ru-andrei-nazarov,position,Гринвич-Инвест,2009-01,2012-12,Специалист
+ru-andrei-nazarov,education,НИУ ВШЭ,2008-09,2012-06,BSc
+ru-georgii-osipov,education,ГУУ,2011-09,2015-06,BSc
+ru-georgii-osipov,education,МГТУ им. Баумана,2015-09,2019-06,BSc
+ru-taisiia-kuznetsova,education,Станкин,2008-09,2012-06,BSc
+ru-snezhana-panova,education,НИУ ВШЭ,2007-09,2011-06,BSc
+ru-vladimir-stepanov,position,Гринвич-Инвест,2006-01,2009-12,Специалист
+ru-vladimir-stepanov,education,Сеченовский университет,2005-09,2009-06,BSc
+ru-vladimir-stepanov,education,Станкин,2015-09,2019-06,BSc
+ru-boris-vinogradov,position,Ладога-Холдинг,2012-01,2015-12,Специалист
+ru-vadim-volkov,position,Сколтех,2019-01,2022-12,Специалист
+ru-vadim-volkov,education,МИСиС,2012-09,2016-06,BSc
+ru-aleksei-tsarev,education,Станкин,2009-09,2013-06,BSc
+ru-taisiia-nikolaeva,position,Ладога-Ритейл,2018-01,2021-12,Специалист
+ru-taisiia-nikolaeva,education,Сеченовский университет,2006-09,2010-06,BSc
+ru-liudmila-abramova,position,Гринвич-Банк,2011-01,2014-12,Специалист
+ru-liudmila-abramova,education,Станкин,2011-09,2015-06,BSc
+ru-zhanna-nikolaeva,education,УГАТУ,2013-09,2017-06,BSc
+ru-ivan-nikolaev,education,МГАВМиБ,2004-09,2008-06,BSc
+ru-savelii-fedorov,education,Станкин,2008-09,2012-06,BSc
+ru-iurii-volkov,position,Ладога-Групп,2010-01,2013-12,Специалист
+ru-polina-uvarova,position,Росатом,2014-01,2017-12,Специалист
+ru-polina-uvarova,position,Север-Медиа,2014-01,2017-12,Специалист
+ru-oleg-novikov,position,Онега-Инвест,2019-01,2022-12,Специалист
+ru-oleg-novikov,education,СФУ,2005-09,2009-06,BSc
+ru-marina-rodionova,education,РАНХиГС,2013-09,2017-06,BSc
+ru-elina-zaitseva,position,Нева-Медиа,2015-01,2018-12,Специалист
+ru-elina-zaitseva,education,МГСУ,2009-09,2013-06,BSc
+ru-viktor-shcherbakov,position,Проза-Пресс,2006-01,2009-12,Специалист
+ru-viktor-shcherbakov,education,Станкин,2012-09,2016-06,BSc
+ru-leonid-volkov,position,Север-Капитал,2006-01,2009-12,Специалист
+ru-uliana-fedorova,position,Волга-Системы,2018-01,2021-12,Специалист
+ru-snezhana-nazarova,education,МГСУ,2010-09,2014-06,BSc
+ru-eva-kozlova,education,Высшая школа экономики,2015-09,2019-06,BSc
+ru-olga-shcherbakova,education,МАДИ,2007-09,2011-06,BSc
+ru-marina-titova,position,Ладога-Телеком,2006-01,2009-12,Специалист
+ru-marina-titova,education,ТГУ,2009-09,2013-06,BSc
+ru-oleg-prokhorov,position,Север-Системы,2008-01,2011-12,Специалист
+ru-oleg-prokhorov,education,УГАТУ,2007-09,2011-06,BSc
+ru-oleg-prokhorov,education,НИУ ВШЭ,2011-09,2015-06,BSc
+ru-snezhana-fedorova,education,РУДН,2013-09,2017-06,BSc
+ru-tatiana-shestakova,position,Гринвич-Системы,2011-01,2014-12,Специалист
+ru-tatiana-shestakova,education,Сеченовский университет,2004-09,2008-06,BSc
+ru-petr-novikov,position,Волга-Тех,2016-01,2019-12,Специалист
+ru-petr-novikov,education,ИТМО,2006-09,2010-06,BSc
+ru-georgii-shestakov,position,МТС,2010-01,2013-12,Специалист
+ru-georgii-shestakov,education,Станкин,2003-09,2007-06,BSc
+ru-irina-panova,position,Гринвич-Решения,2016-01,2019-12,Специалист
+ru-irina-panova,position,Проза-Банк,2016-01,2019-12,Специалист
+ru-irina-panova,education,ГУУ,2006-09,2010-06,BSc
+ru-zlata-mukhina,position,Нева-Решения,2007-01,2010-12,Специалист
+ru-zlata-mukhina,position,Волга-Системы,2007-01,2010-12,Специалист
+ru-zlata-mukhina,education,МИРЭА,2013-09,2017-06,BSc
+ru-marina-tarasova,position,Гринвич-Энерго,2010-01,2013-12,Специалист
+ru-marina-tarasova,education,РАНХиГС,2011-09,2015-06,BSc
+ru-marina-tarasova,education,НИУ ВШЭ,2009-09,2013-06,BSc
+ru-zhanna-guseva,position,Проза-Телеком,2009-01,2012-12,Специалист
+ru-kseniia-tsareva,position,Север-Логистика,2017-01,2020-12,Специалист
+ru-kseniia-tsareva,education,ТГУ,2013-09,2017-06,BSc
+ru-galina-iudina,position,Ладога-Ритейл,2011-01,2014-12,Специалист
+ru-galina-iudina,education,НИУ ВШЭ,2003-09,2007-06,BSc
+ru-liudmila-nikolaeva,position,Волга-Телеком,2017-01,2020-12,Специалист
+ru-liudmila-nikolaeva,education,ГУУ,2006-09,2010-06,BSc
+ru-liudmila-nikolaeva,education,Сеченовский университет,2005-09,2009-06,BSc
+ru-alisa-lebedeva,position,Нева-Холдинг,2019-01,2022-12,Специалист
+ru-alisa-lebedeva,education,ИТМО,2010-09,2014-06,BSc
+ru-alisa-lebedeva,education,Станкин,2015-09,2019-06,BSc
+ru-diana-khokhlova,education,МГТУ им. Баумана,2006-09,2010-06,BSc
+ru-diana-khokhlova,education,РЭУ им. Плеханова,2007-09,2011-06,BSc
+ru-mariia-voronova,education,МГАВМиБ,2014-09,2018-06,BSc
+ru-kira-panova,position,Ладога-Банк,2010-01,2013-12,Специалист
+ru-kira-panova,education,МИСиС,2008-09,2012-06,BSc
+ru-milana-fomina,position,Волга-Системы,2008-01,2011-12,Специалист
+ru-milana-fomina,education,Сеченовский университет,2015-09,2019-06,BSc
+ru-milana-fomina,education,СФУ,2014-09,2018-06,BSc
+ru-ruslan-ovchinnikov,position,Нева-Холдинг,2015-01,2018-12,Специалист
+ru-ruslan-ovchinnikov,education,МФТИ,2016-09,2020-06,BSc
+ru-iaroslav-savelev,education,ОмГУ,2015-09,2019-06,BSc
+ru-roman-korolev,position,Нева-Пром,2018-01,2021-12,Специалист
+ru-roman-korolev,education,МАИ,2016-09,2020-06,BSc
+ru-irina-shestakova,position,Волга-Решения,2008-01,2011-12,Специалист
+ru-irina-shestakova,education,УрФУ,2009-09,2013-06,BSc
+ru-elena-ovchinnikova,position,Ладога-Системы,2019-01,2022-12,Специалист
+ru-elena-ovchinnikova,education,НИУ ВШЭ,2010-09,2014-06,BSc
+ru-elena-poliakova,position,Нева-Холдинг,2009-01,2012-12,Специалист
+ru-elena-poliakova,position,Нева-Пром,2009-01,2012-12,Специалист
+ru-elena-poliakova,education,Сеченовский университет,2014-09,2018-06,BSc
+ru-natalia-popova,position,Нева-Строй,2019-01,2022-12,Специалист
+ru-natalia-popova,education,МГТУ им. Баумана,2007-09,2011-06,BSc
+ru-ignat-vorobev,education,РЭУ им. Плеханова,2012-09,2016-06,BSc
+ru-konstantin-smirnov,position,Нева-Ритейл,2013-01,2016-12,Специалист
+ru-konstantin-smirnov,education,МАИ,2016-09,2020-06,BSc
+ru-zakhar-gavrilov,position,Волга-Торг,2016-01,2019-12,Специалист
+ru-diana-efimova,education,СФУ,2014-09,2018-06,BSc
+ru-snezhana-saveleva,education,НИУ ВШЭ,2013-09,2017-06,BSc
+ru-tatiana-nikolaeva,position,Гринвич-Инвест,2019-01,2022-12,Специалист
+ru-tatiana-nikolaeva,education,ТГУ,2005-09,2009-06,BSc
+ru-tatiana-nikolaeva,education,Сеченовский университет,2015-09,2019-06,BSc
+ru-oksana-borisova,position,Нева-Софт,2009-01,2012-12,Специалист
+ru-oksana-borisova,position,Онега-Торг,2009-01,2012-12,Специалист
+ru-oksana-borisova,education,МАДИ,2009-09,2013-06,BSc
+ru-nina-kozlova,education,РАНХиГС,2006-09,2010-06,BSc
+ru-zlata-zaitseva,position,Нева-Тех,2008-01,2011-12,Специалист
+ru-zlata-zaitseva,education,ННГУ,2007-09,2011-06,BSc
+ru-roman-davydov,position,Росатом,2010-01,2013-12,Специалист
+ru-roman-davydov,education,МАДИ,2014-09,2018-06,BSc
+ru-kira-iakovleva,education,МАДИ,2012-09,2016-06,BSc
+ru-zhanna-fedorova,position,Север-Капитал,2013-01,2016-12,Специалист
+ru-zhanna-fedorova,education,МГТУ им. Баумана,2009-09,2013-06,BSc
+ru-inna-iakovleva,education,НГУ,2008-09,2012-06,BSc
+ru-daria-rybakova,position,Волга-Системы,2016-01,2019-12,Специалист
+ru-platon-lazarev,education,НГУ,2009-09,2013-06,BSc
+ru-alisa-prokhorova,position,Север-Логистика,2009-01,2012-12,Специалист
+ru-alisa-prokhorova,education,ННГУ,2004-09,2008-06,BSc
+ru-viktoriia-chernova,education,НИУ ВШЭ,2010-09,2014-06,BSc
+ru-elina-poliakova,position,Гринвич-Консалтинг,2014-01,2017-12,Специалист
+ru-taisiia-ovchinnikova,education,УрФУ,2006-09,2010-06,BSc
+ru-oleg-vinogradov,education,МФТИ,2015-09,2019-06,BSc
+ru-elina-shestakova,education,Финансовый университет,2010-09,2014-06,BSc
+ru-aleksandr-zakharov,position,Wildberries,2012-01,2015-12,Специалист
+ru-aleksandr-zakharov,education,ИТМО,2013-09,2017-06,BSc
+ru-elina-nazarova,education,ГУУ,2007-09,2011-06,BSc
+ru-zhanna-osipova,education,УГАТУ,2005-09,2009-06,BSc
+ru-aleksandr-khokhlov,position,Нева-Холдинг,2010-01,2013-12,Специалист
+ru-aleksandr-khokhlov,position,Онега-Системы,2010-01,2013-12,Специалист
+ru-aleksandr-khokhlov,education,УГАТУ,2009-09,2013-06,BSc
+ru-inna-davydova,position,Волга-Решения,2016-01,2019-12,Специалист
+ru-inna-davydova,education,МИРЭА,2008-09,2012-06,BSc
+ru-inna-davydova,education,Сеченовский университет,2012-09,2016-06,BSc
+ru-kseniia-rodionova,education,ЮФУ,2006-09,2010-06,BSc
+ru-regina-shestakova,education,ННГУ,2011-09,2015-06,BSc
+ru-mark-kozlov,position,Онега-Торг,2017-01,2020-12,Специалист
+ru-mark-kozlov,education,Сеченовский университет,2011-09,2015-06,BSc
+ru-mark-kozlov,education,ГУУ,2014-09,2018-06,BSc
+ru-semen-lebedev,position,Онега-Пром,2018-01,2021-12,Специалист
+ru-semen-lebedev,education,МГСУ,2005-09,2009-06,BSc
+ru-lidiia-nazarova,position,Гринвич-Инвест,2011-01,2014-12,Специалист
+ru-svetlana-panova,position,Гринвич-Инвест,2017-01,2020-12,Специалист
+ru-timur-voronov,education,НИУ ВШЭ,2008-09,2012-06,BSc
+ru-ruslan-shcherbakov,position,Гринвич-Энерго,2013-01,2016-12,Специалист
+ru-ruslan-shcherbakov,education,ОмГУ,2005-09,2009-06,BSc
+ru-ruslan-shcherbakov,education,МГАВМиБ,2015-09,2019-06,BSc
+ru-iurii-gavrilov,education,МИСиС,2015-09,2019-06,BSc
+ru-elena-gavrilova,position,Север-Капитал,2012-01,2015-12,Специалист
+ru-elena-gavrilova,position,Ладога-Энерго,2012-01,2015-12,Специалист
+ru-elena-gavrilova,education,НИЯУ МИФИ,2009-09,2013-06,BSc
+ru-gleb-uvarov,position,Ладога-Консалтинг,2009-01,2012-12,Специалист
+ru-stepan-panov,education,Станкин,2004-09,2008-06,BSc
+ru-viktoriia-medvedeva,position,ТехноСфера,2016-01,2019-12,Специалист
+ru-viktoriia-medvedeva,education,МИСиС,2012-09,2016-06,BSc
+ru-nadezhda-kuznetsova,position,Гринвич-Логистика,2012-01,2015-12,Специалист
+ru-egor-ignatov,education,МИРЭА,2014-09,2018-06,BSc
+ru-vladimir-osipov,education,МИРЭА,2006-09,2010-06,BSc
+ru-viktor-davydov,education,МГТУ им. Баумана,2016-09,2020-06,BSc
+ru-viktor-davydov,education,ГУУ,2005-09,2009-06,BSc
+ru-kira-kalinina,position,Сколтех,2006-01,2009-12,Специалист
+ru-kira-kalinina,education,УГАТУ,2007-09,2011-06,BSc
+ru-kira-kalinina,education,МАДИ,2009-09,2013-06,BSc
+ru-vladimir-novikov,position,Волга-Энерго,2011-01,2014-12,Специалист
+ru-vladimir-novikov,position,Нева-Инвест,2011-01,2014-12,Специалист
+ru-vladimir-novikov,education,МИРЭА,2011-09,2015-06,BSc
+ru-ruslan-filatov,position,Ладога-Ритейл,2011-01,2014-12,Специалист
+ru-ruslan-sorokin,position,Нева-Софт,2013-01,2016-12,Специалист
+ru-ruslan-sorokin,education,Сеченовский университет,2015-09,2019-06,BSc
+ru-platon-denisov,education,Станкин,2007-09,2011-06,BSc
+ru-boris-shestakov,position,Ладога-Медиа,2013-01,2016-12,Специалист
+ru-boris-shestakov,education,РУДН,2016-09,2020-06,BSc
+ru-sergei-kiselev,position,Нева-Холдинг,2011-01,2014-12,Специалист
+ru-sergei-kiselev,position,Ладога-Холдинг,2011-01,2014-12,Специалист
+ru-sergei-kiselev,education,МГТУ им. Баумана,2010-09,2014-06,BSc
+ru-taisiia-panova,position,Газпром,2012-01,2015-12,Специалист
+ru-taisiia-panova,education,МГСУ,2014-09,2018-06,BSc
+ru-svetlana-mukhina,position,Нева-Холдинг,2017-01,2020-12,Специалист
+ru-svetlana-mukhina,education,МГАВМиБ,2016-09,2020-06,BSc
+ru-iurii-shestakov,position,Волга-Ритейл,2016-01,2019-12,Специалист
+ru-iurii-shestakov,education,ИТМО,2009-09,2013-06,BSc
+ru-stepan-zhukov,education,Сеченовский университет,2013-09,2017-06,BSc
+ru-pavel-efimov,position,ТехноСфера,2009-01,2012-12,Специалист
+ru-pavel-efimov,education,МГТУ им. Баумана,2006-09,2010-06,BSc
+ru-zakhar-shcherbakov,position,Ладога-Телеком,2014-01,2017-12,Специалист
+ru-zakhar-shcherbakov,education,МИРЭА,2012-09,2016-06,BSc
+ru-polina-gromova,position,Север-Капитал,2019-01,2022-12,Специалист
+ru-polina-gromova,education,РУДН,2004-09,2008-06,BSc
+ru-ivan-mukhin,position,Нева-Капитал,2015-01,2018-12,Специалист
+ru-ivan-mukhin,education,УГАТУ,2015-09,2019-06,BSc
+ru-viktoriia-komarova,education,ННГУ,2006-09,2010-06,BSc
+ru-ekaterina-kiseleva,position,Гринвич-Групп,2017-01,2020-12,Специалист
+ru-ekaterina-kiseleva,education,МАДИ,2007-09,2011-06,BSc
+ru-konstantin-tsarev,position,Лукойл,2008-01,2011-12,Специалист
+ru-konstantin-tsarev,education,МАИ,2010-09,2014-06,BSc
+ru-platon-zaitsev,position,Проза-Телеком,2007-01,2010-12,Специалист
+ru-platon-zaitsev,education,РГУ нефти и газа,2016-09,2020-06,BSc
+ru-roman-zhukov,position,Ладога-Торг,2014-01,2017-12,Специалист
+ru-roman-zhukov,education,Сеченовский университет,2012-09,2016-06,BSc
+ru-larisa-zhukova,position,Волга-Банк,2009-01,2012-12,Специалист
+ru-larisa-zhukova,position,Север-Решения,2009-01,2012-12,Специалист
+ru-larisa-zhukova,education,МИСиС,2004-09,2008-06,BSc
+ru-matvei-ignatov,education,МАИ,2003-09,2007-06,BSc
+ru-matvei-ignatov,education,МАДИ,2006-09,2010-06,BSc
+ru-ruslan-maksimov,position,Гринвич-Пром,2016-01,2019-12,Специалист
+ru-ruslan-maksimov,position,Проза-Телеком,2016-01,2019-12,Специалист
+ru-ruslan-maksimov,education,МАИ,2007-09,2011-06,BSc
+ru-oksana-iudina,education,СФУ,2005-09,2009-06,BSc
+ru-nina-poliakova,position,Онега-Системы,2010-01,2013-12,Специалист
+ru-viktoriia-denisova,position,Сколтех,2009-01,2012-12,Специалист
+ru-viktoriia-denisova,education,ОмГУ,2006-09,2010-06,BSc
+ru-ivan-shcherbakov,position,Ладога-Лаб,2008-01,2011-12,Специалист
+ru-ivan-shcherbakov,position,Проза-Банк,2008-01,2011-12,Специалист
+ru-ivan-shcherbakov,education,СФУ,2014-09,2018-06,BSc
+ru-semen-stepanov,position,Нева-Торг,2013-01,2016-12,Специалист
+ru-semen-stepanov,education,РЭУ им. Плеханова,2003-09,2007-06,BSc
+ru-denis-gromov,position,Гринвич-Тех,2018-01,2021-12,Специалист
+ru-denis-gromov,education,МАИ,2014-09,2018-06,BSc
+ru-taisiia-beliaeva,position,ТехноСфера,2008-01,2011-12,Специалист
+ru-taisiia-beliaeva,education,МИСиС,2016-09,2020-06,BSc
+ru-taisiia-beliaeva,education,ЮФУ,2015-09,2019-06,BSc
+ru-roman-vorobev,position,Онега-Инвест,2007-01,2010-12,Специалист
+ru-roman-vorobev,education,ОмГУ,2009-09,2013-06,BSc
+ru-kirill-kuznetsov,position,Ладога-Софт,2019-01,2022-12,Специалист
+ru-kirill-kuznetsov,education,ЮФУ,2007-09,2011-06,BSc
+ru-kirill-kuznetsov,education,СФУ,2007-09,2011-06,BSc
+ru-vera-mukhina,position,Нева-Строй,2012-01,2015-12,Специалист
+ru-vera-mukhina,education,МГУ,2004-09,2008-06,BSc
+ru-vera-mukhina,education,РУДН,2007-09,2011-06,BSc
+ru-diana-guseva,position,Волга-Ритейл,2014-01,2017-12,Специалист
+ru-diana-guseva,education,МГТУ им. Баумана,2009-09,2013-06,BSc
+ru-gleb-ovchinnikov,position,Волга-Системы,2008-01,2011-12,Специалист
+ru-gleb-ovchinnikov,education,Сеченовский университет,2004-09,2008-06,BSc
+ru-gleb-ovchinnikov,education,МАИ,2015-09,2019-06,BSc
+ru-matvei-orlov,education,МАДИ,2006-09,2010-06,BSc
+ru-milana-abramova,position,Газпром,2008-01,2011-12,Специалист
+ru-milana-abramova,education,КФУ,2009-09,2013-06,BSc
+ru-milana-abramova,education,ТГУ,2004-09,2008-06,BSc
+ru-kirill-bogdanov,position,Онега-Решения,2014-01,2017-12,Специалист
+ru-lev-voronov,position,Ладога-Сервис,2019-01,2022-12,Специалист
+ru-olga-efimova,position,Гринвич-Строй,2011-01,2014-12,Специалист
+ru-olga-efimova,education,МАИ,2015-09,2019-06,BSc
+ru-galina-shestakova,position,Ладога-Системы,2013-01,2016-12,Специалист
+ru-galina-shestakova,education,МИСиС,2009-09,2013-06,BSc
+ru-polina-fedorova,position,Гринвич-Энерго,2018-01,2021-12,Специалист
+ru-nina-titova,education,НИЯУ МИФИ,2004-09,2008-06,BSc
+ru-liudmila-khokhlova,education,Станкин,2004-09,2008-06,BSc
+ru-snezhana-iudina,position,Волга-Энерго,2015-01,2018-12,Специалист
+ru-iurii-medvedev,education,МИРЭА,2016-09,2020-06,BSc
+ru-matvei-borisov,education,МИСиС,2006-09,2010-06,BSc
+ru-iuliia-lebedeva,position,Проза-Банк,2009-01,2012-12,Специалист
+ru-polina-osipova,position,Онега-Лаб,2018-01,2021-12,Специалист
+ru-polina-osipova,education,НИУ ВШЭ,2003-09,2007-06,BSc
+ru-sofiia-panova,position,Гринвич-Консалтинг,2016-01,2019-12,Специалист
+ru-zhanna-iudina,position,Газпром,2012-01,2015-12,Специалист
+ru-zhanna-iudina,position,Гринвич-Софт,2012-01,2015-12,Специалист
+ru-zhanna-iudina,education,Сеченовский университет,2016-09,2020-06,BSc
+ru-zhanna-iudina,education,МГТУ им. Баумана,2006-09,2010-06,BSc
+ru-ekaterina-chernova,position,Проза-Банк,2011-01,2014-12,Специалист
+ru-ekaterina-chernova,education,ОмГУ,2012-09,2016-06,BSc
+ru-ekaterina-chernova,education,РУДН,2006-09,2010-06,BSc
+ru-svetlana-shcherbakova,position,Гринвич-Банк,2013-01,2016-12,Специалист
+ru-svetlana-shcherbakova,education,Станкин,2010-09,2014-06,BSc
+ru-aleksei-davydov,position,Нева-Инвест,2017-01,2020-12,Специалист
+ru-aleksei-davydov,education,МАИ,2013-09,2017-06,BSc
+ru-polina-lazareva,position,Онега-Ритейл,2011-01,2014-12,Специалист
+ru-polina-lazareva,position,Нева-Строй,2011-01,2014-12,Специалист
+ru-oksana-shestakova,position,Гринвич-Инвест,2019-01,2022-12,Специалист
+ru-mikhail-vorobev,education,ОмГУ,2015-09,2019-06,BSc
+ru-konstantin-abramov,position,Гринвич-Инвест,2009-01,2012-12,Специалист
+ru-konstantin-abramov,education,Станкин,2004-09,2008-06,BSc
+ru-pavel-savelev,position,Ладога-Системы,2007-01,2010-12,Специалист
+ru-ilia-chernov,education,НИУ ВШЭ,2016-09,2020-06,BSc
+ru-liudmila-prokhorova,education,МАИ,2016-09,2020-06,BSc
+ru-elena-fedorova,position,Ладога-Сервис,2007-01,2010-12,Специалист
+ru-elena-fedorova,education,Станкин,2015-09,2019-06,BSc
+ru-natalia-bogdanova,position,Нева-Банк,2007-01,2010-12,Специалист
+ru-natalia-bogdanova,education,МИРЭА,2003-09,2007-06,BSc
+ru-elina-ignatova,education,МАИ,2006-09,2010-06,BSc
+ru-kira-zakharova,education,УГАТУ,2005-09,2009-06,BSc
+ru-lidiia-rodionova,position,Север-Капитал,2006-01,2009-12,Специалист
+ru-lidiia-rodionova,position,Ладога-Строй,2006-01,2009-12,Специалист
+ru-lidiia-rodionova,education,Высшая школа экономики,2003-09,2007-06,BSc
+ru-kira-efimova,position,Волга-Банк,2008-01,2011-12,Специалист
+ru-natalia-kalinina,position,Гринвич-Капитал,2019-01,2022-12,Специалист
+ru-natalia-kalinina,position,Гринвич-Инвест,2019-01,2022-12,Специалист
+ru-natalia-kalinina,education,НИУ ВШЭ,2016-09,2020-06,BSc
+ru-oksana-smirnova,position,Онега-Торг,2009-01,2012-12,Специалист
+ru-oksana-smirnova,education,МИСиС,2008-09,2012-06,BSc
+ru-stepan-iudin,position,Ладога-Групп,2013-01,2016-12,Специалист
+ru-stepan-iudin,position,Ладога-Холдинг,2013-01,2016-12,Специалист
+ru-stepan-iudin,education,МГТУ им. Баумана,2010-09,2014-06,BSc
+ru-petr-rybakov,position,Нева-Капитал,2006-01,2009-12,Специалист
+ru-petr-rybakov,position,Яндекс,2006-01,2009-12,Специалист
+ru-petr-rybakov,education,НИУ ВШЭ,2008-09,2012-06,BSc
+ru-petr-rybakov,education,ТГУ,2015-09,2019-06,BSc
+ru-lev-zaitsev,education,ННГУ,2010-09,2014-06,BSc
+ru-elena-efimova,position,Нева-Софт,2015-01,2018-12,Специалист
+ru-elena-efimova,education,Сеченовский университет,2009-09,2013-06,BSc
+ru-artem-voronov,education,Сеченовский университет,2012-09,2016-06,BSc
+ru-oleg-egorov,position,Онега-Тех,2014-01,2017-12,Специалист
+ru-oleg-egorov,education,МГАВМиБ,2009-09,2013-06,BSc
+ru-oksana-fedorova,position,Волга-Банк,2013-01,2016-12,Специалист
+ru-oksana-fedorova,education,РЭУ им. Плеханова,2016-09,2020-06,BSc
+ru-vera-gromova,position,Север-Тех,2006-01,2009-12,Специалист
+ru-vera-gromova,position,Гринвич-Логистика,2006-01,2009-12,Специалист
+ru-vera-gromova,education,ГУУ,2014-09,2018-06,BSc
+ru-oksana-egorova,education,МАДИ,2003-09,2007-06,BSc
+ru-oksana-egorova,education,Университет Иннополис,2016-09,2020-06,BSc
+ru-zhanna-bogdanova,position,ТехноСфера,2006-01,2009-12,Специалист
+ru-zhanna-bogdanova,education,НИЯУ МИФИ,2015-09,2019-06,BSc
+ru-zhanna-bogdanova,education,МГУ,2009-09,2013-06,BSc
+ru-polina-bogdanova,position,Нева-Софт,2018-01,2021-12,Специалист
+ru-polina-bogdanova,education,ТГУ,2014-09,2018-06,BSc
+ru-ignat-egorov,position,Проза-Банк,2009-01,2012-12,Специалист
+ru-ignat-egorov,education,МГТУ им. Баумана,2014-09,2018-06,BSc
+ru-ivan-iudin,education,МАИ,2009-09,2013-06,BSc
+ru-ivan-iudin,education,ННГУ,2005-09,2009-06,BSc
+ru-svetlana-zaitseva,education,ГУУ,2004-09,2008-06,BSc
+ru-artem-savelev,position,Яндекс,2019-01,2022-12,Специалист
+ru-artem-savelev,education,ВАВТ,2006-09,2010-06,BSc
+ru-maksim-iudin,position,Проза-Банк,2017-01,2020-12,Специалист
+ru-dmitrii-korolev,position,Волга-Инвест,2012-01,2015-12,Специалист
+ru-dmitrii-korolev,education,МАИ,2007-09,2011-06,BSc
+ru-dmitrii-korolev,education,ТПУ,2004-09,2008-06,BSc
+ru-regina-zaitseva,position,ТехноСфера,2019-01,2022-12,Специалист
+ru-regina-zaitseva,position,Север-Капитал,2019-01,2022-12,Специалист
+ru-regina-zaitseva,education,Казанский НИТУ,2004-09,2008-06,BSc
+ru-lidiia-zhukova,education,РУДН,2013-09,2017-06,BSc
+ru-savelii-seleznev,education,МИСиС,2016-09,2020-06,BSc
+ru-savelii-seleznev,education,УГАТУ,2016-09,2020-06,BSc
+ru-petr-kozlov,position,Ладога-Холдинг,2014-01,2017-12,Специалист
+ru-petr-kozlov,education,НИЯУ МИФИ,2011-09,2015-06,BSc
+ru-petr-kozlov,education,ГУУ,2011-09,2015-06,BSc
+ru-olga-smirnova,education,МАИ,2004-09,2008-06,BSc
+ru-olga-smirnova,education,МГАВМиБ,2015-09,2019-06,BSc
+ru-eduard-belov,position,Гринвич-Групп,2011-01,2014-12,Специалист
+ru-eduard-belov,education,Станкин,2015-09,2019-06,BSc
+ru-larisa-ovchinnikova,position,Нева-Софт,2007-01,2010-12,Специалист
+ru-larisa-ovchinnikova,education,ТГУ,2008-09,2012-06,BSc
+ru-viktor-poliakov,position,Гринвич-Логистика,2012-01,2015-12,Специалист
+ru-viktor-poliakov,position,Север-Капитал,2012-01,2015-12,Специалист
+ru-viktor-poliakov,education,МГТУ им. Баумана,2013-09,2017-06,BSc
+ru-liudmila-stepanova,education,Станкин,2013-09,2017-06,BSc
+ru-iuliia-iudina,position,Ладога-Холдинг,2012-01,2015-12,Специалист
+ru-iuliia-iudina,position,Нева-Инвест,2012-01,2015-12,Специалист
+ru-iuliia-iudina,education,ВАВТ,2003-09,2007-06,BSc
+ru-dmitrii-morozov,education,РАНХиГС,2015-09,2019-06,BSc
+ru-marina-uvarova,position,Ладога-Инвест,2008-01,2011-12,Специалист
+ru-marina-uvarova,education,МАИ,2010-09,2014-06,BSc
+ru-marina-uvarova,education,МАДИ,2011-09,2015-06,BSc
+ru-vera-denisova,education,НГУ,2005-09,2009-06,BSc
+ru-lev-tsarev,position,Газпром,2015-01,2018-12,Специалист
+ru-lev-tsarev,education,РУДН,2012-09,2016-06,BSc
+ru-tatiana-kuznetsova,position,Гринвич-Решения,2014-01,2017-12,Специалист
+ru-tatiana-kuznetsova,education,МГАВМиБ,2013-09,2017-06,BSc
+ru-matvei-zhukov,education,МАИ,2008-09,2012-06,BSc
+ru-oksana-kozlova,education,ВАВТ,2007-09,2011-06,BSc
+ru-polina-davydova,position,Ладога-Банк,2011-01,2014-12,Специалист
+ru-egor-maksimov,position,Волга-Телеком,2011-01,2014-12,Специалист
+ru-egor-maksimov,education,РАНХиГС,2008-09,2012-06,BSc
+ru-stepan-smirnov,position,Онега-Торг,2018-01,2021-12,Специалист
+ru-stepan-smirnov,education,РАНХиГС,2005-09,2009-06,BSc
+ru-vadim-sorokin,position,Гринвич-Ритейл,2006-01,2009-12,Специалист
+ru-vadim-sorokin,education,МГТУ им. Баумана,2012-09,2016-06,BSc
+ru-kseniia-medvedeva,position,Гринвич-Банк,2012-01,2015-12,Специалист
+ru-artem-rybakov,education,МАДИ,2004-09,2008-06,BSc
+ru-artem-rybakov,education,УрФУ,2008-09,2012-06,BSc
+ru-sergei-khokhlov,position,Гринвич-Групп,2009-01,2012-12,Специалист
+ru-sergei-khokhlov,education,Финансовый университет,2009-09,2013-06,BSc
+ru-sergei-khokhlov,education,МГСУ,2016-09,2020-06,BSc
+ru-olga-shestakova,position,Нева-Софт,2016-01,2019-12,Специалист
+ru-olga-shestakova,education,Финансовый университет,2006-09,2010-06,BSc
+ru-leonid-belov,education,ЮФУ,2006-09,2010-06,BSc
+ru-tatiana-panova,position,Сколтех,2010-01,2013-12,Специалист
+ru-tatiana-panova,education,ГУУ,2014-09,2018-06,BSc
+ru-eduard-khokhlov,position,Сколтех,2007-01,2010-12,Специалист
+ru-eduard-khokhlov,education,ННГУ,2007-09,2011-06,BSc
+ru-polina-voronova,position,Волга-Торг,2015-01,2018-12,Специалист
+ru-polina-voronova,education,МГТУ им. Баумана,2004-09,2008-06,BSc
+ru-zakhar-ignatov,position,Нева-Групп,2010-01,2013-12,Специалист
+ru-zakhar-ignatov,position,Проза-Пресс,2010-01,2013-12,Специалист
+ru-zakhar-ignatov,education,СФУ,2010-09,2014-06,BSc
+ru-aleksandr-fomin,position,Гринвич-Групп,2006-01,2009-12,Специалист
+ru-aleksandr-fomin,education,МАИ,2006-09,2010-06,BSc
+ru-oksana-osipova,position,Север-Капитал,2012-01,2015-12,Специалист
+ru-oksana-osipova,education,ННГУ,2005-09,2009-06,BSc
+ru-eva-popova,education,МАИ,2003-09,2007-06,BSc
+ru-dmitrii-osipov,education,МГТУ им. Баумана,2016-09,2020-06,BSc
+ru-tatiana-ivanova,position,Лукойл,2019-01,2022-12,Специалист
+ru-tatiana-ivanova,position,Нева-Торг,2019-01,2022-12,Специалист
+ru-tatiana-ivanova,education,МФТИ,2011-09,2015-06,BSc
+ru-tatiana-ivanova,education,МАИ,2008-09,2012-06,BSc
+ru-vadim-smirnov,education,ННГУ,2014-09,2018-06,BSc
+ru-vadim-smirnov,education,МЭИ,2012-09,2016-06,BSc
+ru-platon-medvedev,education,РАНХиГС,2007-09,2011-06,BSc
+ru-nadezhda-novikova,position,Нева-Софт,2008-01,2011-12,Специалист
+ru-platon-uvarov,education,Финансовый университет,2011-09,2015-06,BSc
+ru-platon-uvarov,education,ТГУ,2005-09,2009-06,BSc
+ru-galina-osipova,position,Ладога-Медиа,2009-01,2012-12,Специалист
+ru-galina-osipova,position,Нева-Строй,2009-01,2012-12,Специалист
+ru-galina-osipova,education,УГАТУ,2004-09,2008-06,BSc
+ru-oleg-filatov,position,Север-Капитал,2009-01,2012-12,Специалист
+ru-oleg-filatov,education,ГУУ,2013-09,2017-06,BSc
+ru-diana-popova,position,Проза-Телеком,2008-01,2011-12,Специалист
+ru-anton-sorokin,position,Нева-Медиа,2016-01,2019-12,Специалист
+ru-anton-sorokin,education,ГУУ,2015-09,2019-06,BSc
+ru-boris-egorov,position,Север-Логистика,2012-01,2015-12,Специалист
+ru-boris-egorov,education,МГТУ им. Баумана,2012-09,2016-06,BSc
+ru-boris-egorov,education,МФТИ,2012-09,2016-06,BSc
+ru-alisa-poliakova,education,НГУ,2006-09,2010-06,BSc
+ru-ruslan-stepanov,position,Гринвич-Инвест,2016-01,2019-12,Специалист
+ru-ruslan-stepanov,education,МЭИ,2007-09,2011-06,BSc
+ru-olga-komarova,position,Нева-Холдинг,2010-01,2013-12,Специалист
+ru-oleg-shcherbakov,education,Казанский НИТУ,2003-09,2007-06,BSc
+ru-tatiana-zhukova,position,Гринвич-Банк,2011-01,2014-12,Специалист
+ru-tatiana-zhukova,education,МГТУ им. Баумана,2003-09,2007-06,BSc
+ru-aleksei-novikov,position,Нева-Тех,2012-01,2015-12,Специалист
+ru-aleksei-novikov,education,СФУ,2009-09,2013-06,BSc
+ru-mariia-gavrilova,position,Гринвич-Инвест,2008-01,2011-12,Специалист
+ru-mariia-gavrilova,education,ГУУ,2009-09,2013-06,BSc
+ru-mariia-gavrilova,education,МГАВМиБ,2012-09,2016-06,BSc
+ru-ivan-vinogradov,position,Проза-Банк,2007-01,2010-12,Специалист
+ru-ivan-vinogradov,education,МГУ,2010-09,2014-06,BSc
+ru-zakhar-fedorov,position,Онега-Строй,2008-01,2011-12,Специалист
+ru-zakhar-fedorov,position,Газпром,2008-01,2011-12,Специалист
+ru-zakhar-fedorov,education,МАДИ,2016-09,2020-06,BSc
+ru-irina-sorokina,education,МАИ,2007-09,2011-06,BSc
+ru-anna-zakharova,position,Лесной Банк,2014-01,2017-12,Специалист
+ru-sofiia-smirnova,position,Нева-Лаб,2010-01,2013-12,Специалист
+ru-sofiia-smirnova,position,Гринвич-Консалтинг,2010-01,2013-12,Специалист
+ru-sofiia-smirnova,education,РАНХиГС,2005-09,2009-06,BSc
+ru-kirill-abramov,position,Wildberries,2009-01,2012-12,Специалист
+ru-kirill-abramov,education,ЮФУ,2012-09,2016-06,BSc
+ru-stepan-mukhin,position,Онега-Торг,2011-01,2014-12,Специалист
+ru-stepan-mukhin,education,УГАТУ,2007-09,2011-06,BSc
+ru-timur-komarov,position,Ладога-Системы,2008-01,2011-12,Специалист
+ru-timur-komarov,education,СФУ,2016-09,2020-06,BSc
+ru-kirill-orlov,education,РГУ нефти и газа,2009-09,2013-06,BSc
+ru-elina-chernova,position,Сколтех,2019-01,2022-12,Специалист
+ru-kseniia-filatova,position,Тинькофф,2016-01,2019-12,Специалист
+ru-kseniia-filatova,education,МАДИ,2004-09,2008-06,BSc
+ru-maksim-nazarov,position,Лесной Банк,2017-01,2020-12,Специалист
+ru-maksim-nazarov,position,Волга-Решения,2017-01,2020-12,Специалист
+ru-milana-efimova,position,ТехноСфера,2007-01,2010-12,Специалист
+ru-egor-volkov,education,МГУ,2014-09,2018-06,BSc
+ru-ivan-uvarov,position,Волга-Инвест,2010-01,2013-12,Специалист
+ru-ivan-uvarov,position,Онега-Инвест,2010-01,2013-12,Специалист
+ru-kira-abramova,education,СФУ,2013-09,2017-06,BSc
+ru-roman-poliakov,education,ОмГУ,2014-09,2018-06,BSc
+ru-aleksei-ivanov,position,Ладога-Софт,2013-01,2016-12,Специалист
+ru-aleksei-ivanov,education,ВАВТ,2011-09,2015-06,BSc
+ru-sofiia-iakovleva,position,Нева-Тех,2007-01,2010-12,Специалист
+ru-sofiia-iakovleva,position,Волга-Решения,2007-01,2010-12,Специалист
+ru-sofiia-iakovleva,education,ОмГУ,2006-09,2010-06,BSc
+ru-tatiana-ignatova,position,Ладога-Торг,2007-01,2010-12,Специалист
+ru-tatiana-ignatova,position,Север-Банк,2007-01,2010-12,Специалист
+ru-tatiana-ignatova,education,РГУ нефти и газа,2005-09,2009-06,BSc
+ru-nikita-ignatov,education,МГАВМиБ,2013-09,2017-06,BSc
+ru-anton-mukhin,education,ТГУ,2005-09,2009-06,BSc
+ru-anton-mukhin,education,МАИ,2008-09,2012-06,BSc
+ru-polina-nazarova,education,МГУ,2013-09,2017-06,BSc
+ru-viktoriia-novikova,position,Гринвич-Ритейл,2013-01,2016-12,Специалист
+ru-viktoriia-novikova,education,СФУ,2013-09,2017-06,BSc
+ru-mariia-tarasova,position,Лесной Банк,2017-01,2020-12,Специалист
+ru-mariia-tarasova,position,Гринвич-Инвест,2017-01,2020-12,Специалист
+ru-mariia-tarasova,education,МАДИ,2004-09,2008-06,BSc
+ru-viktor-egorov,education,СФУ,2006-09,2010-06,BSc
+ru-viktor-egorov,education,РАНХиГС,2010-09,2014-06,BSc
+ru-nina-denisova,education,МАДИ,2016-09,2020-06,BSc
+ru-semen-savelev,position,Нева-Торг,2019-01,2022-12,Специалист
+ru-semen-savelev,position,Нева-Ритейл,2019-01,2022-12,Специалист
+ru-semen-savelev,education,ЮФУ,2006-09,2010-06,BSc
+ru-semen-savelev,education,СФУ,2013-09,2017-06,BSc
+ru-nikita-lebedev,position,Гринвич-Системы,2019-01,2022-12,Специалист
+ru-nikita-lebedev,position,Нева-Капитал,2019-01,2022-12,Специалист
+ru-denis-shestakov,education,МИСиС,2012-09,2016-06,BSc
+ru-lev-ignatov,position,Гринвич-Инвест,2007-01,2010-12,Специалист
+ru-lev-ignatov,position,Север-Лаб,2007-01,2010-12,Специалист
+ru-lev-ignatov,education,РАНХиГС,2008-09,2012-06,BSc
+ru-vera-novikova,position,Нева-Инвест,2011-01,2014-12,Специалист
+ru-vera-novikova,position,Ладога-Логистика,2011-01,2014-12,Специалист
+ru-vera-novikova,education,МИРЭА,2006-09,2010-06,BSc
+ru-oleg-tarasov,position,Гринвич-Лаб,2013-01,2016-12,Специалист
+ru-oleg-tarasov,education,МГТУ им. Баумана,2006-09,2010-06,BSc
+ru-oleg-tarasov,education,ТГУ,2005-09,2009-06,BSc
+ru-georgii-khokhlov,education,МГТУ им. Баумана,2014-09,2018-06,BSc
+ru-georgii-khokhlov,education,РГУ нефти и газа,2015-09,2019-06,BSc
+ru-iaroslav-nazarov,position,Волга-Ритейл,2018-01,2021-12,Специалист
+ru-iaroslav-nazarov,education,МГАВМиБ,2005-09,2009-06,BSc
+ru-vladimir-kalinin,education,МГУ,2006-09,2010-06,BSc
+ru-ilia-zhukov,position,Волга-Строй,2008-01,2011-12,Специалист
+ru-ilia-zhukov,education,РАНХиГС,2016-09,2020-06,BSc
+ru-lev-davydov,position,Гринвич-Банк,2017-01,2020-12,Специалист
+ru-lev-davydov,position,Лесной Банк,2017-01,2020-12,Специалист
+ru-lev-davydov,education,УрФУ,2005-09,2009-06,BSc
+ru-vera-egorova,education,МИСиС,2004-09,2008-06,BSc
+ru-stepan-orlov,education,УрФУ,2003-09,2007-06,BSc
+ru-elina-stepanova,position,Проза-Банк,2011-01,2014-12,Специалист
+ru-elina-stepanova,education,СФУ,2009-09,2013-06,BSc
+ru-alena-uvarova,position,Гринвич-Энерго,2017-01,2020-12,Специалист
+ru-alena-uvarova,education,ТГУ,2012-09,2016-06,BSc
+ru-aleksei-seleznev,education,СФУ,2010-09,2014-06,BSc
+ru-ignat-sorokin,position,Газпром,2015-01,2018-12,Специалист
+ru-anna-iudina,position,Нева-Софт,2018-01,2021-12,Специалист
+ru-anna-iudina,education,РАНХиГС,2008-09,2012-06,BSc
+ru-mark-chernov,education,УрФУ,2008-09,2012-06,BSc
+ru-kseniia-ivanova,education,СФУ,2015-09,2019-06,BSc
+ru-stepan-davydov,position,Волга-Банк,2012-01,2015-12,Специалист
+ru-stepan-davydov,education,МГУ,2004-09,2008-06,BSc
+ru-sergei-denisov,education,ГУУ,2003-09,2007-06,BSc
+ru-kira-rodionova,position,Гринвич-Банк,2014-01,2017-12,Специалист
+ru-kira-rodionova,education,МГУ,2007-09,2011-06,BSc
+ru-semen-korolev,education,Станкин,2014-09,2018-06,BSc
+ru-marina-kuznetsova,position,Онега-Инвест,2009-01,2012-12,Специалист
+ru-marina-kuznetsova,education,ОмГУ,2008-09,2012-06,BSc
+ru-daria-zhukova,position,Волга-Ритейл,2016-01,2019-12,Специалист
+ru-daria-zhukova,position,Север-Ритейл,2016-01,2019-12,Специалист
+ru-daria-zhukova,education,ГУУ,2011-09,2015-06,BSc
+ru-valeriia-beliaeva,position,Гринвич-Логистика,2018-01,2021-12,Специалист
+ru-valeriia-beliaeva,education,МАДИ,2009-09,2013-06,BSc
+ru-timur-zakharov,education,Финансовый университет,2008-09,2012-06,BSc
+ru-zlata-lebedeva,position,Север-Сервис,2008-01,2011-12,Специалист
+ru-zlata-lebedeva,position,Гринвич-Пром,2008-01,2011-12,Специалист
+ru-zlata-lebedeva,education,Станкин,2009-09,2013-06,BSc
+ru-ilia-khokhlov,education,СФУ,2015-09,2019-06,BSc
+ru-eduard-lazarev,position,Онега-Лаб,2011-01,2014-12,Специалист
+ru-eduard-lazarev,education,ТГУ,2005-09,2009-06,BSc
+ru-snezhana-abramova,education,МГТУ им. Баумана,2010-09,2014-06,BSc
+ru-konstantin-novikov,position,Гринвич-Логистика,2007-01,2010-12,Специалист
+ru-konstantin-novikov,education,МГУ,2009-09,2013-06,BSc
+ru-roman-gromov,position,Ладога-Строй,2010-01,2013-12,Специалист
+ru-roman-gromov,education,СФУ,2013-09,2017-06,BSc
+ru-georgii-lebedev,position,Лукойл,2016-01,2019-12,Специалист
+ru-georgii-lebedev,education,МФТИ,2006-09,2010-06,BSc
+ru-mark-korolev,position,Проза-Телеком,2012-01,2015-12,Специалист
+ru-mark-korolev,education,ВАВТ,2013-09,2017-06,BSc
+ru-kirill-filatov,position,Север-Групп,2010-01,2013-12,Специалист
+ru-kirill-filatov,position,Онега-Тех,2010-01,2013-12,Специалист
+ru-kirill-filatov,education,МГУ,2012-09,2016-06,BSc
+ru-tatiana-kalinina,position,Онега-Тех,2006-01,2009-12,Специалист
+ru-tatiana-kalinina,education,СФУ,2009-09,2013-06,BSc
+ru-tatiana-kalinina,education,ГУУ,2016-09,2020-06,BSc
+ru-kristina-efimova,position,Волга-Пром,2012-01,2015-12,Специалист
+ru-kristina-efimova,education,МИСиС,2015-09,2019-06,BSc
+ru-semen-shestakov,education,Станкин,2006-09,2010-06,BSc
+ru-egor-abramov,position,Гринвич-Пром,2008-01,2011-12,Специалист
+ru-egor-abramov,education,Финансовый университет,2012-09,2016-06,BSc
+ru-iuliia-gromova,position,Волга-Тех,2019-01,2022-12,Специалист
+ru-iuliia-gromova,education,ВАВТ,2015-09,2019-06,BSc
+ru-konstantin-zhukov,position,Онега-Системы,2010-01,2013-12,Специалист
+ru-konstantin-zhukov,education,Станкин,2010-09,2014-06,BSc
+ru-stepan-savelev,position,Проза-Банк,2015-01,2018-12,Специалист
+ru-stepan-savelev,education,ТГУ,2003-09,2007-06,BSc
+ru-iaroslav-smirnov,education,Университет Иннополис,2010-09,2014-06,BSc
+ru-matvei-rybakov,education,Станкин,2006-09,2010-06,BSc
+ru-kirill-novikov,education,ОмГУ,2016-09,2020-06,BSc
+ru-sergei-vorobev,position,Нева-Холдинг,2010-01,2013-12,Специалист
+ru-sergei-vorobev,education,ИТМО,2008-09,2012-06,BSc
+ru-sergei-vorobev,education,ЮФУ,2003-09,2007-06,BSc
+ru-viktor-novikov,position,Гринвич-Банк,2014-01,2017-12,Специалист
+ru-viktor-novikov,education,РАНХиГС,2006-09,2010-06,BSc
+ru-viktor-novikov,education,МФТИ,2012-09,2016-06,BSc
+ru-larisa-kuznetsova,education,ТПУ,2015-09,2019-06,BSc
+ru-larisa-maksimova,position,Волга-Строй,2017-01,2020-12,Специалист
+ru-larisa-maksimova,position,Онега-Ритейл,2017-01,2020-12,Специалист
+ru-larisa-maksimova,education,ТГУ,2009-09,2013-06,BSc
+ru-larisa-maksimova,education,УГАТУ,2004-09,2008-06,BSc
+ru-aleksandr-medvedev,education,МФТИ,2004-09,2008-06,BSc
+ru-kseniia-vorobeva,position,Онега-Тех,2008-01,2011-12,Специалист
+ru-semen-fomin,education,ГУУ,2011-09,2015-06,BSc
+ru-semen-fomin,education,НГУ,2003-09,2007-06,BSc
+ru-kristina-kuznetsova,education,МИСиС,2005-09,2009-06,BSc
+ru-kirill-lebedev,position,Нева-Лаб,2011-01,2014-12,Специалист
+ru-iurii-lazarev,education,ТГУ,2009-09,2013-06,BSc
+ru-elina-saveleva,position,Волга-Решения,2008-01,2011-12,Специалист
+ru-elina-saveleva,position,Газпром,2008-01,2011-12,Специалист
+ru-elina-saveleva,education,МГТУ им. Баумана,2016-09,2020-06,BSc
+ru-iurii-bogdanov,position,Ладога-Пром,2012-01,2015-12,Специалист
+ru-iurii-bogdanov,education,ЮФУ,2016-09,2020-06,BSc
+ru-mariia-kiseleva,education,РУДН,2007-09,2011-06,BSc
+ru-ekaterina-vinogradova,position,Волга-Системы,2012-01,2015-12,Специалист
+ru-ekaterina-vinogradova,education,ЮФУ,2005-09,2009-06,BSc
+ru-nadezhda-tarasova,education,СФУ,2016-09,2020-06,BSc
+ru-larisa-fomina,position,Ладога-Софт,2017-01,2020-12,Специалист
+ru-larisa-fomina,education,Финансовый университет,2003-09,2007-06,BSc
+ru-ekaterina-guseva,education,МАДИ,2009-09,2013-06,BSc
+ru-regina-efimova,education,ЮФУ,2016-09,2020-06,BSc
+ru-snezhana-nikolaeva,education,РГУ нефти и газа,2004-09,2008-06,BSc
+ru-andrei-gavrilov,education,МИСиС,2013-09,2017-06,BSc
+ru-andrei-gavrilov,education,ГУУ,2008-09,2012-06,BSc
+ru-ekaterina-rybakova,education,Станкин,2006-09,2010-06,BSc
+ru-ekaterina-rybakova,education,РГУ нефти и газа,2012-09,2016-06,BSc
+ru-sofiia-mukhina,position,Тинькофф,2017-01,2020-12,Специалист
+ru-sofiia-mukhina,position,Ладога-Софт,2017-01,2020-12,Специалист
+ru-sofiia-mukhina,education,УГАТУ,2005-09,2009-06,BSc
+ru-iuliia-shcherbakova,position,Волга-Инвест,2014-01,2017-12,Специалист
+ru-iuliia-shcherbakova,education,Казанский НИТУ,2007-09,2011-06,BSc
+ru-regina-titova,position,Онега-Лаб,2006-01,2009-12,Специалист
+ru-regina-titova,education,МАДИ,2008-09,2012-06,BSc
+ru-kira-titova,education,МЭИ,2010-09,2014-06,BSc
+ru-kira-titova,education,ТГУ,2009-09,2013-06,BSc
+ru-ruslan-vinogradov,position,Ладога-Ритейл,2009-01,2012-12,Специалист
+ru-ruslan-vinogradov,education,РАНХиГС,2007-09,2011-06,BSc
+ru-stepan-kuznetsov,position,Лесной Банк,2018-01,2021-12,Специалист
+ru-stepan-kuznetsov,education,МАДИ,2010-09,2014-06,BSc
+ru-stepan-kuznetsov,education,НИЯУ МИФИ,2008-09,2012-06,BSc
+ru-pavel-stepanov,position,Ладога-Лаб,2008-01,2011-12,Специалист
+ru-pavel-stepanov,education,ИТМО,2014-09,2018-06,BSc
+ru-vera-borisova,position,Север-Системы,2010-01,2013-12,Специалист
+ru-vera-borisova,position,Нева-Логистика,2010-01,2013-12,Специалист
+ru-roman-fomin,position,Волга-Решения,2018-01,2021-12,Специалист
+ru-roman-fomin,education,МАДИ,2010-09,2014-06,BSc
+ru-roman-belov,position,Север-Логистика,2013-01,2016-12,Специалист
+ru-roman-belov,education,МАДИ,2007-09,2011-06,BSc
+ru-matvei-iudin,education,МГУ,2009-09,2013-06,BSc
+ru-daria-gavrilova,position,Ладога-Софт,2009-01,2012-12,Специалист
+ru-daria-gavrilova,position,Нева-Логистика,2009-01,2012-12,Специалист
+ru-daria-gavrilova,education,МЭИ,2004-09,2008-06,BSc
+ru-galina-kuznetsova,education,ННГУ,2009-09,2013-06,BSc
+ru-iaroslav-zhukov,position,Ладога-Холдинг,2016-01,2019-12,Специалист
+ru-iaroslav-zhukov,education,РГУ нефти и газа,2014-09,2018-06,BSc
+ru-taisiia-tarasova,position,Волга-Ритейл,2007-01,2010-12,Специалист
+ru-taisiia-tarasova,education,МГТУ им. Баумана,2009-09,2013-06,BSc
+ru-milana-fedorova,position,Ладога-Банк,2015-01,2018-12,Специалист
+ru-milana-fedorova,education,ТГУ,2011-09,2015-06,BSc
+ru-eduard-smirnov,education,МГУ,2009-09,2013-06,BSc
+ru-inna-khokhlova,position,Ладога-Консалтинг,2019-01,2022-12,Специалист
+ru-savelii-rybakov,position,Север-Тех,2009-01,2012-12,Специалист
+ru-larisa-smirnova,education,ТГУ,2011-09,2015-06,BSc
+ru-anna-poliakova,position,Гринвич-Софт,2014-01,2017-12,Специалист
+ru-anna-poliakova,education,ТГУ,2009-09,2013-06,BSc
+ru-leonid-denisov,position,Онега-Пром,2017-01,2020-12,Специалист
+ru-leonid-denisov,education,ИТМО,2013-09,2017-06,BSc
+ru-nina-rybakova,education,ОмГУ,2016-09,2020-06,BSc
+ru-ivan-volkov,position,Онега-Лаб,2015-01,2018-12,Специалист
+ru-ivan-volkov,education,МИРЭА,2005-09,2009-06,BSc
+ru-ivan-volkov,education,МАДИ,2015-09,2019-06,BSc
+ru-aleksandr-rybakov,education,РАНХиГС,2011-09,2015-06,BSc
+ru-boris-novikov,position,Wildberries,2017-01,2020-12,Специалист
+ru-boris-novikov,education,РУДН,2006-09,2010-06,BSc
+ru-kira-guseva,position,Гринвич-Логистика,2013-01,2016-12,Специалист
+ru-kira-guseva,position,Волга-Холдинг,2013-01,2016-12,Специалист
+ru-anton-shestakov,position,Онега-Торг,2013-01,2016-12,Специалист
+ru-georgii-davydov,education,Университет Иннополис,2003-09,2007-06,BSc
+ru-kirill-tsarev,position,Гринвич-Групп,2013-01,2016-12,Специалист
+ru-kirill-tsarev,position,Нева-Ритейл,2013-01,2016-12,Специалист
+ru-kirill-tsarev,education,Финансовый университет,2011-09,2015-06,BSc
+ru-nikita-vorobev,education,РЭУ им. Плеханова,2009-09,2013-06,BSc
+ru-nikita-vorobev,education,МГАВМиБ,2013-09,2017-06,BSc
+ru-viktor-ovchinnikov,education,МГТУ им. Баумана,2007-09,2011-06,BSc
+ru-konstantin-iakovlev,position,Гринвич-Логистика,2014-01,2017-12,Специалист
+ru-mikhail-shcherbakov,position,Проза-Телеком,2017-01,2020-12,Специалист
+ru-mikhail-shcherbakov,education,ОмГУ,2005-09,2009-06,BSc
+ru-aleksei-lebedev,education,РАНХиГС,2004-09,2008-06,BSc
+ru-oleg-gavrilov,position,Проза-Ритейл,2013-01,2016-12,Специалист
+ru-oleg-gavrilov,education,РУДН,2007-09,2011-06,BSc
+ru-iuliia-maksimova,education,ГУУ,2010-09,2014-06,BSc
+ru-lidiia-kozlova,position,Нева-Холдинг,2006-01,2009-12,Специалист
+ru-lidiia-kozlova,education,РГУ нефти и газа,2014-09,2018-06,BSc
+ru-polina-komarova,position,Волга-Логистика,2013-01,2016-12,Специалист
+ru-polina-komarova,education,УГАТУ,2012-09,2016-06,BSc
+ru-denis-korolev,position,Север-Тех,2009-01,2012-12,Специалист
+ru-denis-korolev,education,УГАТУ,2008-09,2012-06,BSc
+ru-denis-korolev,education,МГАВМиБ,2006-09,2010-06,BSc
+ru-oksana-rybakova,position,Онега-Ритейл,2009-01,2012-12,Специалист
+ru-oksana-rybakova,education,МГАВМиБ,2016-09,2020-06,BSc
+ru-savelii-nazarov,education,ГУУ,2012-09,2016-06,BSc
+ru-olga-prokhorova,position,Онега-Торг,2016-01,2019-12,Специалист
+ru-olga-prokhorova,education,ЮФУ,2013-09,2017-06,BSc
+ru-inna-iudina,position,Лукойл,2017-01,2020-12,Специалист
+ru-inna-iudina,position,Ладога-Лаб,2017-01,2020-12,Специалист
+ru-vladimir-voronov,position,Гринвич-Консалтинг,2008-01,2011-12,Специалист
+ru-uliana-kiseleva,position,Волга-Системы,2018-01,2021-12,Специалист
+ru-ilia-ignatov,position,Ладога-Пром,2016-01,2019-12,Специалист
+ru-ilia-ignatov,position,Гринвич-Ритейл,2016-01,2019-12,Специалист
+ru-vadim-morozov,education,РГУ нефти и газа,2005-09,2009-06,BSc
+ru-anna-zaitseva,position,Гринвич-Групп,2008-01,2011-12,Специалист
+ru-anna-zaitseva,education,МИСиС,2015-09,2019-06,BSc
+ru-dmitrii-komarov,education,СФУ,2007-09,2011-06,BSc
+ru-liudmila-kiseleva,education,ОмГУ,2004-09,2008-06,BSc
+ru-sergei-ovchinnikov,position,Волга-Энерго,2008-01,2011-12,Специалист
+ru-sergei-ovchinnikov,position,Онега-Инвест,2008-01,2011-12,Специалист
+ru-tatiana-medvedeva,position,Проза-Телеком,2013-01,2016-12,Специалист
+ru-tatiana-medvedeva,education,ВАВТ,2006-09,2010-06,BSc
+ru-vladimir-vorobev,position,Ладога-Софт,2010-01,2013-12,Специалист
+ru-vladimir-vorobev,education,УГАТУ,2010-09,2014-06,BSc
+ru-fedor-uvarov,position,Север-Медиа,2017-01,2020-12,Специалист
+ru-fedor-uvarov,education,ННГУ,2010-09,2014-06,BSc
+ru-egor-zhukov,education,УГАТУ,2016-09,2020-06,BSc
+ru-vadim-fomin,position,Гринвич-Ритейл,2010-01,2013-12,Специалист
+ru-polina-selezneva,position,Онега-Системы,2006-01,2009-12,Специалист
+ru-polina-selezneva,position,Нева-Тех,2006-01,2009-12,Специалист
+ru-polina-selezneva,education,МИСиС,2014-09,2018-06,BSc
+ru-aleksei-panov,education,МИСиС,2013-09,2017-06,BSc
+ru-eduard-ovchinnikov,position,Гринвич-Логистика,2014-01,2017-12,Специалист
+ru-eduard-ovchinnikov,education,МИСиС,2005-09,2009-06,BSc
+ru-lev-nikolaev,education,ГУУ,2004-09,2008-06,BSc
+ru-kira-shestakova,education,ННГУ,2013-09,2017-06,BSc
+ru-sergei-gusev,position,Нева-Строй,2010-01,2013-12,Специалист
+ru-sergei-gusev,education,ГУУ,2016-09,2020-06,BSc
+ru-irina-ivanova,education,ЮФУ,2007-09,2011-06,BSc
+ru-ilia-lazarev,position,Сколтех,2010-01,2013-12,Специалист
+ru-ilia-lazarev,education,МИСиС,2016-09,2020-06,BSc
+ru-liudmila-iakovleva,position,Лесной Банк,2017-01,2020-12,Специалист
+ru-liudmila-iakovleva,education,РАНХиГС,2011-09,2015-06,BSc
+ru-liudmila-iakovleva,education,ГУУ,2009-09,2013-06,BSc
+ru-natalia-panova,education,ННГУ,2003-09,2007-06,BSc
+ru-oksana-chernova,position,Волга-Ритейл,2007-01,2010-12,Специалист
+ru-oksana-chernova,position,Ладога-Энерго,2007-01,2010-12,Специалист
+ru-oksana-chernova,education,ТПУ,2005-09,2009-06,BSc
+ru-oksana-chernova,education,Финансовый университет,2011-09,2015-06,BSc
+ru-zakhar-novikov,education,РГУ нефти и газа,2003-09,2007-06,BSc
+ru-daria-beliaeva,education,НГУ,2012-09,2016-06,BSc
+ru-daria-beliaeva,education,МГАВМиБ,2014-09,2018-06,BSc
+ru-ruslan-iakovlev,education,ИТМО,2004-09,2008-06,BSc
+ru-nadezhda-lebedeva,position,Гринвич-Софт,2008-01,2011-12,Специалист
+ru-nadezhda-lebedeva,education,МИРЭА,2013-09,2017-06,BSc
+ru-anna-popova,position,Ладога-Медиа,2006-01,2009-12,Специалист
+ru-anna-popova,education,РГУ нефти и газа,2006-09,2010-06,BSc
+ru-viktor-fomin,education,МЭИ,2016-09,2020-06,BSc
+ru-zhanna-rybakova,position,Проза-Пресс,2018-01,2021-12,Специалист
+ru-zhanna-rybakova,position,Север-Холдинг,2018-01,2021-12,Специалист
+ru-zhanna-rybakova,education,МГАВМиБ,2014-09,2018-06,BSc
+ru-olga-denisova,position,Ладога-Системы,2011-01,2014-12,Специалист
+ru-iaroslav-filatov,position,Онега-Телеком,2016-01,2019-12,Специалист
+ru-iaroslav-filatov,education,УГАТУ,2003-09,2007-06,BSc
+ru-sofiia-ivanova,position,Волга-Инвест,2011-01,2014-12,Специалист
+ru-georgii-smirnov,education,РАНХиГС,2015-09,2019-06,BSc
+ru-vadim-medvedev,education,МГАВМиБ,2014-09,2018-06,BSc
+ru-leonid-kalinin,position,Север-Лаб,2018-01,2021-12,Специалист
+ru-leonid-kalinin,education,МГАВМиБ,2016-09,2020-06,BSc
+ru-boris-fedorov,education,МГАВМиБ,2016-09,2020-06,BSc
+ru-tatiana-efimova,position,Ладога-Сервис,2010-01,2013-12,Специалист
+ru-tatiana-efimova,position,Ладога-Ритейл,2010-01,2013-12,Специалист
+ru-inna-gromova,position,Ладога-Системы,2017-01,2020-12,Специалист
+ru-inna-gromova,education,РЭУ им. Плеханова,2005-09,2009-06,BSc
+ru-milana-nazarova,position,Гринвич-Тех,2007-01,2010-12,Специалист
+ru-milana-nazarova,education,МИРЭА,2009-09,2013-06,BSc
+ru-iaroslav-orlov,position,Ладога-Энерго,2016-01,2019-12,Специалист
+ru-iaroslav-orlov,education,ЮФУ,2009-09,2013-06,BSc
+ru-roman-gusev,education,МИСиС,2006-09,2010-06,BSc
+ru-roman-gusev,education,ОмГУ,2012-09,2016-06,BSc
+ru-ekaterina-shcherbakova,position,Нева-Инвест,2015-01,2018-12,Специалист
+ru-ekaterina-shcherbakova,education,Финансовый университет,2012-09,2016-06,BSc
+ru-ekaterina-shcherbakova,education,ВАВТ,2011-09,2015-06,BSc
+ru-aleksei-kuznetsov,education,МГАВМиБ,2007-09,2011-06,BSc
+ru-leonid-osipov,position,Ладога-Системы,2015-01,2018-12,Специалист
+ru-leonid-osipov,education,РУДН,2003-09,2007-06,BSc
+ru-andrei-rodionov,position,Яндекс,2006-01,2009-12,Специалист
+ru-elena-denisova,education,Казанский НИТУ,2006-09,2010-06,BSc
+ru-lidiia-abramova,education,РУДН,2007-09,2011-06,BSc
+ru-lidiia-abramova,education,ВАВТ,2015-09,2019-06,BSc
+ru-anna-khokhlova,education,МГАВМиБ,2003-09,2007-06,BSc
+ru-anna-khokhlova,education,ИТМО,2012-09,2016-06,BSc
+ru-mark-beliaev,education,МГУ,2007-09,2011-06,BSc
+ru-mark-beliaev,education,УрФУ,2007-09,2011-06,BSc
+ru-zlata-rodionova,position,Ладога-Банк,2017-01,2020-12,Специалист
+ru-zlata-rodionova,education,МГАВМиБ,2016-09,2020-06,BSc
+ru-irina-filatova,position,Онега-Лаб,2017-01,2020-12,Специалист
+ru-irina-filatova,position,Ладога-Сервис,2017-01,2020-12,Специалист
+ru-irina-filatova,education,МГСУ,2010-09,2014-06,BSc
+ru-zhanna-ignatova,education,РГУ нефти и газа,2015-09,2019-06,BSc
+ru-zhanna-ignatova,education,МФТИ,2005-09,2009-06,BSc
+ru-ruslan-seleznev,position,Нева-Торг,2016-01,2019-12,Специалист
+ru-ruslan-seleznev,education,ИТМО,2006-09,2010-06,BSc
+ru-alisa-gavrilova,education,ИТМО,2016-09,2020-06,BSc
+ru-alena-medvedeva,position,Гринвич-Пром,2011-01,2014-12,Специалист
+ru-alena-medvedeva,position,Север-Консалтинг,2011-01,2014-12,Специалист
+ru-petr-abramov,position,Проза-Банк,2010-01,2013-12,Специалист
+ru-larisa-novikova,position,Нева-Холдинг,2018-01,2021-12,Специалист
+ru-larisa-novikova,education,МГУ,2014-09,2018-06,BSc
+ru-oksana-lazareva,education,МГСУ,2005-09,2009-06,BSc
+ru-snezhana-vorobeva,position,Нева-Торг,2019-01,2022-12,Специалист
+ru-snezhana-vorobeva,education,МФТИ,2007-09,2011-06,BSc
+ru-liudmila-ovchinnikova,position,Яндекс,2018-01,2021-12,Специалист
+ru-iaroslav-gromov,education,ОмГУ,2012-09,2016-06,BSc
+ru-boris-fomin,education,ТПУ,2014-09,2018-06,BSc
+ru-matvei-ivanov,position,Лукойл,2017-01,2020-12,Специалист
+ru-matvei-ivanov,education,МГУ,2003-09,2007-06,BSc
+ru-lidiia-osipova,position,Онега-Телеком,2013-01,2016-12,Специалист
+ru-lidiia-osipova,education,Финансовый университет,2009-09,2013-06,BSc
+ru-vladimir-medvedev,position,Гринвич-Телеком,2008-01,2011-12,Специалист
+ru-vladimir-medvedev,education,МИРЭА,2005-09,2009-06,BSc
+ru-inna-ivanova,position,Нева-Пром,2008-01,2011-12,Специалист
+ru-inna-ivanova,education,МИРЭА,2008-09,2012-06,BSc
+ru-viktor-seleznev,position,Гринвич-Тех,2007-01,2010-12,Специалист
+ru-viktor-seleznev,education,ЮФУ,2011-09,2015-06,BSc
+ru-boris-gromov,position,Нева-Логистика,2019-01,2022-12,Специалист
+ru-sofiia-fedorova,position,Север-Медиа,2015-01,2018-12,Специалист
+ru-sofiia-fedorova,education,РГУ нефти и газа,2003-09,2007-06,BSc
+ru-aleksandr-beliaev,position,Нева-Инвест,2008-01,2011-12,Специалист
+ru-aleksandr-beliaev,education,ЮФУ,2016-09,2020-06,BSc
+ru-marina-komarova,education,МГАВМиБ,2003-09,2007-06,BSc
+ru-marina-komarova,education,МИРЭА,2005-09,2009-06,BSc
+ru-svetlana-kiseleva,position,Ладога-Пром,2016-01,2019-12,Специалист
+ru-svetlana-kiseleva,position,Гринвич-Энерго,2016-01,2019-12,Специалист
+ru-svetlana-kiseleva,education,ИТМО,2012-09,2016-06,BSc
+ru-mariia-shestakova,education,НГУ,2014-09,2018-06,BSc
+ru-ruslan-nazarov,position,Ладога-Банк,2011-01,2014-12,Специалист
+ru-polina-kiseleva,education,ЮФУ,2013-09,2017-06,BSc
+ru-zakhar-denisov,position,Волга-Системы,2009-01,2012-12,Специалист
+ru-zakhar-denisov,education,ННГУ,2010-09,2014-06,BSc
+ru-nikita-efimov,position,Нева-Холдинг,2016-01,2019-12,Специалист
+ru-nikita-efimov,education,МГАВМиБ,2016-09,2020-06,BSc
+ru-georgii-prokhorov,education,ИТМО,2003-09,2007-06,BSc
+ru-matvei-kuznetsov,education,МГСУ,2004-09,2008-06,BSc
+ru-matvei-kuznetsov,education,МИРЭА,2016-09,2020-06,BSc
+ru-andrei-volkov,education,НГУ,2010-09,2014-06,BSc
+ru-galina-panova,position,Ладога-Торг,2011-01,2014-12,Специалист
+ru-galina-panova,position,Нева-Холдинг,2011-01,2014-12,Специалист
+ru-eva-rodionova,position,Ладога-Строй,2011-01,2014-12,Специалист
+ru-tatiana-fedorova,education,МИСиС,2014-09,2018-06,BSc
+ru-vladimir-savelev,position,Онега-Тех,2016-01,2019-12,Специалист
+ru-vladimir-savelev,education,МГАВМиБ,2012-09,2016-06,BSc
+ru-regina-fomina,position,Гринвич-Групп,2016-01,2019-12,Специалист
+ru-regina-fomina,education,МГАВМиБ,2006-09,2010-06,BSc
+ru-liudmila-zhukova,position,Волга-Системы,2011-01,2014-12,Специалист
+ru-gleb-efimov,position,Ладога-Системы,2008-01,2011-12,Специалист
+ru-gleb-efimov,education,ОмГУ,2005-09,2009-06,BSc
+ru-gleb-efimov,education,ВАВТ,2009-09,2013-06,BSc
+ru-semen-denisov,education,ВАВТ,2006-09,2010-06,BSc
+ru-semen-denisov,education,ННГУ,2006-09,2010-06,BSc
+ru-pavel-zakharov,position,Ладога-Энерго,2017-01,2020-12,Специалист
+ru-pavel-zakharov,education,МИСиС,2011-09,2015-06,BSc
+ru-pavel-zakharov,education,НГУ,2006-09,2010-06,BSc
+ru-marina-kozlova,education,ЮФУ,2008-09,2012-06,BSc
+ru-marina-kozlova,education,УГАТУ,2008-09,2012-06,BSc
+ru-diana-kozlova,education,МГУ,2008-09,2012-06,BSc
+ru-mikhail-beliaev,position,Нева-Ритейл,2011-01,2014-12,Специалист
+ru-mikhail-beliaev,education,МИСиС,2014-09,2018-06,BSc
+ru-gleb-shestakov,education,ЮФУ,2010-09,2014-06,BSc
+ru-gleb-shestakov,education,Финансовый университет,2012-09,2016-06,BSc
+ru-eduard-orlov,position,Волга-Энерго,2018-01,2021-12,Специалист
+ru-zlata-saveleva,position,Гринвич-Банк,2016-01,2019-12,Специалист
+ru-zlata-saveleva,education,РГУ нефти и газа,2014-09,2018-06,BSc
+ru-marina-shcherbakova,position,Север-Медиа,2013-01,2016-12,Специалист
+ru-konstantin-iudin,position,Север-Консалтинг,2008-01,2011-12,Специалист
+ru-konstantin-iudin,position,Сколтех,2008-01,2011-12,Специалист
+ru-konstantin-iudin,education,ОмГУ,2004-09,2008-06,BSc
+ru-egor-davydov,position,Гринвич-Системы,2010-01,2013-12,Специалист
+ru-egor-davydov,position,Лукойл,2010-01,2013-12,Специалист
+ru-petr-kalinin,position,Ладога-Сервис,2019-01,2022-12,Специалист
+ru-alena-voronova,education,ЮФУ,2014-09,2018-06,BSc
+ru-alena-voronova,education,НГУ,2006-09,2010-06,BSc
+ru-egor-borisov,position,Ладога-Банк,2009-01,2012-12,Специалист
+ru-egor-borisov,education,РУДН,2016-09,2020-06,BSc
+ru-marina-khokhlova,position,Гринвич-Пром,2014-01,2017-12,Специалист
+ru-marina-khokhlova,education,НИЯУ МИФИ,2006-09,2010-06,BSc
+ru-kseniia-zaitseva,position,Wildberries,2007-01,2010-12,Специалист
+ru-kseniia-zaitseva,education,ВАВТ,2004-09,2008-06,BSc
+ru-kseniia-zaitseva,education,Финансовый университет,2007-09,2011-06,BSc
+ru-taisiia-borisova,position,Волга-Ритейл,2011-01,2014-12,Специалист
+ru-taisiia-borisova,position,Нева-Строй,2011-01,2014-12,Специалист
+ru-taisiia-borisova,education,РУДН,2003-09,2007-06,BSc
+ru-maksim-komarov,position,Волга-Групп,2006-01,2009-12,Специалист
+ru-maksim-komarov,education,УГАТУ,2009-09,2013-06,BSc
+ru-vadim-iudin,education,МИСиС,2005-09,2009-06,BSc
+ru-platon-ignatov,position,Нева-Решения,2011-01,2014-12,Специалист
+ru-platon-ignatov,education,РГУ нефти и газа,2012-09,2016-06,BSc
+ru-platon-ignatov,education,НГУ,2010-09,2014-06,BSc
+ru-polina-medvedeva,position,Ладога-Групп,2015-01,2018-12,Специалист
+ru-polina-medvedeva,position,Ладога-Строй,2015-01,2018-12,Специалист
+ru-roman-tarasov,position,Гринвич-Групп,2010-01,2013-12,Специалист
+ru-galina-borisova,position,Проза-Пресс,2017-01,2020-12,Специалист
+ru-valeriia-gromova,position,Ладога-Системы,2014-01,2017-12,Специалист
+ru-valeriia-gromova,education,УрФУ,2014-09,2018-06,BSc
+ru-milana-kiseleva,position,Яндекс,2007-01,2010-12,Специалист
+ru-galina-popova,position,Нева-Решения,2017-01,2020-12,Специалист
+ru-galina-popova,education,ИТМО,2014-09,2018-06,BSc
+ru-alisa-nazarova,position,Гринвич-Групп,2017-01,2020-12,Специалист
+ru-alisa-nazarova,education,МГЮА,2013-09,2017-06,BSc
+ru-uliana-poliakova,position,Нева-Строй,2014-01,2017-12,Специалист
+ru-uliana-poliakova,education,УГАТУ,2007-09,2011-06,BSc
+ru-uliana-poliakova,education,МГУ,2006-09,2010-06,BSc
+ru-ruslan-gavrilov,position,Ладога-Пром,2018-01,2021-12,Специалист
+ru-ruslan-gavrilov,position,Онега-Строй,2018-01,2021-12,Специалист
+ru-ruslan-gavrilov,education,Финансовый университет,2007-09,2011-06,BSc
+ru-ruslan-gavrilov,education,МЭИ,2004-09,2008-06,BSc
+ru-savelii-iudin,education,ЮФУ,2013-09,2017-06,BSc
+ru-ignat-tarasov,position,Ладога-Сервис,2007-01,2010-12,Специалист
+ru-viktor-korolev,position,Волга-Пром,2017-01,2020-12,Специалист
+ru-viktor-korolev,education,ИТМО,2013-09,2017-06,BSc
+ru-diana-prokhorova,position,Волга-Системы,2009-01,2012-12,Специалист
+ru-diana-prokhorova,education,ОмГУ,2004-09,2008-06,BSc
+ru-diana-prokhorova,education,РГУ нефти и газа,2016-09,2020-06,BSc
+ru-valeriia-tarasova,education,Финансовый университет,2003-09,2007-06,BSc
+ru-iuliia-shestakova,position,Гринвич-Капитал,2019-01,2022-12,Специалист
+ru-iuliia-shestakova,education,МЭИ,2011-09,2015-06,BSc
+ru-petr-filatov,position,Нева-Капитал,2008-01,2011-12,Специалист
+ru-petr-filatov,education,ИТМО,2010-09,2014-06,BSc
+ru-tatiana-bogdanova,education,ННГУ,2012-09,2016-06,BSc
+ru-kristina-zaitseva,position,Нева-Инвест,2006-01,2009-12,Специалист
+ru-kristina-zaitseva,education,ННГУ,2011-09,2015-06,BSc
+ru-kristina-zaitseva,education,МИРЭА,2012-09,2016-06,BSc
+ru-vadim-gromov,position,Проза-Банк,2010-01,2013-12,Специалист
+ru-snezhana-maksimova,education,УГАТУ,2004-09,2008-06,BSc
+ru-iurii-zhukov,position,Онега-Консалтинг,2016-01,2019-12,Специалист
+ru-konstantin-lazarev,education,МГСУ,2012-09,2016-06,BSc
+ru-konstantin-lazarev,education,ОмГУ,2005-09,2009-06,BSc
+ru-iaroslav-maksimov,education,МГСУ,2005-09,2009-06,BSc
+ru-iaroslav-maksimov,education,ОмГУ,2015-09,2019-06,BSc
+ru-semen-mukhin,education,ТПУ,2015-09,2019-06,BSc
+ru-aleksei-chernov,position,Газпром,2019-01,2022-12,Специалист
+ru-aleksei-chernov,education,МЭИ,2014-09,2018-06,BSc
+ru-platon-poliakov,education,МИРЭА,2009-09,2013-06,BSc
+ru-platon-poliakov,education,ВАВТ,2007-09,2011-06,BSc
+ru-dmitrii-sorokin,position,Гринвич-Консалтинг,2016-01,2019-12,Специалист
+ru-dmitrii-sorokin,education,МФТИ,2010-09,2014-06,BSc
+ru-dmitrii-sorokin,education,Финансовый университет,2015-09,2019-06,BSc
+ru-marina-denisova,education,ИТМО,2007-09,2011-06,BSc
+ru-elina-kalinina,position,Гринвич-Ритейл,2012-01,2015-12,Специалист
+ru-elina-kalinina,education,МИРЭА,2007-09,2011-06,BSc
+ru-elina-kalinina,education,Казанский НИТУ,2006-09,2010-06,BSc
+ru-mark-iakovlev,position,Онега-Строй,2008-01,2011-12,Специалист
+ru-mark-iakovlev,education,ОмГУ,2013-09,2017-06,BSc
+ru-mark-iakovlev,education,ЮФУ,2004-09,2008-06,BSc
+ru-lidiia-tarasova,education,УГАТУ,2014-09,2018-06,BSc
+ru-olga-vorobeva,education,МИРЭА,2016-09,2020-06,BSc
+ru-olga-vorobeva,education,РУДН,2004-09,2008-06,BSc
+ru-petr-panov,position,Ладога-Инвест,2007-01,2010-12,Специалист
+ru-petr-panov,education,ВАВТ,2014-09,2018-06,BSc
+ru-anna-vinogradova,education,ННГУ,2007-09,2011-06,BSc
+ru-maksim-zakharov,position,Онега-Пром,2014-01,2017-12,Специалист
+ru-maksim-zakharov,education,ИТМО,2011-09,2015-06,BSc
+ru-semen-gromov,position,Проза-Телеком,2006-01,2009-12,Специалист
+ru-oksana-guseva,education,ЮФУ,2012-09,2016-06,BSc
+ru-kristina-shcherbakova,position,Гринвич-Групп,2008-01,2011-12,Специалист
+ru-kristina-shcherbakova,education,ВАВТ,2006-09,2010-06,BSc
+ru-mikhail-komarov,position,Гринвич-Капитал,2011-01,2014-12,Специалист
+ru-denis-iudin,education,ЮФУ,2015-09,2019-06,BSc
+ru-leonid-chernov,position,Север-Торг,2011-01,2014-12,Специалист
+ru-leonid-chernov,position,Проза-Ритейл,2011-01,2014-12,Специалист
+ru-vladimir-lebedev,education,ИТМО,2007-09,2011-06,BSc
+ru-mikhail-korolev,position,Ладога-Сервис,2012-01,2015-12,Специалист
+ru-viktoriia-saveleva,education,МГСУ,2011-09,2015-06,BSc
+ru-daria-stepanova,position,Гринвич-Групп,2009-01,2012-12,Специалист
+ru-daria-stepanova,education,МГУ,2010-09,2014-06,BSc
+ru-alisa-medvedeva,position,Газпром,2017-01,2020-12,Специалист
+ru-alisa-medvedeva,position,Проза-Телеком,2017-01,2020-12,Специалист
+ru-vadim-tarasov,position,Лукойл,2014-01,2017-12,Специалист
+ru-vadim-tarasov,education,ННГУ,2016-09,2020-06,BSc
+ru-ivan-rodionov,position,Гринвич-Банк,2013-01,2016-12,Специалист
+ru-ivan-rodionov,position,Ладога-Системы,2013-01,2016-12,Специалист
+ru-ivan-rodionov,education,ТПУ,2006-09,2010-06,BSc
+ru-svetlana-selezneva,position,Ладога-Строй,2015-01,2018-12,Специалист
+ru-svetlana-selezneva,education,Финансовый университет,2010-09,2014-06,BSc
+ru-ignat-stepanov,position,Ozon,2017-01,2020-12,Специалист
+ru-ignat-stepanov,education,МГУ,2016-09,2020-06,BSc
+ru-anton-stepanov,position,Нева-Ритейл,2018-01,2021-12,Специалист
+ru-anton-stepanov,education,ВАВТ,2016-09,2020-06,BSc
+ru-anna-smirnova,position,Гринвич-Групп,2014-01,2017-12,Специалист
+ru-anna-smirnova,education,ТПУ,2014-09,2018-06,BSc
+ru-dmitrii-gavrilov,education,КФУ,2008-09,2012-06,BSc
+ru-dmitrii-gavrilov,education,МЭИ,2009-09,2013-06,BSc
+ru-galina-kalinina,education,МЭИ,2015-09,2019-06,BSc
+ru-polina-egorova,position,Север-Консалтинг,2011-01,2014-12,Специалист
+ru-polina-egorova,position,Ладога-Инвест,2011-01,2014-12,Специалист
+ru-mark-bogdanov,education,НГУ,2016-09,2020-06,BSc
+ru-nina-selezneva,position,Ладога-Софт,2012-01,2015-12,Специалист
+ru-nina-selezneva,education,УГАТУ,2007-09,2011-06,BSc
+ru-savelii-poliakov,position,Ладога-Строй,2017-01,2020-12,Специалист
+ru-andrei-prokhorov,position,Нева-Пром,2016-01,2019-12,Специалист
+ru-inna-denisova,education,ТПУ,2011-09,2015-06,BSc
+ru-inna-denisova,education,УрФУ,2008-09,2012-06,BSc
+ru-alisa-iudina,position,Нева-Пром,2007-01,2010-12,Специалист
+ru-alisa-iudina,education,РГУ нефти и газа,2016-09,2020-06,BSc
+ru-matvei-zakharov,position,Онега-Пром,2006-01,2009-12,Специалист
+ru-matvei-zakharov,education,МФТИ,2013-09,2017-06,BSc
+ru-kirill-lazarev,position,Газпром,2019-01,2022-12,Специалист
+ru-kirill-lazarev,position,Север-Логистика,2019-01,2022-12,Специалист
+ru-kirill-lazarev,education,ННГУ,2012-09,2016-06,BSc
+ru-iuliia-voronova,position,Онега-Инвест,2008-01,2011-12,Специалист
+ru-ivan-efimov,education,ННГУ,2014-09,2018-06,BSc
+ru-oleg-gusev,education,РГУ нефти и газа,2011-09,2015-06,BSc
+ru-anton-novikov,position,Ладога-Строй,2015-01,2018-12,Специалист
+ru-anton-novikov,position,Нева-Тех,2015-01,2018-12,Специалист
+ru-roman-uvarov,position,Север-Системы,2019-01,2022-12,Специалист
+ru-roman-uvarov,education,МГУ,2005-09,2009-06,BSc
+ru-iuliia-osipova,position,Гринвич-Банк,2018-01,2021-12,Специалист
+ru-iuliia-osipova,education,ОмГУ,2006-09,2010-06,BSc
+ru-ilia-smirnov,education,ННГУ,2012-09,2016-06,BSc
+ru-mark-volkov,position,Волга-Групп,2013-01,2016-12,Специалист
+ru-mark-volkov,education,РГУ нефти и газа,2016-09,2020-06,BSc
+ru-snezhana-shcherbakova,position,Нева-Ритейл,2009-01,2012-12,Специалист
+ru-snezhana-shcherbakova,education,РУДН,2011-09,2015-06,BSc
+ru-zhanna-zaitseva,education,МФТИ,2014-09,2018-06,BSc
+ru-zhanna-zaitseva,education,РГУ нефти и газа,2006-09,2010-06,BSc
+ru-polina-sorokina,education,МГСУ,2008-09,2012-06,BSc
+ru-polina-sorokina,education,ОмГУ,2014-09,2018-06,BSc
+ru-pavel-nazarov,education,МИРЭА,2014-09,2018-06,BSc
+ru-georgii-beliaev,position,Север-Строй,2008-01,2011-12,Специалист
+ru-georgii-beliaev,education,ИТМО,2007-09,2011-06,BSc
+ru-daria-osipova,position,Ладога-Системы,2018-01,2021-12,Специалист
+ru-daria-osipova,education,УрФУ,2009-09,2013-06,BSc
+ru-oleg-tsarev,position,Ладога-Строй,2013-01,2016-12,Специалист
+ru-oleg-tsarev,education,МГСУ,2012-09,2016-06,BSc
+ru-uliana-saveleva,position,Лесной Банк,2013-01,2016-12,Специалист
+ru-uliana-saveleva,education,МГСУ,2004-09,2008-06,BSc
+ru-valeriia-rodionova,position,Нева-Торг,2009-01,2012-12,Специалист
+ru-valeriia-rodionova,education,РГУ нефти и газа,2009-09,2013-06,BSc
+ru-valeriia-rodionova,education,МФТИ,2003-09,2007-06,BSc
+ru-oleg-rodionov,education,Московский Политех,2004-09,2008-06,BSc
+ru-ivan-poliakov,position,Ладога-Холдинг,2017-01,2020-12,Специалист
+ru-ivan-poliakov,education,МЭИ,2004-09,2008-06,BSc
+ru-boris-bogdanov,position,Онега-Консалтинг,2016-01,2019-12,Специалист
+ru-boris-bogdanov,position,Волга-Системы,2016-01,2019-12,Специалист
+ru-boris-bogdanov,education,ВАВТ,2008-09,2012-06,BSc
+ru-georgii-gusev,position,Нева-Торг,2012-01,2015-12,Специалист
+ru-georgii-gusev,education,МФТИ,2005-09,2009-06,BSc
+ru-viktoriia-panova,position,Гринвич-Строй,2019-01,2022-12,Специалист
+ru-viktoriia-panova,education,РГУ нефти и газа,2003-09,2007-06,BSc
+ru-polina-poliakova,education,ТПУ,2006-09,2010-06,BSc
+ru-polina-poliakova,education,МГСУ,2010-09,2014-06,BSc
+ru-roman-borisov,education,НИЯУ МИФИ,2013-09,2017-06,BSc
+ru-anna-ignatova,position,МТС,2006-01,2009-12,Специалист
+ru-nikita-ovchinnikov,education,Казанский НИТУ,2009-09,2013-06,BSc
+ru-ignat-morozov,position,Волга-Энерго,2015-01,2018-12,Специалист
+ru-ignat-morozov,education,ОмГУ,2015-09,2019-06,BSc
+ru-iurii-tsarev,position,Волга-Торг,2014-01,2017-12,Специалист
+ru-taisiia-nazarova,position,Гринвич-Банк,2009-01,2012-12,Специалист
+ru-taisiia-nazarova,position,Ладога-Тех,2009-01,2012-12,Специалист
+ru-taisiia-nazarova,education,ТПУ,2013-09,2017-06,BSc
+ru-milana-medvedeva,position,Гринвич-Тех,2011-01,2014-12,Специалист
+ru-milana-medvedeva,position,Ладога-Логистика,2011-01,2014-12,Специалист
+ru-milana-medvedeva,education,РУДН,2008-09,2012-06,BSc
+ru-boris-filatov,education,МИРЭА,2014-09,2018-06,BSc
+ru-anton-morozov,position,Волга-Системы,2013-01,2016-12,Специалист
+ru-anton-morozov,education,МГУ,2008-09,2012-06,BSc
+ru-anton-kiselev,position,Гринвич-Консалтинг,2015-01,2018-12,Специалист
+ru-anton-kiselev,education,РУДН,2016-09,2020-06,BSc
+ru-anton-kiselev,education,МГСУ,2007-09,2011-06,BSc
+ru-kseniia-iudina,education,РЭУ им. Плеханова,2016-09,2020-06,BSc
+ru-mariia-shcherbakova,position,Волга-Телеком,2011-01,2014-12,Специалист
+ru-mark-mukhin,education,РУДН,2012-09,2016-06,BSc
+ru-artem-abramov,position,Гринвич-Тех,2007-01,2010-12,Специалист
+ru-artem-abramov,education,НИЯУ МИФИ,2007-09,2011-06,BSc
+ru-gleb-iudin,position,Онега-Тех,2016-01,2019-12,Специалист
+ru-gleb-iudin,education,РУДН,2005-09,2009-06,BSc
+ru-regina-popova,position,Ладога-Лаб,2015-01,2018-12,Специалист
+ru-oleg-kiselev,position,Гринвич-Софт,2008-01,2011-12,Специалист
+ru-svetlana-bogdanova,position,Ладога-Пром,2009-01,2012-12,Специалист
+ru-svetlana-bogdanova,education,МГСУ,2005-09,2009-06,BSc
+ru-konstantin-lebedev,position,Волга-Торг,2007-01,2010-12,Специалист
+ru-konstantin-lebedev,education,МФТИ,2013-09,2017-06,BSc
+ru-aleksandr-tarasov,position,Север-Медиа,2013-01,2016-12,Специалист
+ru-aleksandr-tarasov,education,МИРЭА,2013-09,2017-06,BSc
+ru-stepan-borisov,education,ВАВТ,2011-09,2015-06,BSc
+ru-snezhana-davydova,position,Нева-Строй,2006-01,2009-12,Специалист
+ru-snezhana-davydova,education,Университет Иннополис,2012-09,2016-06,BSc
+ru-nikita-ivanov,position,Волга-Холдинг,2010-01,2013-12,Специалист
+ru-mikhail-maksimov,position,Онега-Системы,2007-01,2010-12,Специалист
+ru-mikhail-maksimov,position,Ладога-Энерго,2007-01,2010-12,Специалист
+ru-lidiia-smirnova,position,Волга-Логистика,2010-01,2013-12,Специалист
+ru-lidiia-smirnova,education,МФТИ,2007-09,2011-06,BSc
+ru-anna-nazarova,position,Волга-Решения,2018-01,2021-12,Специалист
+ru-anna-nazarova,position,Север-Логистика,2018-01,2021-12,Специалист
+ru-anna-nazarova,education,ИТМО,2009-09,2013-06,BSc
+ru-natalia-gromova,education,ВАВТ,2005-09,2009-06,BSc
+ru-gleb-fomin,position,Север-Логистика,2018-01,2021-12,Специалист
+ru-andrei-savelev,position,Газпром,2011-01,2014-12,Специалист
+ru-andrei-savelev,education,ИТМО,2006-09,2010-06,BSc
+ru-aleksandr-kalinin,position,Ладога-Тех,2016-01,2019-12,Специалист
+ru-aleksandr-kalinin,education,МЭИ,2013-09,2017-06,BSc
+ru-milana-poliakova,position,Нева-Строй,2018-01,2021-12,Специалист
+ru-milana-poliakova,education,ИТМО,2012-09,2016-06,BSc
+ru-vadim-kalinin,position,Ладога-Сервис,2013-01,2016-12,Специалист
+ru-vadim-kalinin,education,НИЯУ МИФИ,2008-09,2012-06,BSc
+ru-oleg-seleznev,position,Ладога-Групп,2016-01,2019-12,Специалист
+ru-oleg-seleznev,education,НГУ,2008-09,2012-06,BSc
+ru-kristina-titova,position,Яндекс,2019-01,2022-12,Специалист
+ru-ignat-ovchinnikov,education,МФТИ,2003-09,2007-06,BSc
+ru-kirill-nikolaev,education,РУДН,2014-09,2018-06,BSc
+ru-andrei-egorov,position,Нева-Пром,2014-01,2017-12,Специалист
+ru-andrei-egorov,education,НИЯУ МИФИ,2012-09,2016-06,BSc
+ru-iaroslav-seleznev,position,Ладога-Тех,2018-01,2021-12,Специалист
+ru-iaroslav-seleznev,education,ИТМО,2016-09,2020-06,BSc
+ru-ivan-orlov,position,Гринвич-Сервис,2019-01,2022-12,Специалист
+ru-ivan-orlov,education,МГУ,2008-09,2012-06,BSc
+ru-eva-novikova,position,Гринвич-Сервис,2010-01,2013-12,Специалист
+ru-anna-rodionova,education,РУДН,2009-09,2013-06,BSc
+ru-lidiia-kiseleva,position,Нева-Банк,2007-01,2010-12,Специалист
+ru-lidiia-kiseleva,education,УрФУ,2008-09,2012-06,BSc
+ru-kseniia-rybakova,position,Онега-Телеком,2011-01,2014-12,Специалист
+ru-kseniia-rybakova,education,УрФУ,2016-09,2020-06,BSc
+ru-fedor-khokhlov,position,Гринвич-Системы,2008-01,2011-12,Специалист
+ru-fedor-khokhlov,education,РУДН,2005-09,2009-06,BSc
+ru-ilia-kiselev,position,Онега-Системы,2016-01,2019-12,Специалист
+ru-ilia-kiselev,education,РГУ нефти и газа,2004-09,2008-06,BSc
+ru-ilia-kiselev,education,Финансовый университет,2009-09,2013-06,BSc
+ru-ilia-borisov,education,УрФУ,2009-09,2013-06,BSc
+ru-iurii-gusev,position,Онега-Ритейл,2017-01,2020-12,Специалист
+ru-iurii-gusev,education,РУДН,2012-09,2016-06,BSc
+ru-lev-panov,position,Нева-Пром,2008-01,2011-12,Специалист
+ru-lev-panov,education,Финансовый университет,2011-09,2015-06,BSc
+ru-ivan-zhukov,position,Онега-Системы,2007-01,2010-12,Специалист
+ru-ivan-zhukov,education,НГУ,2015-09,2019-06,BSc
+ru-ivan-zhukov,education,РГУ нефти и газа,2006-09,2010-06,BSc
+ru-aleksandr-gavrilov,position,Проза-Пресс,2018-01,2021-12,Специалист
+ru-platon-kuznetsov,position,Нева-Лаб,2012-01,2015-12,Специалист
+ru-platon-kuznetsov,position,Тинькофф,2012-01,2015-12,Специалист
+ru-platon-kuznetsov,education,ТПУ,2013-09,2017-06,BSc
+ru-kirill-fedorov,position,Нева-Логистика,2012-01,2015-12,Специалист
+ru-kirill-fedorov,education,РГУ нефти и газа,2016-09,2020-06,BSc
+ru-stepan-iakovlev,position,Яндекс,2018-01,2021-12,Специалист
+ru-stepan-iakovlev,education,МФТИ,2011-09,2015-06,BSc
+ru-elina-beliaeva,position,Волга-Энерго,2018-01,2021-12,Специалист
+ru-elina-beliaeva,education,МГЮА,2009-09,2013-06,BSc
+ru-olga-borisova,position,Нева-Торг,2016-01,2019-12,Специалист
+ru-olga-borisova,education,НИЯУ МИФИ,2003-09,2007-06,BSc
+ru-dmitrii-efimov,position,Ладога-Ритейл,2006-01,2009-12,Специалист
+ru-dmitrii-efimov,position,Ладога-Консалтинг,2006-01,2009-12,Специалист
+ru-dmitrii-efimov,education,МФТИ,2015-09,2019-06,BSc
+ru-zakhar-korolev,position,Нева-Решения,2008-01,2011-12,Специалист
+ru-zakhar-korolev,education,Финансовый университет,2004-09,2008-06,BSc
+ru-zakhar-korolev,education,НИЯУ МИФИ,2008-09,2012-06,BSc
+ru-georgii-ignatov,position,Нева-Решения,2011-01,2014-12,Специалист
+ru-georgii-ignatov,education,МГСУ,2010-09,2014-06,BSc
+ru-oksana-iakovleva,position,Гринвич-Пром,2014-01,2017-12,Специалист
+ru-oksana-iakovleva,education,Московский Политех,2006-09,2010-06,BSc
+ru-snezhana-rybakova,position,Волга-Капитал,2016-01,2019-12,Специалист
+ru-eva-mukhina,position,Проза-Телеком,2006-01,2009-12,Специалист
+ru-eva-mukhina,education,Финансовый университет,2009-09,2013-06,BSc
+ru-eva-mukhina,education,ТПУ,2014-09,2018-06,BSc
+ru-anton-abramov,position,Проза-Пресс,2009-01,2012-12,Специалист
+ru-anton-abramov,education,Казанский НИТУ,2016-09,2020-06,BSc
+ru-sofiia-bogdanova,position,Север-Решения,2016-01,2019-12,Специалист
+ru-sofiia-bogdanova,position,Ладога-Инвест,2016-01,2019-12,Специалист
+ru-sofiia-bogdanova,education,ВАВТ,2007-09,2011-06,BSc
+ru-artem-gromov,position,Гринвич-Энерго,2007-01,2010-12,Специалист
+ru-artem-gromov,position,Нева-Телеком,2007-01,2010-12,Специалист
+ru-aleksei-korolev,position,Гринвич-Пром,2016-01,2019-12,Специалист
+ru-aleksei-korolev,education,МФТИ,2008-09,2012-06,BSc
+ru-aleksei-korolev,education,НГУ,2016-09,2020-06,BSc
+ru-sofiia-zakharova,education,РЭУ им. Плеханова,2012-09,2016-06,BSc
+ru-zhanna-prokhorova,position,Гринвич-Медиа,2010-01,2013-12,Специалист
+ru-zhanna-prokhorova,education,МГСУ,2008-09,2012-06,BSc
+ru-platon-beliaev,position,Онега-Торг,2010-01,2013-12,Специалист
+ru-platon-beliaev,education,РЭУ им. Плеханова,2003-09,2007-06,BSc
+ru-ilia-orlov,education,УрФУ,2016-09,2020-06,BSc
+ru-maksim-fomin,position,Волга-Капитал,2013-01,2016-12,Специалист
+ru-maksim-fomin,education,ВАВТ,2008-09,2012-06,BSc
+ru-maksim-fomin,education,МГСУ,2013-09,2017-06,BSc
+ru-mikhail-zaitsev,position,Север-Консалтинг,2012-01,2015-12,Специалист
+ru-alena-zaitseva,position,Нева-Лаб,2019-01,2022-12,Специалист
+ru-alena-zaitseva,position,Онега-Банк,2019-01,2022-12,Специалист
+ru-anton-popov,position,Гринвич-Капитал,2017-01,2020-12,Специалист
+ru-anton-popov,position,Север-Логистика,2017-01,2020-12,Специалист
+ru-anton-popov,education,Финансовый университет,2009-09,2013-06,BSc
+ru-andrei-smirnov,position,Онега-Торг,2015-01,2018-12,Специалист
+ru-andrei-smirnov,education,ВАВТ,2016-09,2020-06,BSc
+ru-liudmila-filatova,position,Нева-Ритейл,2011-01,2014-12,Специалист
+ru-liudmila-filatova,education,МФТИ,2005-09,2009-06,BSc
+ru-dmitrii-titov,position,Нева-Торг,2017-01,2020-12,Специалист
+ru-dmitrii-titov,education,МЭИ,2006-09,2010-06,BSc
+ru-ivan-gavrilov,position,Онега-Торг,2007-01,2010-12,Специалист
+ru-gleb-komarov,education,БФУ,2007-09,2011-06,BSc
+ru-daria-ivanova,position,Онега-Системы,2017-01,2020-12,Специалист
+ru-alisa-tarasova,position,Ладога-Ритейл,2016-01,2019-12,Специалист
+ru-alisa-tarasova,education,НГУ,2015-09,2019-06,BSc
+ru-alena-tarasova,education,МГЮА,2015-09,2019-06,BSc
+ru-alena-tarasova,education,НГУ,2007-09,2011-06,BSc
+ru-sofiia-davydova,education,ТПУ,2004-09,2008-06,BSc
+ru-irina-kalinina,education,Финансовый университет,2010-09,2014-06,BSc
+ru-irina-kalinina,education,РЭУ им. Плеханова,2012-09,2016-06,BSc
+ru-regina-egorova,position,Гринвич-Холдинг,2007-01,2010-12,Специалист
+ru-irina-davydova,position,Онега-Ритейл,2019-01,2022-12,Специалист
+ru-irina-davydova,position,Север-Консалтинг,2019-01,2022-12,Специалист
+ru-irina-davydova,education,НГУ,2011-09,2015-06,BSc
+ru-polina-zaitseva,education,НГУ,2007-09,2011-06,BSc
+ru-vladimir-maksimov,education,Финансовый университет,2005-09,2009-06,BSc
+ru-ilia-abramov,education,МГСУ,2006-09,2010-06,BSc
+ru-liudmila-koroleva,education,МФТИ,2016-09,2020-06,BSc
+ru-viktoriia-borisova,position,Ладога-Медиа,2016-01,2019-12,Специалист
+ru-galina-tarasova,position,Нева-Капитал,2016-01,2019-12,Специалист
+ru-galina-tarasova,position,Онега-Торг,2016-01,2019-12,Специалист
+ru-galina-tarasova,education,МГСУ,2003-09,2007-06,BSc
+ru-anna-shcherbakova,position,Ладога-Медиа,2015-01,2018-12,Специалист
+ru-anna-shcherbakova,education,ТПУ,2004-09,2008-06,BSc
+ru-petr-savelev,position,Нева-Ритейл,2007-01,2010-12,Специалист
+ru-kristina-guseva,education,МФТИ,2006-09,2010-06,BSc
+ru-sofiia-novikova,education,Казанский НИТУ,2007-09,2011-06,BSc
+ru-sofiia-novikova,education,МГСУ,2003-09,2007-06,BSc
+ru-milana-stepanova,education,МГЮА,2006-09,2010-06,BSc
+ru-mikhail-medvedev,education,МГЮА,2006-09,2010-06,BSc
+ru-irina-prokhorova,education,ТПУ,2010-09,2014-06,BSc
+ru-leonid-komarov,position,Север-Консалтинг,2012-01,2015-12,Специалист
+ru-valeriia-sorokina,position,Тинькофф,2012-01,2015-12,Специалист
+ru-valeriia-sorokina,education,ВАВТ,2007-09,2011-06,BSc
+ru-platon-panov,education,НИЯУ МИФИ,2013-09,2017-06,BSc
+ru-mikhail-zhukov,education,МЭИ,2015-09,2019-06,BSc
+ru-iuliia-popova,position,Нева-Системы,2009-01,2012-12,Специалист
+ru-iuliia-popova,education,МГСУ,2010-09,2014-06,BSc
+ru-ivan-borisov,position,Росатом,2014-01,2017-12,Специалист
+ru-ivan-borisov,education,ТПУ,2005-09,2009-06,BSc
+ru-anna-kozlova,education,Университет Иннополис,2007-09,2011-06,BSc
+ru-anton-medvedev,position,Ладога-Медиа,2007-01,2010-12,Специалист
+ru-anton-medvedev,education,МГСУ,2010-09,2014-06,BSc
+ru-kseniia-kiseleva,education,МФТИ,2013-09,2017-06,BSc
+ru-kseniia-kiseleva,education,ТПУ,2010-09,2014-06,BSc
+ru-pavel-panov,position,Гринвич-Капитал,2018-01,2021-12,Специалист
+ru-petr-beliaev,position,Север-Системы,2019-01,2022-12,Специалист
+ru-petr-beliaev,education,НГУ,2016-09,2020-06,BSc
+ru-diana-tsareva,position,Ладога-Холдинг,2014-01,2017-12,Специалист
+ru-diana-tsareva,education,УрФУ,2016-09,2020-06,BSc
+ru-diana-tsareva,education,НГУ,2010-09,2014-06,BSc
+ru-egor-korolev,position,Гринвич-Софт,2011-01,2014-12,Специалист
+ru-galina-titova,position,Лукойл,2017-01,2020-12,Специалист
+ru-galina-titova,position,МТС,2017-01,2020-12,Специалист
+ru-alena-osipova,position,Лукойл,2013-01,2016-12,Специалист
+ru-alena-osipova,education,РЭУ им. Плеханова,2010-09,2014-06,BSc
+ru-maksim-savelev,education,БФУ,2005-09,2009-06,BSc
+ru-pavel-lebedev,position,Гринвич-Пром,2019-01,2022-12,Специалист
+ru-pavel-lebedev,education,МФТИ,2014-09,2018-06,BSc
+ru-roman-tsarev,position,Ладога-Групп,2016-01,2019-12,Специалист
+ru-roman-tsarev,position,Нева-Торг,2016-01,2019-12,Специалист
+ru-roman-tsarev,education,УрФУ,2003-09,2007-06,BSc
+ru-roman-tsarev,education,НГУ,2005-09,2009-06,BSc
+ru-taisiia-fomina,position,Волга-Телеком,2010-01,2013-12,Специалист
+ru-taisiia-fomina,education,ВАВТ,2006-09,2010-06,BSc
+ru-sofiia-iudina,education,МЭИ,2016-09,2020-06,BSc
+ru-sofiia-iudina,education,НГУ,2012-09,2016-06,BSc
+ru-anton-korolev,position,Север-Консалтинг,2012-01,2015-12,Специалист
+ru-anton-korolev,education,НГУ,2011-09,2015-06,BSc
+ru-nadezhda-kalinina,position,Гринвич-Логистика,2006-01,2009-12,Специалист
+ru-nadezhda-kalinina,education,НГУ,2007-09,2011-06,BSc
+ru-tatiana-gavrilova,position,Онега-Телеком,2014-01,2017-12,Специалист
+ru-tatiana-gavrilova,education,БФУ,2013-09,2017-06,BSc
+ru-tatiana-gavrilova,education,ТПУ,2015-09,2019-06,BSc
+ru-nina-popova,position,Гринвич-Софт,2017-01,2020-12,Специалист
+ru-nina-popova,position,Ладога-Ритейл,2017-01,2020-12,Специалист
+ru-tatiana-osipova,position,Онега-Лаб,2011-01,2014-12,Специалист
+ru-tatiana-osipova,position,Волга-Телеком,2011-01,2014-12,Специалист
+ru-tatiana-osipova,education,Казанский НИТУ,2016-09,2020-06,BSc
+ru-kira-voronova,position,Гринвич-Пром,2016-01,2019-12,Специалист
+ru-kira-voronova,education,ВАВТ,2015-09,2019-06,BSc
+ru-svetlana-chernova,position,Нева-Ритейл,2018-01,2021-12,Специалист
+ru-platon-nikolaev,education,Казанский НИТУ,2005-09,2009-06,BSc
+ru-viktor-chernov,position,Гринвич-Банк,2009-01,2012-12,Специалист
+ru-viktor-chernov,education,ТПУ,2007-09,2011-06,BSc
+ru-roman-titov,position,Нева-Пром,2008-01,2011-12,Специалист
+ru-roman-titov,education,НИЯУ МИФИ,2006-09,2010-06,BSc
+ru-uliana-mukhina,position,Север-Тех,2013-01,2016-12,Специалист
+ru-uliana-mukhina,position,Лукойл,2013-01,2016-12,Специалист
+ru-uliana-mukhina,education,НИЯУ МИФИ,2004-09,2008-06,BSc
+ru-uliana-prokhorova,education,НИЯУ МИФИ,2008-09,2012-06,BSc
+ru-diana-nazarova,position,Нева-Банк,2013-01,2016-12,Специалист
+ru-diana-nazarova,education,НИЯУ МИФИ,2012-09,2016-06,BSc
+ru-galina-nikolaeva,position,Гринвич-Капитал,2006-01,2009-12,Специалист
+ru-galina-nikolaeva,education,НИЯУ МИФИ,2003-09,2007-06,BSc
+ru-natalia-ignatova,education,РЭУ им. Плеханова,2008-09,2012-06,BSc
+ru-natalia-ignatova,education,УрФУ,2004-09,2008-06,BSc
+ru-stepan-sorokin,position,Яндекс,2007-01,2010-12,Специалист
+ru-stepan-sorokin,education,НИЯУ МИФИ,2011-09,2015-06,BSc
+ru-polina-ivanova,position,Нева-Ритейл,2019-01,2022-12,Специалист
+ru-zakhar-fomin,position,Волга-Строй,2016-01,2019-12,Специалист
+ru-zakhar-fomin,education,ТПУ,2013-09,2017-06,BSc
+ru-daria-rodionova,education,НИЯУ МИФИ,2009-09,2013-06,BSc
+ru-daria-rodionova,education,УрФУ,2007-09,2011-06,BSc
+ru-platon-bogdanov,position,Гринвич-Ритейл,2007-01,2010-12,Специалист
+ru-platon-bogdanov,position,Нева-Пром,2007-01,2010-12,Специалист
+ru-platon-bogdanov,education,РЭУ им. Плеханова,2013-09,2017-06,BSc
+ru-vadim-efimov,position,Волга-Строй,2011-01,2014-12,Специалист
+ru-eva-khokhlova,position,Ладога-Групп,2015-01,2018-12,Специалист
+ru-eva-khokhlova,education,Казанский НИТУ,2005-09,2009-06,BSc
+ru-iurii-novikov,position,Онега-Пром,2006-01,2009-12,Специалист
+ru-iurii-novikov,education,УрФУ,2007-09,2011-06,BSc
+ru-iurii-novikov,education,ДВФУ,2014-09,2018-06,BSc
+ru-uliana-nazarova,position,Север-Телеком,2008-01,2011-12,Специалист
+ru-uliana-nazarova,position,Нева-Банк,2008-01,2011-12,Специалист
+ru-ilia-zakharov,position,Гринвич-Банк,2009-01,2012-12,Специалист
+ru-aleksei-savelev,position,Ладога-Сервис,2007-01,2010-12,Специалист
+ru-aleksei-savelev,education,УрФУ,2006-09,2010-06,BSc
+ru-lidiia-chernova,education,НИЯУ МИФИ,2013-09,2017-06,BSc
+ru-irina-rybakova,education,РЭУ им. Плеханова,2015-09,2019-06,BSc
+ru-oleg-iakovlev,position,Онега-Лаб,2018-01,2021-12,Специалист
+ru-oleg-iakovlev,education,РЭУ им. Плеханова,2011-09,2015-06,BSc
+ru-ruslan-beliaev,position,Ладога-Медиа,2012-01,2015-12,Специалист
+ru-ruslan-beliaev,position,Нева-Банк,2012-01,2015-12,Специалист
+ru-semen-ivanov,education,МЭИ,2012-09,2016-06,BSc
+ru-kira-poliakova,position,Гринвич-Ритейл,2013-01,2016-12,Специалист
+ru-kira-poliakova,education,ТПУ,2008-09,2012-06,BSc
+ru-valeriia-lazareva,education,ТПУ,2004-09,2008-06,BSc
+ru-zlata-bogdanova,education,МЭИ,2016-09,2020-06,BSc
+ru-aleksandr-lazarev,position,Ладога-Лаб,2008-01,2011-12,Специалист
+ru-aleksandr-lazarev,education,НИЯУ МИФИ,2014-09,2018-06,BSc
+ru-aleksandr-lazarev,education,УрФУ,2007-09,2011-06,BSc
+ru-liudmila-medvedeva,position,Гринвич-Пром,2009-01,2012-12,Специалист
+ru-liudmila-medvedeva,education,РЭУ им. Плеханова,2004-09,2008-06,BSc
+ru-iaroslav-belov,education,НИЯУ МИФИ,2011-09,2015-06,BSc
+ru-savelii-borisov,position,Гринвич-Лаб,2016-01,2019-12,Специалист
+ru-savelii-borisov,education,МЭИ,2014-09,2018-06,BSc
+ru-maksim-medvedev,position,Север-Групп,2009-01,2012-12,Специалист
+ru-maksim-medvedev,education,УрФУ,2016-09,2020-06,BSc
+ru-nina-gromova,position,Гринвич-Логистика,2006-01,2009-12,Специалист
+ru-nina-gromova,education,БФУ,2007-09,2011-06,BSc
+ru-mark-ignatov,position,Ладога-Тех,2019-01,2022-12,Специалист
+ru-mark-ignatov,education,НИЯУ МИФИ,2010-09,2014-06,BSc
+ru-irina-mukhina,position,Онега-Системы,2015-01,2018-12,Специалист
+ru-irina-mukhina,position,Нева-Энерго,2015-01,2018-12,Специалист
+ru-ilia-novikov,position,Нева-Тех,2018-01,2021-12,Специалист
+ru-ilia-novikov,education,Казанский НИТУ,2014-09,2018-06,BSc
+ru-ilia-novikov,education,ТПУ,2014-09,2018-06,BSc
+ru-vadim-rodionov,education,МЭИ,2012-09,2016-06,BSc
+ru-uliana-borisova,position,Онега-Пром,2008-01,2011-12,Специалист
+ru-uliana-borisova,education,УрФУ,2015-09,2019-06,BSc
+ru-uliana-borisova,education,Университет Иннополис,2012-09,2016-06,BSc
+ru-viktor-popov,position,Нева-Лаб,2011-01,2014-12,Специалист
+ru-viktor-popov,education,ТПУ,2008-09,2012-06,BSc
+ru-liudmila-beliaeva,education,РЭУ им. Плеханова,2011-09,2015-06,BSc
+ru-ignat-uvarov,education,БФУ,2012-09,2016-06,BSc
+ru-ignat-uvarov,education,МЭИ,2011-09,2015-06,BSc
+ru-svetlana-egorova,position,Ладога-Медиа,2011-01,2014-12,Специалист
+ru-svetlana-egorova,education,МЭИ,2008-09,2012-06,BSc
+ru-inna-lazareva,position,Проза-Телеком,2011-01,2014-12,Специалист
+ru-inna-lazareva,education,Университет Иннополис,2006-09,2010-06,BSc
+ru-inna-lazareva,education,РЭУ им. Плеханова,2007-09,2011-06,BSc
+ru-natalia-nazarova,position,Север-Тех,2010-01,2013-12,Специалист
+ru-regina-medvedeva,education,Московский Политех,2007-09,2011-06,BSc
+ru-leonid-egorov,position,Гринвич-Ритейл,2013-01,2016-12,Специалист
+ru-leonid-egorov,education,РЭУ им. Плеханова,2005-09,2009-06,BSc
+ru-savelii-efimov,education,МЭИ,2011-09,2015-06,BSc
+ru-sergei-nikolaev,education,УрФУ,2014-09,2018-06,BSc
+ru-gleb-shcherbakov,position,Ладога-Медиа,2006-01,2009-12,Специалист
+ru-galina-beliaeva,position,Ладога-Энерго,2015-01,2018-12,Специалист
+ru-galina-beliaeva,education,Университет Иннополис,2008-09,2012-06,BSc
+ru-oleg-korolev,position,Север-Банк,2017-01,2020-12,Специалист
+ru-galina-iakovleva,position,Яндекс,2017-01,2020-12,Специалист
+ru-mariia-osipova,position,Wildberries,2006-01,2009-12,Специалист
+ru-mariia-osipova,education,УрФУ,2014-09,2018-06,BSc
+ru-milana-nikolaeva,position,Сбер,2015-01,2018-12,Специалист
+ru-milana-nikolaeva,position,Волга-Телеком,2015-01,2018-12,Специалист
+ru-milana-nikolaeva,education,МЭИ,2006-09,2010-06,BSc
+ru-kristina-koroleva,education,ЮУрГУ,2003-09,2007-06,BSc
+ru-gleb-mukhin,education,МЭИ,2006-09,2010-06,BSc
+ru-kira-novikova,position,Онега-Телеком,2015-01,2018-12,Специалист
+ru-kira-novikova,education,РЭУ им. Плеханова,2008-09,2012-06,BSc
+ru-andrei-zaitsev,position,Волга-Строй,2006-01,2009-12,Специалист
+ru-gleb-morozov,position,Ладога-Групп,2006-01,2009-12,Специалист
+ru-gleb-morozov,education,Казанский НИТУ,2016-09,2020-06,BSc
+ru-nadezhda-kozlova,education,Казанский НИТУ,2009-09,2013-06,BSc
+ru-nadezhda-kozlova,education,Университет Иннополис,2011-09,2015-06,BSc
+ru-nina-tarasova,position,Проза-Телеком,2014-01,2017-12,Специалист
+ru-nina-tarasova,education,БФУ,2008-09,2012-06,BSc
+ru-svetlana-beliaeva,position,Нева-Медиа,2011-01,2014-12,Специалист
+ru-svetlana-beliaeva,education,Университет Иннополис,2008-09,2012-06,BSc
+ru-svetlana-beliaeva,education,Казанский НИТУ,2012-09,2016-06,BSc
+ru-alisa-zakharova,position,Гринвич-Ритейл,2016-01,2019-12,Специалист
+ru-vera-tarasova,position,Гринвич-Логистика,2016-01,2019-12,Специалист
+ru-vera-tarasova,education,Казанский НИТУ,2003-09,2007-06,BSc
+ru-larisa-beliaeva,education,БФУ,2003-09,2007-06,BSc
+ru-larisa-beliaeva,education,РЭУ им. Плеханова,2016-09,2020-06,BSc
+ru-aleksei-denisov,position,Ладога-Лаб,2015-01,2018-12,Специалист
+ru-uliana-nikolaeva,education,БФУ,2012-09,2016-06,BSc
+ru-regina-nazarova,position,Гринвич-Капитал,2017-01,2020-12,Специалист
+ru-zhanna-iakovleva,education,Казанский НИТУ,2015-09,2019-06,BSc
+ru-zhanna-iakovleva,education,СПбГУ,2003-09,2007-06,BSc
+ru-ekaterina-prokhorova,position,МТС,2013-01,2016-12,Специалист
+ru-regina-smirnova,education,МГЮА,2010-09,2014-06,BSc
+ru-elina-abramova,position,Нева-Решения,2015-01,2018-12,Специалист
+ru-elina-abramova,education,Казанский НИТУ,2013-09,2017-06,BSc
+ru-konstantin-stepanov,position,Онега-Ритейл,2012-01,2015-12,Специалист
+ru-konstantin-stepanov,education,РЭУ им. Плеханова,2014-09,2018-06,BSc
+ru-snezhana-komarova,education,РЭУ им. Плеханова,2003-09,2007-06,BSc
+ru-ignat-gavrilov,position,Онега-Системы,2010-01,2013-12,Специалист
+ru-ignat-gavrilov,education,Университет Иннополис,2003-09,2007-06,BSc
+ru-artem-korolev,education,РЭУ им. Плеханова,2014-09,2018-06,BSc
+ru-egor-prokhorov,position,Нева-Лаб,2012-01,2015-12,Специалист
+ru-anna-stepanova,position,Онега-Системы,2008-01,2011-12,Специалист
+ru-anna-stepanova,position,Нева-Торг,2008-01,2011-12,Специалист
+ru-anna-stepanova,education,МГЮА,2011-09,2015-06,BSc
+ru-viktor-komarov,position,Ладога-Инвест,2018-01,2021-12,Специалист
+ru-viktor-komarov,education,ДВФУ,2006-09,2010-06,BSc
+ru-zakhar-sorokin,position,Волга-Телеком,2010-01,2013-12,Специалист
+ru-zakhar-sorokin,education,Университет Иннополис,2015-09,2019-06,BSc
+ru-snezhana-guseva,education,Казанский НИТУ,2011-09,2015-06,BSc
+ru-snezhana-guseva,education,БФУ,2003-09,2007-06,BSc
+ru-oksana-nikolaeva,education,Университет Иннополис,2009-09,2013-06,BSc
+ru-ignat-ivanov,position,Гринвич-Энерго,2016-01,2019-12,Специалист
+ru-sergei-borisov,education,ЮУрГУ,2006-09,2010-06,BSc
+ru-zhanna-tarasova,education,Университет Иннополис,2015-09,2019-06,BSc
+ru-zhanna-tarasova,education,Казанский НИТУ,2007-09,2011-06,BSc
+ru-vadim-vorobev,education,Казанский НИТУ,2009-09,2013-06,BSc
+ru-kirill-ignatov,position,Ладога-Ритейл,2008-01,2011-12,Специалист
+ru-kirill-ignatov,education,Университет Иннополис,2014-09,2018-06,BSc
+ru-egor-mukhin,position,Тинькофф,2013-01,2016-12,Специалист
+ru-egor-mukhin,education,БФУ,2015-09,2019-06,BSc
+ru-svetlana-ivanova,education,Казанский НИТУ,2015-09,2019-06,BSc
+ru-andrei-zhukov,education,Казанский НИТУ,2006-09,2010-06,BSc
+ru-andrei-zhukov,education,Университет Иннополис,2004-09,2008-06,BSc
+ru-aleksandr-zaitsev,education,Казанский НИТУ,2012-09,2016-06,BSc
+ru-irina-kuznetsova,education,МГЮА,2004-09,2008-06,BSc
+ru-aleksei-rybakov,education,МГЮА,2003-09,2007-06,BSc
+ru-viktoriia-stepanova,position,Проза-Пресс,2019-01,2022-12,Специалист
+ru-viktoriia-stepanova,position,Нева-Инвест,2019-01,2022-12,Специалист
+ru-svetlana-smirnova,position,Нева-Ритейл,2011-01,2014-12,Специалист
+ru-svetlana-smirnova,education,Университет Иннополис,2013-09,2017-06,BSc
+ru-roman-gavrilov,education,Московский Политех,2003-09,2007-06,BSc
+ru-kseniia-tarasova,education,Университет Иннополис,2013-09,2017-06,BSc
+ru-zhanna-smirnova,position,Нева-Лаб,2009-01,2012-12,Специалист
+ru-zhanna-smirnova,position,Нева-Капитал,2009-01,2012-12,Специалист
+ru-zhanna-smirnova,education,КФУ,2008-09,2012-06,BSc
+ru-boris-morozov,education,БФУ,2003-09,2007-06,BSc
+ru-svetlana-osipova,position,Гринвич-Логистика,2012-01,2015-12,Специалист
+ru-svetlana-osipova,education,БФУ,2008-09,2012-06,BSc
+ru-galina-koroleva,education,БФУ,2005-09,2009-06,BSc
+ru-galina-koroleva,education,Университет Иннополис,2012-09,2016-06,BSc
+ru-denis-kozlov,position,Ладога-Лаб,2013-01,2016-12,Специалист
+ru-zakhar-medvedev,position,Нева-Решения,2007-01,2010-12,Специалист
+ru-zakhar-medvedev,education,ДВФУ,2010-09,2014-06,BSc
+ru-ruslan-chernov,education,ДВФУ,2011-09,2015-06,BSc
+ru-oleg-zaitsev,education,Московский Политех,2016-09,2020-06,BSc
+ru-egor-titov,position,Нева-Тех,2007-01,2010-12,Специалист
+ru-egor-titov,education,Университет Иннополис,2012-09,2016-06,BSc
+ru-savelii-belov,position,Гринвич-Банк,2013-01,2016-12,Специалист
+ru-savelii-belov,education,БФУ,2003-09,2007-06,BSc
+ru-boris-beliaev,education,БФУ,2009-09,2013-06,BSc
+ru-snezhana-zaitseva,education,МГЮА,2016-09,2020-06,BSc
+ru-platon-zakharov,position,Онега-Системы,2018-01,2021-12,Специалист
+ru-konstantin-kuznetsov,education,КФУ,2008-09,2012-06,BSc
+ru-dmitrii-tsarev,position,Гринвич-Ритейл,2018-01,2021-12,Специалист
+ru-dmitrii-tsarev,position,Яндекс,2018-01,2021-12,Специалист
+ru-daria-komarova,education,Университет Иннополис,2004-09,2008-06,BSc
+ru-uliana-fomina,position,Гринвич-Капитал,2018-01,2021-12,Специалист
+ru-uliana-fomina,position,Яндекс,2018-01,2021-12,Специалист
+ru-uliana-fomina,education,МГЮА,2015-09,2019-06,BSc
+ru-vladimir-iakovlev,position,Ладога-Групп,2007-01,2010-12,Специалист
+ru-gleb-voronov,education,Университет Иннополис,2014-09,2018-06,BSc
+ru-larisa-titova,position,Север-Телеком,2011-01,2014-12,Специалист
+ru-larisa-titova,education,БФУ,2013-09,2017-06,BSc
+ru-larisa-titova,education,Московский Политех,2014-09,2018-06,BSc
+ru-aleksei-morozov,education,МГЮА,2006-09,2010-06,BSc
+ru-semen-egorov,position,Волга-Торг,2006-01,2009-12,Специалист
+ru-semen-egorov,education,Университет Иннополис,2004-09,2008-06,BSc
+ru-daria-ignatova,education,СПбГУ,2010-09,2014-06,BSc
+ru-timur-abramov,position,Проза-Телеком,2006-01,2009-12,Специалист
+ru-oksana-kuznetsova,position,Север-Тех,2019-01,2022-12,Специалист
+ru-milana-zhukova,position,Нева-Логистика,2016-01,2019-12,Специалист
+ru-milana-zhukova,position,Ладога-Ритейл,2016-01,2019-12,Специалист
+ru-milana-zhukova,education,БФУ,2014-09,2018-06,BSc
+ru-milana-zhukova,education,Университет Иннополис,2013-09,2017-06,BSc
+ru-elina-vinogradova,position,Нева-Энерго,2017-01,2020-12,Специалист
+ru-sofiia-rybakova,position,Росатом,2013-01,2016-12,Специалист
+ru-sofiia-rybakova,position,Волга-Холдинг,2013-01,2016-12,Специалист
+ru-semen-smirnov,position,Нева-Банк,2016-01,2019-12,Специалист
+ru-semen-smirnov,position,Нева-Ритейл,2016-01,2019-12,Специалист
+ru-semen-bogdanov,position,Гринвич-Консалтинг,2006-01,2009-12,Специалист
+ru-ignat-voronov,education,МГЮА,2015-09,2019-06,BSc
+ru-ignat-voronov,education,Университет Иннополис,2006-09,2010-06,BSc
+ru-snezhana-medvedeva,education,БФУ,2004-09,2008-06,BSc
+ru-snezhana-medvedeva,education,ДВФУ,2007-09,2011-06,BSc
+ru-valeriia-vorobeva,position,Нева-Банк,2011-01,2014-12,Специалист
+ru-valeriia-vorobeva,education,ДВФУ,2007-09,2011-06,BSc
+ru-kseniia-zhukova,position,Нева-Энерго,2012-01,2015-12,Специалист
+ru-daria-maksimova,position,Нева-Торг,2019-01,2022-12,Специалист
+ru-daria-maksimova,education,Московский Политех,2013-09,2017-06,BSc
+ru-oleg-ovchinnikov,position,Онега-Пром,2016-01,2019-12,Специалист
+ru-zlata-vorobeva,position,Север-Медиа,2014-01,2017-12,Специалист
+ru-zlata-vorobeva,position,Нева-Капитал,2014-01,2017-12,Специалист
+ru-zlata-vorobeva,education,Московский Политех,2016-09,2020-06,BSc
+ru-regina-borisova,position,Ладога-Групп,2018-01,2021-12,Специалист
+ru-nina-ovchinnikova,position,Лукойл,2011-01,2014-12,Специалист
+ru-nina-ovchinnikova,education,МГЮА,2011-09,2015-06,BSc
+ru-ruslan-bogdanov,position,Ладога-Консалтинг,2012-01,2015-12,Специалист
+ru-ruslan-bogdanov,position,Волга-Пром,2012-01,2015-12,Специалист
+ru-andrei-ivanov,education,Московский Политех,2004-09,2008-06,BSc
+ru-andrei-ivanov,education,КФУ,2008-09,2012-06,BSc
+ru-polina-rodionova,position,Онега-Лаб,2007-01,2010-12,Специалист
+ru-polina-rodionova,education,Московский Политех,2009-09,2013-06,BSc
+ru-stepan-korolev,position,Ладога-Консалтинг,2013-01,2016-12,Специалист
+ru-stepan-korolev,education,БФУ,2014-09,2018-06,BSc
+ru-stepan-korolev,education,МГЮА,2015-09,2019-06,BSc
+ru-inna-ovchinnikova,education,МГЮА,2014-09,2018-06,BSc
+ru-platon-voronov,position,Онега-Тех,2010-01,2013-12,Специалист
+ru-marina-vinogradova,position,Нева-Капитал,2006-01,2009-12,Специалист
+ru-aleksei-iakovlev,education,БФУ,2003-09,2007-06,BSc
+ru-marina-koroleva,education,БФУ,2011-09,2015-06,BSc
+ru-lidiia-gavrilova,position,Ладога-Энерго,2015-01,2018-12,Специалист
+ru-lidiia-gavrilova,education,БФУ,2016-09,2020-06,BSc
+ru-taisiia-kozlova,education,БФУ,2013-09,2017-06,BSc
+ru-kseniia-titova,position,Гринвич-Капитал,2014-01,2017-12,Специалист
+ru-kseniia-titova,education,ДВФУ,2005-09,2009-06,BSc
+ru-kseniia-titova,education,БФУ,2009-09,2013-06,BSc
+ru-larisa-nikolaeva,position,Онега-Инвест,2013-01,2016-12,Специалист
+ru-larisa-nikolaeva,education,ДВФУ,2007-09,2011-06,BSc
+ru-zlata-titova,position,Волга-Холдинг,2008-01,2011-12,Специалист
+ru-galina-nazarova,education,СПбГУ,2014-09,2018-06,BSc
+ru-polina-mukhina,position,Яндекс,2019-01,2022-12,Специалист
+ru-polina-mukhina,education,МГЮА,2010-09,2014-06,BSc
+ru-kseniia-shestakova,position,Ладога-Инвест,2008-01,2011-12,Специалист
+ru-kseniia-shestakova,education,КФУ,2009-09,2013-06,BSc
+ru-marina-guseva,education,БФУ,2014-09,2018-06,BSc
+ru-mariia-kalinina,education,КФУ,2011-09,2015-06,BSc
+ru-vladimir-poliakov,position,Онега-Системы,2015-01,2018-12,Специалист
+ru-tatiana-zakharova,position,Нева-Телеком,2015-01,2018-12,Специалист
+ru-tatiana-zakharova,position,Онега-Телеком,2015-01,2018-12,Специалист
+ru-tatiana-zakharova,education,МГЮА,2015-09,2019-06,BSc
+ru-lidiia-lazareva,position,Онега-Системы,2014-01,2017-12,Специалист
+ru-lidiia-lazareva,education,МГЮА,2004-09,2008-06,BSc
+ru-lidiia-lazareva,education,ДВФУ,2013-09,2017-06,BSc
+ru-alisa-shcherbakova,education,МГЮА,2010-09,2014-06,BSc
+ru-mikhail-ignatov,education,КФУ,2012-09,2016-06,BSc
+ru-eduard-fedorov,position,Сбер,2018-01,2021-12,Специалист
+ru-eduard-fedorov,education,ДВФУ,2015-09,2019-06,BSc
+ru-aleksandr-vorobev,position,Яндекс,2010-01,2013-12,Специалист
+ru-sofiia-nikolaeva,position,Нева-Капитал,2011-01,2014-12,Специалист
+ru-sofiia-nikolaeva,position,Гринвич-Холдинг,2011-01,2014-12,Специалист
+ru-sofiia-nikolaeva,education,МГЮА,2005-09,2009-06,BSc
+ru-kirill-uvarov,position,Ладога-Решения,2008-01,2011-12,Специалист
+ru-leonid-smirnov,education,ЮУрГУ,2005-09,2009-06,BSc
+ru-georgii-vinogradov,education,МГЮА,2005-09,2009-06,BSc
+ru-gleb-korolev,position,Север-Медиа,2019-01,2022-12,Специалист
+ru-gleb-korolev,education,МГЮА,2014-09,2018-06,BSc
+ru-ignat-efimov,education,Московский Политех,2008-09,2012-06,BSc
+ru-ignat-efimov,education,ЮУрГУ,2011-09,2015-06,BSc
+ru-uliana-tarasova,position,Яндекс,2016-01,2019-12,Специалист
+ru-lev-belov,position,Ладога-Сервис,2008-01,2011-12,Специалист
+ru-lev-belov,education,Московский Политех,2007-09,2011-06,BSc
+ru-lev-belov,education,МГЮА,2013-09,2017-06,BSc
+ru-viktoriia-titova,position,Проза-Пресс,2016-01,2019-12,Специалист
+ru-viktoriia-titova,education,КФУ,2015-09,2019-06,BSc
+ru-daria-shcherbakova,position,Нева-Лаб,2019-01,2022-12,Специалист
+ru-daria-shcherbakova,education,Московский Политех,2006-09,2010-06,BSc
+ru-mark-kalinin,education,ЮУрГУ,2011-09,2015-06,BSc
+ru-lidiia-nikolaeva,position,Нева-Решения,2016-01,2019-12,Специалист
+ru-liudmila-lazareva,position,Нева-Решения,2019-01,2022-12,Специалист
+ru-liudmila-lazareva,education,ДВФУ,2004-09,2008-06,BSc
+ru-boris-korolev,position,Ладога-Инвест,2007-01,2010-12,Специалист
+ru-boris-korolev,education,КФУ,2007-09,2011-06,BSc
+ru-boris-korolev,education,ЮУрГУ,2014-09,2018-06,BSc
+ru-svetlana-denisova,position,Гринвич-Системы,2017-01,2020-12,Специалист
+ru-svetlana-denisova,education,ДВФУ,2009-09,2013-06,BSc
+ru-alisa-rybakova,education,ЮУрГУ,2012-09,2016-06,BSc
+ru-egor-sorokin,position,Нева-Групп,2011-01,2014-12,Специалист
+ru-egor-sorokin,education,Московский Политех,2005-09,2009-06,BSc
+ru-ignat-savelev,position,Гринвич-Сервис,2019-01,2022-12,Специалист
+ru-petr-morozov,position,Ладога-Консалтинг,2010-01,2013-12,Специалист
+ru-petr-morozov,education,Московский Политех,2004-09,2008-06,BSc
+ru-artem-bogdanov,position,Онега-Консалтинг,2015-01,2018-12,Специалист
+ru-mark-rodionov,position,Тинькофф,2013-01,2016-12,Специалист
+ru-iurii-kozlov,education,Московский Политех,2004-09,2008-06,BSc
+ru-konstantin-ivanov,position,Гринвич-Системы,2006-01,2009-12,Специалист
+ru-sergei-medvedev,position,Тинькофф,2014-01,2017-12,Специалист
+ru-sergei-medvedev,education,Московский Политех,2008-09,2012-06,BSc
+ru-fedor-kozlov,position,Росатом,2006-01,2009-12,Специалист
+ru-fedor-kozlov,education,Московский Политех,2012-09,2016-06,BSc
+ru-konstantin-vinogradov,education,Московский Политех,2012-09,2016-06,BSc
+ru-konstantin-vinogradov,education,КФУ,2009-09,2013-06,BSc
+ru-daria-prokhorova,education,Московский Политех,2014-09,2018-06,BSc
+ru-snezhana-poliakova,education,КФУ,2016-09,2020-06,BSc
+ru-nina-nazarova,position,Север-Телеком,2008-01,2011-12,Специалист
+ru-nina-nazarova,education,Московский Политех,2011-09,2015-06,BSc
+ru-inna-saveleva,education,ДВФУ,2004-09,2008-06,BSc
+ru-egor-gavrilov,position,Гринвич-Строй,2009-01,2012-12,Специалист
+ru-egor-gavrilov,education,Московский Политех,2009-09,2013-06,BSc
+ru-sofiia-stepanova,education,ДВФУ,2006-09,2010-06,BSc
+ru-zakhar-poliakov,position,Онега-Пром,2011-01,2014-12,Специалист
+ru-zakhar-poliakov,education,Московский Политех,2009-09,2013-06,BSc
+ru-zakhar-kiselev,position,Онега-Тех,2009-01,2012-12,Специалист
+ru-zakhar-kiselev,position,Онега-Капитал,2009-01,2012-12,Специалист
+ru-zakhar-kiselev,education,КФУ,2009-09,2013-06,BSc
+ru-sergei-poliakov,position,Нева-Банк,2012-01,2015-12,Специалист
+ru-sergei-poliakov,education,Московский Политех,2003-09,2007-06,BSc
+ru-taisiia-titova,education,ЮУрГУ,2016-09,2020-06,BSc
+ru-nikita-tarasov,position,Онега-Энерго,2016-01,2019-12,Специалист
+ru-nikita-tarasov,education,КФУ,2011-09,2015-06,BSc
+ru-nikita-tarasov,education,Московский Политех,2012-09,2016-06,BSc
+ru-georgii-lazarev,position,Онега-Консалтинг,2019-01,2022-12,Специалист
+ru-georgii-lazarev,education,ЮУрГУ,2008-09,2012-06,BSc
+ru-mikhail-kalinin,education,КФУ,2007-09,2011-06,BSc
+ru-matvei-savelev,position,Север-Медиа,2012-01,2015-12,Специалист
+ru-matvei-savelev,education,КФУ,2016-09,2020-06,BSc
+ru-iuliia-denisova,education,КФУ,2016-09,2020-06,BSc
+ru-oleg-denisov,education,ДВФУ,2011-09,2015-06,BSc
+ru-valeriia-prokhorova,position,Волга-Групп,2014-01,2017-12,Специалист
+ru-valeriia-prokhorova,education,СПбГУ,2009-09,2013-06,BSc
+ru-mark-shestakov,position,Ладога-Торг,2014-01,2017-12,Специалист
+ru-mark-shestakov,education,СПбГУ,2003-09,2007-06,BSc
+ru-galina-zhukova,position,Гринвич-Софт,2018-01,2021-12,Специалист
+ru-galina-zhukova,education,КФУ,2012-09,2016-06,BSc
+ru-fedor-stepanov,education,КФУ,2003-09,2007-06,BSc
+ru-ivan-abramov,position,Ладога-Логистика,2008-01,2011-12,Специалист
+ru-ivan-abramov,education,ЮУрГУ,2011-09,2015-06,BSc
+ru-nina-osipova,position,Проза-Пресс,2016-01,2019-12,Специалист
+ru-nina-osipova,position,Онега-Банк,2016-01,2019-12,Специалист
+ru-nina-osipova,education,ЮУрГУ,2009-09,2013-06,BSc
+ru-viktor-gromov,position,Ладога-Групп,2012-01,2015-12,Специалист
+ru-viktor-gromov,education,ЮУрГУ,2015-09,2019-06,BSc
+ru-zhanna-borisova,position,Гринвич-Софт,2012-01,2015-12,Специалист
+ru-vadim-denisov,education,ДВФУ,2005-09,2009-06,BSc
+ru-matvei-tsarev,position,Ладога-Решения,2008-01,2011-12,Специалист
+ru-zhanna-selezneva,position,Нева-Групп,2015-01,2018-12,Специалист
+ru-svetlana-lazareva,position,Ozon,2008-01,2011-12,Специалист
+ru-svetlana-lazareva,position,Волга-Групп,2008-01,2011-12,Специалист
+ru-svetlana-lazareva,education,КФУ,2007-09,2011-06,BSc
+ru-elina-shcherbakova,position,Нева-Лаб,2012-01,2015-12,Специалист
+ru-elina-shcherbakova,education,ЮУрГУ,2011-09,2015-06,BSc
+ru-artem-prokhorov,education,ЮУрГУ,2003-09,2007-06,BSc
+ru-ekaterina-medvedeva,position,Онега-Энерго,2012-01,2015-12,Специалист
+ru-ekaterina-medvedeva,education,КФУ,2008-09,2012-06,BSc
+ru-maksim-ivanov,position,Тинькофф,2013-01,2016-12,Специалист
+ru-nadezhda-mukhina,position,Ладога-Консалтинг,2013-01,2016-12,Специалист
+ru-nadezhda-mukhina,education,КФУ,2012-09,2016-06,BSc
+ru-mark-kiselev,position,Гринвич-Энерго,2010-01,2013-12,Специалист
+ru-mark-kiselev,education,ДВФУ,2016-09,2020-06,BSc
+ru-larisa-vorobeva,education,ДВФУ,2003-09,2007-06,BSc
+ru-dmitrii-filatov,position,Нева-Лаб,2006-01,2009-12,Специалист
+ru-dmitrii-filatov,education,ДВФУ,2015-09,2019-06,BSc
+ru-dmitrii-filatov,education,КФУ,2010-09,2014-06,BSc
+ru-zakhar-panov,position,Нева-Логистика,2012-01,2015-12,Специалист
+ru-zhanna-koroleva,education,ДВФУ,2006-09,2010-06,BSc
+ru-mark-ivanov,position,Ладога-Консалтинг,2013-01,2016-12,Специалист
+ru-mark-ivanov,position,Север-Телеком,2013-01,2016-12,Специалист
+ru-mark-ivanov,education,ЮУрГУ,2014-09,2018-06,BSc
+ru-timur-uvarov,education,ДВФУ,2015-09,2019-06,BSc
+ru-liudmila-tarasova,position,Нева-Решения,2012-01,2015-12,Специалист
+ru-eva-nikolaeva,position,Гринвич-Консалтинг,2008-01,2011-12,Специалист
+ru-eva-nikolaeva,education,КФУ,2007-09,2011-06,BSc
+ru-denis-denisov,position,Ладога-Консалтинг,2017-01,2020-12,Специалист
+ru-denis-denisov,education,КФУ,2005-09,2009-06,BSc
+ru-mark-shcherbakov,position,Онега-Групп,2008-01,2011-12,Специалист
+ru-mark-shcherbakov,education,ЮУрГУ,2008-09,2012-06,BSc
+ru-eduard-kozlov,position,Проза-Пресс,2011-01,2014-12,Специалист
+ru-eduard-kozlov,education,ДВФУ,2015-09,2019-06,BSc
+ru-denis-borisov,education,СПбГУ,2010-09,2014-06,BSc
+ru-olga-abramova,position,Север-Медиа,2017-01,2020-12,Специалист
+ru-olga-abramova,position,Нева-Банк,2017-01,2020-12,Специалист
+ru-olga-abramova,education,ДВФУ,2005-09,2009-06,BSc
+ru-boris-ovchinnikov,education,ЮУрГУ,2015-09,2019-06,BSc
+ru-boris-ovchinnikov,education,ДВФУ,2010-09,2014-06,BSc
+ru-maksim-lebedev,position,Гринвич-Строй,2017-01,2020-12,Специалист
+ru-maksim-lebedev,education,ЮУрГУ,2004-09,2008-06,BSc
+ru-gleb-belov,position,Онега-Сервис,2015-01,2018-12,Специалист
+ru-gleb-belov,education,ЮУрГУ,2003-09,2007-06,BSc
+ru-kira-vorobeva,education,ДВФУ,2007-09,2011-06,BSc
+ru-ilia-sorokin,position,Север-Тех,2015-01,2018-12,Специалист
+ru-ilia-sorokin,education,СПбГУ,2012-09,2016-06,BSc
+ru-timur-popov,education,СПбГУ,2005-09,2009-06,BSc
+ru-aleksei-titov,education,СПбГУ,2011-09,2015-06,BSc
+ru-kseniia-novikova,education,ЮУрГУ,2012-09,2016-06,BSc
+ru-iurii-rodionov,education,СПбГУ,2014-09,2018-06,BSc
+ru-alena-abramova,education,ЮУрГУ,2003-09,2007-06,BSc
+ru-alena-zhukova,position,Нева-Банк,2008-01,2011-12,Специалист
+ru-aleksandr-novikov,education,ЮУрГУ,2009-09,2013-06,BSc
+ru-aleksandr-novikov,education,СПбГУ,2008-09,2012-06,BSc
+ru-anton-davydov,position,Гринвич-Софт,2015-01,2018-12,Специалист
+ru-anton-davydov,position,Нева-Капитал,2015-01,2018-12,Специалист
+ru-anton-davydov,education,ЮУрГУ,2012-09,2016-06,BSc
+ru-snezhana-kozlova,position,Онега-Консалтинг,2013-01,2016-12,Специалист
+ru-snezhana-kozlova,education,ЮУрГУ,2011-09,2015-06,BSc
+ru-kira-lebedeva,position,Гринвич-Капитал,2008-01,2011-12,Специалист
+ru-kira-lebedeva,education,СПбГУ,2004-09,2008-06,BSc
+ru-zlata-denisova,position,Ладога-Логистика,2018-01,2021-12,Специалист
+ru-zlata-denisova,education,ЮУрГУ,2016-09,2020-06,BSc
+ru-olga-kozlova,education,СПбГУ,2008-09,2012-06,BSc
+ru-ruslan-kiselev,education,СПбГУ,2011-09,2015-06,BSc
+ru-uliana-shestakova,position,Гринвич-Софт,2007-01,2010-12,Специалист
+ru-uliana-shestakova,education,СПбГУ,2010-09,2014-06,BSc
+ru-eva-beliaeva,education,СПбГУ,2016-09,2020-06,BSc
+ru-sergei-korolev,education,СПбГУ,2003-09,2007-06,BSc
+ru-petr-fomin,position,Север-Софт,2009-01,2012-12,Специалист
+ru-nikita-popov,education,СПбГУ,2006-09,2010-06,BSc
+ru-mikhail-vinogradov,position,Ладога-Консалтинг,2009-01,2012-12,Специалист
+ru-mikhail-vinogradov,education,СПбГУ,2009-09,2013-06,BSc
+ru-lev-gusev,education,СПбГУ,2008-09,2012-06,BSc
+ru-maksim-smirnov,education,СПбГУ,2004-09,2008-06,BSc
+ru-elena-fomina,position,Волга-Групп,2010-01,2013-12,Специалист
+ru-elena-fomina,education,СПбГУ,2008-09,2012-06,BSc
+ru-eduard-iudin,position,Онега-Консалтинг,2012-01,2015-12,Специалист
+ru-eduard-iudin,education,СПбГУ,2016-09,2020-06,BSc
+ru-sofiia-nazarova,education,СПбГУ,2004-09,2008-06,BSc
+ru-timur-iakovlev,education,СПбГУ,2015-09,2019-06,BSc
+ru-larisa-shestakova,position,Онега-Консалтинг,2019-01,2022-12,Специалист
+ru-boris-zaitsev,position,Север-Системы,2007-01,2010-12,Специалист
+ru-ilia-vorobev,position,Волга-Пром,2017-01,2020-12,Специалист
+ru-ilia-vorobev,position,Гринвич-Консалтинг,2017-01,2020-12,Специалист
+ru-ruslan-denisov,position,Нева-Капитал,2016-01,2019-12,Специалист
+ru-liudmila-osipova,position,Нева-Групп,2011-01,2014-12,Специалист
+ru-denis-komarov,position,Гринвич-Холдинг,2016-01,2019-12,Специалист
+ru-lev-fedorov,position,Нева-Логистика,2015-01,2018-12,Специалист
+ru-iuliia-kuznetsova,position,Нева-Лаб,2011-01,2014-12,Специалист
+ru-artem-poliakov,position,Нева-Решения,2016-01,2019-12,Специалист
+ru-alisa-ovchinnikova,position,Ладога-Энерго,2008-01,2011-12,Специалист
+ru-alisa-ovchinnikova,position,Нева-Сервис,2008-01,2011-12,Специалист
+ru-uliana-novikova,position,Онега-Консалтинг,2013-01,2016-12,Специалист
+ru-konstantin-shcherbakov,position,Онега-Тех,2007-01,2010-12,Специалист
+ru-liudmila-ivanova,position,Ладога-Сервис,2011-01,2014-12,Специалист
+ru-eduard-komarov,position,Волга-Торг,2018-01,2021-12,Специалист
+ru-ekaterina-panova,position,Росатом,2015-01,2018-12,Специалист
+ru-ignat-shestakov,position,Онега-Строй,2010-01,2013-12,Специалист
+ru-taisiia-guseva,position,Онега-Тех,2015-01,2018-12,Специалист
+ru-gleb-medvedev,position,Север-Лаб,2017-01,2020-12,Специалист
+ru-sergei-fedorov,position,Онега-Строй,2015-01,2018-12,Специалист
+ru-milana-egorova,position,Ozon,2014-01,2017-12,Специалист
+ru-ruslan-egorov,position,Нева-Групп,2007-01,2010-12,Специалист
+ru-artem-borisov,position,Ладога-Тех,2018-01,2021-12,Специалист
+ru-ignat-osipov,position,Онега-Ритейл,2014-01,2017-12,Специалист
+ru-olga-chernova,position,Гринвич-Системы,2009-01,2012-12,Специалист
+ru-polina-gavrilova,position,Ладога-Сервис,2011-01,2014-12,Специалист
+ru-daria-bogdanova,position,Ozon,2010-01,2013-12,Специалист
+ru-boris-panov,position,Гринвич-Тех,2006-01,2009-12,Специалист
+ru-ignat-maksimov,position,МТС,2014-01,2017-12,Специалист
+ru-ignat-maksimov,position,Сбер,2014-01,2017-12,Специалист
+ru-iurii-beliaev,position,Гринвич-Энерго,2008-01,2011-12,Специалист
+ru-timur-iudin,position,Нева-Энерго,2010-01,2013-12,Специалист
+ru-konstantin-prokhorov,position,Нева-Групп,2019-01,2022-12,Специалист
+ru-konstantin-prokhorov,position,Онега-Телеком,2019-01,2022-12,Специалист
+ru-iaroslav-shcherbakov,position,Волга-Тех,2007-01,2010-12,Специалист
+ru-iaroslav-shcherbakov,position,Гринвич-Строй,2007-01,2010-12,Специалист
+ru-mariia-novikova,position,Нева-Тех,2016-01,2019-12,Специалист
+ru-ivan-kalinin,position,Гринвич-Системы,2013-01,2016-12,Специалист
+ru-viktoriia-efimova,position,Нева-Лаб,2013-01,2016-12,Специалист
+ru-diana-iudina,position,Нева-Медиа,2017-01,2020-12,Специалист
+ru-liudmila-shestakova,position,Волга-Софт,2008-01,2011-12,Специалист
+ru-liudmila-shestakova,position,Гринвич-Решения,2008-01,2011-12,Специалист
+ru-anton-fomin,position,Гринвич-Ритейл,2008-01,2011-12,Специалист
+ru-marina-iakovleva,position,Онега-Строй,2018-01,2021-12,Специалист
+ru-fedor-orlov,position,Волга-Строй,2007-01,2010-12,Специалист
+ru-marina-ovchinnikova,position,Ладога-Инвест,2017-01,2020-12,Специалист
+ru-marina-ovchinnikova,position,Волга-Строй,2017-01,2020-12,Специалист
+ru-kira-saveleva,position,Онега-Тех,2014-01,2017-12,Специалист
+ru-zhanna-zhukova,position,Ростелеком,2018-01,2021-12,Специалист
+ru-boris-tsarev,position,Ладога-Торг,2008-01,2011-12,Специалист
+ru-mariia-koroleva,position,Нева-Тех,2017-01,2020-12,Специалист
+ru-kristina-khokhlova,position,Гринвич-Лаб,2006-01,2009-12,Специалист
+ru-galina-novikova,position,Ладога-Энерго,2013-01,2016-12,Специалист
+ru-polina-filatova,position,Волга-Пром,2016-01,2019-12,Специалист
+ru-maksim-kuznetsov,position,Волга-Холдинг,2011-01,2014-12,Специалист
+ru-ivan-gromov,position,Гринвич-Лаб,2015-01,2018-12,Специалист
+ru-pavel-prokhorov,position,Гринвич-Холдинг,2011-01,2014-12,Специалист
+ru-inna-koroleva,position,Волга-Инвест,2006-01,2009-12,Специалист
+ru-sergei-sorokin,position,Волга-Строй,2019-01,2022-12,Специалист
+ru-matvei-mukhin,position,Ладога-Капитал,2007-01,2010-12,Специалист
+ru-lidiia-saveleva,position,Онега-Тех,2016-01,2019-12,Специалист
+ru-vladimir-fomin,position,Ладога-Логистика,2007-01,2010-12,Специалист
+ru-alena-efimova,position,Ozon,2013-01,2016-12,Специалист
+ru-alena-efimova,position,Волга-Тех,2013-01,2016-12,Специалист
+ru-regina-voronova,position,Онега-Телеком,2007-01,2010-12,Специалист
+ru-irina-novikova,position,Гринвич-Софт,2009-01,2012-12,Специалист
+ru-polina-zakharova,position,Ozon,2016-01,2019-12,Специалист
+ru-polina-zakharova,position,Гринвич-Консалтинг,2016-01,2019-12,Специалист
+ru-kristina-ovchinnikova,position,Онега-Энерго,2014-01,2017-12,Специалист
+ru-irina-selezneva,position,Гринвич-Консалтинг,2009-01,2012-12,Специалист
+ru-roman-khokhlov,position,Онега-Ритейл,2014-01,2017-12,Специалист
+ru-savelii-novikov,position,Гринвич-Тех,2015-01,2018-12,Специалист
+ru-artem-seleznev,position,Ладога-Инвест,2011-01,2014-12,Специалист
+ru-mark-filatov,position,Ozon,2014-01,2017-12,Специалист
+ru-timur-kalinin,position,Север-Решения,2013-01,2016-12,Специалист
+ru-aleksandr-prokhorov,position,Сбер,2014-01,2017-12,Специалист
+ru-uliana-koroleva,position,Север-Ритейл,2014-01,2017-12,Специалист
+ru-semen-tarasov,position,Онега-Решения,2016-01,2019-12,Специалист
+ru-polina-fomina,position,Нева-Групп,2013-01,2016-12,Специалист
+ru-ivan-fedorov,position,Ладога-Тех,2019-01,2022-12,Специалист
+ru-elena-lazareva,position,Тинькофф,2019-01,2022-12,Специалист
+ru-ignat-novikov,position,Волга-Логистика,2010-01,2013-12,Специалист
+ru-ekaterina-lazareva,position,Росатом,2012-01,2015-12,Специалист
+ru-roman-zaitsev,position,Онега-Групп,2019-01,2022-12,Специалист
+ru-roman-zaitsev,position,Север-Тех,2019-01,2022-12,Специалист
+ru-ignat-nazarov,position,Гринвич-Консалтинг,2012-01,2015-12,Специалист
+ru-platon-belov,position,Север-Системы,2013-01,2016-12,Специалист
+ru-platon-belov,position,Онега-Консалтинг,2013-01,2016-12,Специалист
+ru-zakhar-vorobev,position,Гринвич-Софт,2019-01,2022-12,Специалист
+ru-konstantin-komarov,position,Гринвич-Консалтинг,2017-01,2020-12,Специалист
+ru-kira-bogdanova,position,Север-Софт,2015-01,2018-12,Специалист
+ru-fedor-panov,position,Север-Энерго,2014-01,2017-12,Специалист
+ru-vera-khokhlova,position,Волга-Капитал,2019-01,2022-12,Специалист
+ru-vera-khokhlova,position,Нева-Групп,2019-01,2022-12,Специалист
+ru-roman-smirnov,position,Волга-Медиа,2010-01,2013-12,Специалист
+ru-roman-smirnov,position,Волга-Тех,2010-01,2013-12,Специалист
+ru-tatiana-sorokina,position,Ладога-Телеком,2012-01,2015-12,Специалист
+ru-anton-chernov,position,Гринвич-Решения,2014-01,2017-12,Специалист
+ru-natalia-rybakova,position,Волга-Софт,2018-01,2021-12,Специалист
+ru-fedor-filatov,position,Волга-Холдинг,2006-01,2009-12,Специалист
+ru-daria-guseva,position,Волга-Торг,2008-01,2011-12,Специалист
+ru-ignat-lebedev,position,Нева-Тех,2016-01,2019-12,Специалист
+ru-anna-medvedeva,position,Онега-Строй,2009-01,2012-12,Специалист
+ru-mikhail-novikov,position,Волга-Групп,2014-01,2017-12,Специалист
+ru-alisa-fedorova,position,Онега-Ритейл,2016-01,2019-12,Специалист
+ru-alisa-fedorova,position,Ладога-Энерго,2016-01,2019-12,Специалист
+ru-elena-khokhlova,position,Ладога-Решения,2015-01,2018-12,Специалист
+ru-elena-khokhlova,position,Гринвич-Тех,2015-01,2018-12,Специалист
+ru-polina-titova,position,Онега-Банк,2017-01,2020-12,Специалист
+ru-nadezhda-komarova,position,Волга-Логистика,2017-01,2020-12,Специалист
+ru-fedor-seleznev,position,Гринвич-Холдинг,2016-01,2019-12,Специалист
+ru-tatiana-vinogradova,position,Север-Лаб,2013-01,2016-12,Специалист
+ru-tatiana-vinogradova,position,Нева-Телеком,2013-01,2016-12,Специалист
+ru-denis-nazarov,position,Волга-Тех,2017-01,2020-12,Специалист
+ru-iaroslav-rybakov,position,Гринвич-Решения,2016-01,2019-12,Специалист
+ru-larisa-voronova,position,Нева-Телеком,2009-01,2012-12,Специалист
+ru-eva-iudina,position,Гринвич-Системы,2016-01,2019-12,Специалист
+ru-leonid-korolev,position,Север-Тех,2014-01,2017-12,Специалист
+ru-diana-sorokina,position,Wildberries,2010-01,2013-12,Специалист
+ru-uliana-vorobeva,position,Онега-Инвест,2011-01,2014-12,Специалист
+ru-nikita-iakovlev,position,Гринвич-Энерго,2012-01,2015-12,Специалист
+ru-nikita-iakovlev,position,Север-Торг,2012-01,2015-12,Специалист
+ru-platon-maksimov,position,Волга-Сервис,2013-01,2016-12,Специалист
+ru-platon-maksimov,position,Росатом,2013-01,2016-12,Специалист
+ru-semen-tsarev,position,Нева-Телеком,2019-01,2022-12,Специалист
+ru-mark-lebedev,position,Север-Лаб,2007-01,2010-12,Специалист
+ru-inna-vorobeva,position,Росатом,2014-01,2017-12,Специалист
+ru-lev-osipov,position,Ладога-Тех,2015-01,2018-12,Специалист
+ru-denis-vinogradov,position,Волга-Торг,2017-01,2020-12,Специалист
+ru-inna-prokhorova,position,Волга-Капитал,2013-01,2016-12,Специалист
+ru-inna-prokhorova,position,Север-Энерго,2013-01,2016-12,Специалист
+ru-viktoriia-ignatova,position,Волга-Лаб,2019-01,2022-12,Специалист
+ru-lev-prokhorov,position,Волга-Торг,2019-01,2022-12,Специалист
+ru-natalia-smirnova,position,Ладога-Решения,2017-01,2020-12,Специалист
+ru-eduard-stepanov,position,Онега-Ритейл,2019-01,2022-12,Специалист
+ru-leonid-panov,position,Гринвич-Торг,2015-01,2018-12,Специалист
+ru-elena-popova,position,Волга-Холдинг,2006-01,2009-12,Специалист
+ru-olga-zakharova,position,Ладога-Решения,2009-01,2012-12,Специалист
+ru-nadezhda-prokhorova,position,Тинькофф,2006-01,2009-12,Специалист
+ru-vladimir-fedorov,position,Ладога-Тех,2006-01,2009-12,Специалист
+ru-diana-rybakova,position,Онега-Строй,2019-01,2022-12,Специалист
+ru-diana-rybakova,position,Нева-Сервис,2019-01,2022-12,Специалист
+ru-vadim-orlov,position,Нева-Консалтинг,2009-01,2012-12,Специалист
+ru-viktoriia-iakovleva,position,Онега-Банк,2017-01,2020-12,Специалист
+ru-andrei-fomin,position,Север-Энерго,2014-01,2017-12,Специалист
+ru-diana-stepanova,position,Север-Телеком,2010-01,2013-12,Специалист
+ru-diana-stepanova,position,Волга-Торг,2010-01,2013-12,Специалист
+ru-timur-fedorov,position,Нева-Сервис,2017-01,2020-12,Специалист
+ru-timur-fedorov,position,Волга-Групп,2017-01,2020-12,Специалист
+ru-andrei-titov,position,Север-Софт,2009-01,2012-12,Специалист
+ru-eduard-zakharov,position,Гринвич-Лаб,2007-01,2010-12,Специалист
+ru-aleksandr-smirnov,position,Волга-Софт,2006-01,2009-12,Специалист
+ru-ivan-kozlov,position,Нева-Тех,2013-01,2016-12,Специалист
+ru-semen-iudin,position,Волга-Сервис,2017-01,2020-12,Специалист
+ru-egor-fomin,position,Онега-Инвест,2006-01,2009-12,Специалист
+ru-georgii-vorobev,position,Нева-Сервис,2019-01,2022-12,Специалист
+ru-larisa-iudina,position,Север-Решения,2007-01,2010-12,Специалист
+ru-larisa-iudina,position,Гринвич-Холдинг,2007-01,2010-12,Специалист
+ru-vladimir-zaitsev,position,Север-Системы,2013-01,2016-12,Специалист
+ru-vladimir-zaitsev,position,Сбер,2013-01,2016-12,Специалист
+ru-ivan-lazarev,position,Ozon,2012-01,2015-12,Специалист
+ru-kirill-panov,position,Гринвич-Тех,2018-01,2021-12,Специалист
+ru-liudmila-fomina,position,Гринвич-Холдинг,2011-01,2014-12,Специалист
+ru-regina-rodionova,position,Ладога-Решения,2009-01,2012-12,Специалист
+ru-denis-belov,position,Север-Банк,2009-01,2012-12,Специалист
+ru-pavel-ivanov,position,Гринвич-Медиа,2014-01,2017-12,Специалист
+ru-sergei-orlov,position,Онега-Строй,2007-01,2010-12,Специалист
+ru-sergei-beliaev,position,Ладога-Телеком,2015-01,2018-12,Специалист
+ru-leonid-abramov,position,Север-Системы,2009-01,2012-12,Специалист
+ru-leonid-abramov,position,Волга-Капитал,2009-01,2012-12,Специалист
+ru-ruslan-prokhorov,position,Север-Банк,2010-01,2013-12,Специалист
+ru-tatiana-rodionova,position,Север-Сервис,2011-01,2014-12,Специалист
+ru-ruslan-popov,position,Онега-Строй,2012-01,2015-12,Специалист
+ru-artem-maksimov,position,Гринвич-Тех,2016-01,2019-12,Специалист
+ru-iurii-komarov,position,Волга-Тех,2013-01,2016-12,Специалист
+ru-natalia-zhukova,position,Гринвич-Тех,2019-01,2022-12,Специалист
+ru-zhanna-poliakova,position,Волга-Групп,2016-01,2019-12,Специалист
+ru-kseniia-uvarova,position,Онега-Медиа,2017-01,2020-12,Специалист
+ru-semen-rybakov,position,Онега-Банк,2007-01,2010-12,Специалист
+ru-nadezhda-saveleva,position,Волга-Групп,2006-01,2009-12,Специалист
+ru-snezhana-rodionova,position,Север-Софт,2018-01,2021-12,Специалист
+ru-snezhana-rodionova,position,Ладога-Капитал,2018-01,2021-12,Специалист
+ru-galina-smirnova,position,Волга-Тех,2014-01,2017-12,Специалист
+ru-irina-denisova,position,Онега-Софт,2007-01,2010-12,Специалист
+ru-kristina-tsareva,position,Волга-Инвест,2014-01,2017-12,Специалист
+ru-kristina-tsareva,position,Ладога-Телеком,2014-01,2017-12,Специалист
+ru-galina-gavrilova,position,Север-Энерго,2012-01,2015-12,Специалист
+ru-galina-gavrilova,position,Волга-Капитал,2012-01,2015-12,Специалист
+ru-lidiia-koroleva,position,Волга-Логистика,2012-01,2015-12,Специалист
+ru-lidiia-koroleva,position,Нева-Тех,2012-01,2015-12,Специалист
+ru-pavel-tsarev,position,Север-Телеком,2010-01,2013-12,Специалист
+ru-mariia-stepanova,position,Нева-Консалтинг,2009-01,2012-12,Специалист
+ru-mariia-stepanova,position,Гринвич-Сервис,2009-01,2012-12,Специалист
+ru-sofiia-lazareva,position,Онега-Банк,2015-01,2018-12,Специалист
+ru-sofiia-lazareva,position,Север-Системы,2015-01,2018-12,Специалист
+ru-lidiia-ovchinnikova,position,Онега-Строй,2007-01,2010-12,Специалист
+ru-oksana-vinogradova,position,Ладога-Решения,2010-01,2013-12,Специалист
+ru-sofiia-shestakova,position,Волга-Софт,2010-01,2013-12,Специалист
+ru-sofiia-shestakova,position,Волга-Холдинг,2010-01,2013-12,Специалист
+ru-lidiia-rybakova,position,Проза-Ритейл,2011-01,2014-12,Специалист
+ru-savelii-lebedev,position,Онега-Ритейл,2009-01,2012-12,Специалист
+ru-nina-zhukova,position,Ростелеком,2015-01,2018-12,Специалист
+ru-savelii-fomin,position,Нева-Телеком,2012-01,2015-12,Специалист
+ru-savelii-fomin,position,Волга-Софт,2012-01,2015-12,Специалист
+ru-nina-fomina,position,Ладога-Телеком,2016-01,2019-12,Специалист
+ru-nina-fomina,position,Север-Торг,2016-01,2019-12,Специалист
+ru-konstantin-fomin,position,Ладога-Телеком,2008-01,2011-12,Специалист
+ru-alena-vorobeva,position,Волга-Софт,2018-01,2021-12,Специалист
+ru-mariia-beliaeva,position,Север-Телеком,2016-01,2019-12,Специалист
+ru-anton-kuznetsov,position,Север-Сервис,2011-01,2014-12,Специалист
+ru-valeriia-chernova,position,Онега-Энерго,2015-01,2018-12,Специалист
+ru-vladimir-komarov,position,Онега-Банк,2010-01,2013-12,Специалист
+ru-sergei-zakharov,position,Онега-Банк,2017-01,2020-12,Специалист
+ru-uliana-gavrilova,position,Волга-Тех,2015-01,2018-12,Специалист

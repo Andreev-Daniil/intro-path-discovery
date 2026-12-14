@@ -40,7 +40,8 @@ def legend() -> list[tuple[str, str, str]]:
 
 
 def render_graph_html(
-    g: Graph, *, height: int = 680, min_weight: float = 0.0, search: str = "", only_highlight: bool = False
+    g: Graph, *, height: int = 680, min_weight: float = 0.0, search: str = "", only_highlight: bool = False,
+    max_edges: int | None = None,
 ) -> str:
     from pyvis.network import Network as PyNet
 
@@ -59,6 +60,12 @@ def render_graph_html(
         if only_highlight and i not in g.highlight:
             continue
         edge_rows.append((i, e))
+    # Большие графы (RU-синтетика с выведенными связями) ограничиваем для отзывчивости pyvis:
+    # сначала подсветка топ-путей и подтверждённые рёбра, затем выведенные (детерминированно).
+    if max_edges and len(edge_rows) > max_edges:
+        edge_rows.sort(key=lambda ie: (0 if ie[0] in g.highlight else 1, 1 if ie[1].inferred else 0, ie[0]))
+        edge_rows = edge_rows[:max_edges]
+    for _i, e in edge_rows:
         visible.update((e.src, e.dst))
     if only_highlight:
         visible.update(n for n in ("owner", "target") if n in g.nodes)

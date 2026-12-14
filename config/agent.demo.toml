@@ -12,4 +12,5 @@ network = "data/demo/network.json"
 targets_dir = "data/demo/targets"
 outbox_dir = "data/outbox"
 enrichment = "snapshot"
+web_search_mode = "snapshot"
 simulate_enrichment_failures = 1

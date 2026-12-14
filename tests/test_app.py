@@ -28,6 +28,16 @@ def test_default_dataset_renders_all_tabs_without_errors():
     assert not at.exception, [e.value for e in at.exception]
     assert [t.label for t in at.tabs] == ["Обзор", "Данные", "Граф", "Пути", "Агент", "Как считается",
                                           "Источники и приватность"]
+    # Набор по умолчанию — RU-синтетика (data/ru).
+    assert any("СИНТЕТИЧЕСКИЕ ДАННЫЕ" in w.value for w in at.warning)
+    labels = [e.label for e in at.expander]
+    assert labels and "Марина Коваленко" in labels[0]  # Волга-Банк: первым идёт тёплый офицер
+
+
+def test_switching_to_apple_dataset():
+    at = run_app()
+    at.sidebar.selectbox[0].select("Демо: Apple (SEC EDGAR)").run()
+    assert not at.exception, [e.value for e in at.exception]
     assert any("ДЕМО-ДАННЫЕ" in w.value for w in at.warning)
     labels = [e.label for e in at.expander]
     assert labels and "John Ternus" in labels[0]  # Apple: первым идёт CEO из SEC
@@ -241,21 +251,22 @@ def test_agent_tab_online_mode_is_always_first_and_default():
     assert mode.value.startswith("Онлайн") and mode.options[0] == mode.value
     assert [o for o in mode.options if o.startswith("Офлайн")] == mode.options[2:]
     # без ключа интерфейс прямо говорит, что нужно настроить для онлайн-режима (значения ключей не показываются)
-    assert any("Онлайн-режим не настроен" in w.value and "GIGACHAT_CREDENTIALS" in w.value for w in at.warning)
+    assert any("Онлайн-режим не настроен" in w.value and "API_KEY" in w.value for w in at.warning)
 
 
 def test_agent_tab_live_mode_without_key_shows_the_problem(monkeypatch, tmp_path):
-    monkeypatch.delenv("GIGACHAT_CREDENTIALS", raising=False)
+    monkeypatch.delenv("API_KEY", raising=False)
+    monkeypatch.delenv("ROUTERAI_API_KEY", raising=False)
     at, runner = _agent_flow(monkeypatch, tmp_path, "Онлайн: живая модель (config/agent.toml)")
     runner.join(10)
     at.run()
-    assert not at.exception and any("GIGACHAT_CREDENTIALS" in e.value for e in at.error)
+    assert not at.exception and any("API_KEY" in e.value for e in at.error)
 
 
 def test_overview_lists_ready_scenarios():
     at = run_app()
     assert any("Готовые сценарии" in str(s.value) for s in at.subheader)
-    assert any("Contoso Labs" in str(df.value) for df in at.dataframe)
+    assert any("Волга-Банк" in str(df.value) for df in at.dataframe)  # RU-набор по умолчанию
 
 
 def test_upload_flow_unknown_target_explains_missing_snapshot():

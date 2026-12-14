@@ -1,0 +1,17 @@
+{
+  "name": "Глобекс Корпорация",
+  "kind": "company",
+  "affiliations": [
+    {
+      "kind": "position",
+      "name": "Глобекс Корпорация",
+      "norm": "глобекс корпорация",
+      "start": "2009-01-01",
+      "end": null,
+      "role": ""
+    }
+  ],
+  "works": [],
+  "insiders": [],
+  "fictional": true
+}

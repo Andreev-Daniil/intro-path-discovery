@@ -1,0 +1,54 @@
+{
+  "name": "Волга-Банк",
+  "kind": "company",
+  "affiliations": [
+    {
+      "kind": "position",
+      "name": "Волга-Банк",
+      "norm": "волга банк",
+      "start": "2009-01-01",
+      "end": null,
+      "role": ""
+    }
+  ],
+  "works": [],
+  "insiders": [
+    {
+      "name": "Марина Коваленко",
+      "is_director": false,
+      "is_officer": true,
+      "title": "CEO",
+      "first_seen": "2019-01-10",
+      "last_seen": "2026-06-02",
+      "source_url": ""
+    },
+    {
+      "name": "Пётр Линдквист",
+      "is_director": false,
+      "is_officer": true,
+      "title": "CFO",
+      "first_seen": "2019-01-10",
+      "last_seen": "2026-06-02",
+      "source_url": ""
+    },
+    {
+      "name": "Ирина Белова",
+      "is_director": true,
+      "is_officer": false,
+      "title": "",
+      "first_seen": "2020-03-01",
+      "last_seen": "2026-03-15",
+      "source_url": ""
+    },
+    {
+      "name": "Томас Рейес",
+      "is_director": true,
+      "is_officer": false,
+      "title": "",
+      "first_seen": "2021-05-01",
+      "last_seen": "2026-03-15",
+      "source_url": ""
+    }
+  ],
+  "fictional": true
+}

@@ -1,21 +1,42 @@
-# Рабочий конфиг агента: прямой доступ к GigaChat API Сбера.
-# Ключ авторизации здесь НЕ хранится: в .env заданы переменные с именами из credentials_env / scope_env.
-provider = "gigachat"
-model = "GigaChat-2-Max"     # поменяйте модель здесь — код не меняется
-credentials_env = "GIGACHAT_CREDENTIALS"  # имя переменной окружения с ключом авторизации
-scope_env = "GIGACHAT_SCOPE"              # имя переменной окружения со scope (GIGACHAT_API_PERS и т.п.)
+# Рабочий конфиг агента: RouterAI (как в evolve_SAP — https://routerai.ru/api/v1).
+# Ключ и адрес здесь НЕ хранятся: берутся из .env по API_KEY / API_LINK (или ROUTERAI_API_KEY / ROUTERAI_BASE_URL).
+provider = "router_ai"
+model = "sber/gigachat-4"     # поменяйте модель здесь — код не меняется
+api_key_env = "API_KEY"
+base_url_env = "API_LINK"
+credentials_env = "GIGACHAT_CREDENTIALS"  # для 4-го варианта (прямой GigaChat-2-Max)
+scope_env = "GIGACHAT_SCOPE"
 oauth_url = "https://ngw.devices.sberbank.ru:9443/api/v2/oauth"
 gigachat_api_url = "https://gigachat.devices.sberbank.ru/api/v1"
 
 max_tokens = 4000
 request_timeout_s = 120
 max_steps = 8               # лимит шагов цикла
+max_tool_calls = 10         # общий лимит вызовов инструментов
+max_repeated_calls = 2      # максимум одинаковых вызовов подряд
+max_total_tokens = 64000    # лимит токенов на один запуск
+max_run_duration_s = 180    # общий тайм-лимит запуска (сек)
+max_cost_rub = 50.0         # денежный бюджет на один запуск (руб)
+llm_max_retries = 3         # технические повторы Harness при пустом ответе / 429 / 5xx / таймауте
 tool_timeout_s = 20         # таймаут одного вызова инструмента
 result_max_chars = 6000     # предел размера результата инструмента
 max_intro_requests = 3
+orchestration = "auto"      # Workflow-first (роутер + детерминированный пайплайн)
+mcp_mode = "inprocess"      # inprocess или stdio (отдельный Read-Only MCP-процесс)
+role_profile = "bd_founder" # bd_founder | recruiter | job_seeker
+web_search_mode = "live"    # live | snapshot | disabled (гибридный поиск в MCP)
+web_snapshots_dir = "data/ru/web_snapshots"
+connector_cooldown_days = 14
+enable_double_optin_kit = true
+enable_memory = true        # долгосрочная память (SQLite + OWASP ASI06)
+enable_subagents = true     # Read-Only субагент-аналитик + Handoff
+enable_evaluator = true     # цикл Generator-Evaluator
 
-network = "data/demo/network.json"
-targets_dir = "data/demo/targets"
+network = "data/ru/network.json"
+targets_dir = "data/ru/targets"
 outbox_dir = "data/outbox"
+calendar_dir = "data/calendar"
+notes_dir = "data/notes"
+enable_local_actions = true
 enrichment = "live"         # онлайн: SEC EDGAR / OpenAlex / Crossref (SEC_USER_AGENT в .env); snapshot — только офлайн
 fallback_to_snapshot = true # если онлайн-источник недоступен или цели в нём нет — взять офлайн-снимок

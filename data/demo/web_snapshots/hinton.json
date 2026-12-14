@@ -1,0 +1,15 @@
+{
+  "target": "Geoffrey Hinton",
+  "aliases": ["Hinton"],
+  "fictional": false,
+  "note": "Офлайн-снимок публикаций и выступлений Geoffrey Hinton",
+  "hits": [
+    {
+      "title": "Geoffrey Hinton keynote on AI safety and neural network interpretability",
+      "snippet": "В недавних выступлениях Geoffrey Hinton акцентировал внимание на контроле рисков автономных ИИ-систем и сотрудничестве индустрии с университетами.",
+      "source_domain": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+      "published_at": "2026-09-10"
+    }
+  ]
+}

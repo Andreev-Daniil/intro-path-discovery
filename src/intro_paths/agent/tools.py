@@ -12,6 +12,7 @@
 
 from __future__ import annotations
 
+import difflib
 import json
 import threading
 from concurrent.futures import TimeoutError as FutureTimeout
@@ -53,11 +54,21 @@ class SnapshotEnrichment:
 
     def enrich(self, name: str, kind: str, ticker: str | None) -> Target:
         want = normalize_org(name)
+        loaded: list[tuple[str, Target]] = []
         for path in sorted(self.dir.glob("*.json")):
             target = load_target(path)
             have = normalize_org(target.name)
             if want and (want == have or want in have or have in want):
                 return target
+            if have:
+                loaded.append((have, target))
+        if want and loaded:
+            best_score, best_target = max(
+                ((difflib.SequenceMatcher(None, want, have).ratio(), tgt) for have, tgt in loaded),
+                key=lambda item: item[0],
+            )
+            if best_score >= 0.80:
+                return best_target
         raise ToolError(f"для «{name}» нет данных обогащения (снимков: "
                         f"{len(list(self.dir.glob('*.json')))}). Продолжайте без обогащения.")
 
@@ -124,7 +135,7 @@ class Session:
     network: Network
     cfg: AgentConfig
     enrichment: EnrichmentProvider
-    confirm: Callable[[str], bool] = lambda prompt: False  # по умолчанию — отказ
+    confirm: Callable[[str], bool | str] = lambda prompt: False  # по умолчанию — отказ; str = «Иное» (уточнение)
     today: date = field(default_factory=date.today)
     targets: dict[str, Target] = field(default_factory=dict)
     intro_requests: list[dict] = field(default_factory=list)
@@ -160,6 +171,8 @@ def _enrich_target(session: Session, args: dict) -> dict:
     name, kind = args["target"], args["kind"]
     target = session.enrichment.enrich(name, kind, args.get("ticker"))
     session.targets[normalize_org(name)] = target
+    if target.name:
+        session.targets[normalize_org(target.name)] = target
     return {"target": target.name, "kind": target.kind or kind, "insiders_found": len(target.insiders),
             "works_found": len(target.works),
             "next": "вызовите find_intro_paths, чтобы увидеть, кто из контактов связан с целью"}
@@ -168,7 +181,15 @@ def _enrich_target(session: Session, args: dict) -> dict:
 def _find_intro_paths(session: Session, args: dict) -> dict:
     name, kind = args["target"], args["kind"]
     limit = args.get("limit", 5)
-    target = session.targets.get(normalize_org(name))
+    norm_want = normalize_org(name)
+    target = session.targets.get(norm_want)
+    if target is None and norm_want and session.targets:
+        best_score, best_t = max(
+            ((difflib.SequenceMatcher(None, norm_want, k).ratio(), t) for k, t in session.targets.items()),
+            key=lambda item: item[0],
+        )
+        if best_score >= 0.80:
+            target = best_t
     enriched = target is not None
     target = target or _base_target(name, kind)
     target, direct = with_direct_contacts(session.network, target)  # цель уже в контактах?
@@ -360,7 +381,13 @@ def execute_tool(session: Session, tools: dict[str, Tool], name: str, args: Any)
                 return ("Человек уже отклонил это действие в текущем запросе. Повтор запрещён: "
                         "дождитесь нового указания пользователя."), True
             question = tool.needs_confirmation(session, args)  # проверки и текст вопроса
-            if not session.confirm(question):  # человек, вне таймаута инструмента
+            decision = session.confirm(question)  # человек, вне таймаута инструмента
+            if isinstance(decision, str) and decision.strip():
+                return (
+                    f"Человек выбрал «Иное» и дал уточнение (действие пока НЕ выполнено): {decision.strip()}. "
+                    "Учтите это указание пользователя и при необходимости подготовьте обновлённый вызов с учётом правок."
+                ), True
+            if not decision:
                 session.declined.add(tool.name)
                 return ("Человек отклонил действие. Ничего не сделано. "
                         "Не повторяйте без нового указания пользователя."), True

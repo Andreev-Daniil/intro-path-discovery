@@ -1,0 +1,22 @@
+{
+  "target": "Apple Inc",
+  "aliases": ["Apple", "AAPL"],
+  "fictional": false,
+  "note": "Офлайн-снимок новостей Apple Inc для демо и воспроизводимых evals",
+  "hits": [
+    {
+      "title": "Apple expands Apple Intelligence and enterprise Silicon adoption",
+      "snippet": "Apple продолжаeт интеграцию Apple Intelligence на собственных чипах Silicon и расширяет корпоративные партнёрства в области приватных вычислений.",
+      "source_domain": "apple.com",
+      "url": "https://www.apple.com/newsroom/",
+      "published_at": "2026-10-18"
+    },
+    {
+      "title": "Apple Hardware & Services Leadership Priorities",
+      "snippet": "Подразделение Hardware Engineering под руководством John Ternus фокусируется на новых поколениях устройств и цепочках поставок.",
+      "source_domain": "sec.gov",
+      "url": "https://www.sec.gov/edgar/browse/?CIK=0000320193",
+      "published_at": "2026-09-25"
+    }
+  ]
+}

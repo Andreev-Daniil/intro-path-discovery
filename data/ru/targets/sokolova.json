@@ -1,0 +1,100 @@
+{
+  "name": "Мария Соколова",
+  "kind": "person",
+  "affiliations": [
+    {
+      "kind": "education",
+      "name": "НИУ ВШЭ",
+      "norm": "ниу вшэ",
+      "start": "2010-09-01",
+      "end": "2014-06-01",
+      "role": "BSc"
+    },
+    {
+      "kind": "position",
+      "name": "ТехноСфера",
+      "norm": "техносфера",
+      "start": "2018-06-01",
+      "end": null,
+      "role": "CTO"
+    }
+  ],
+  "works": [
+    {
+      "id": "RU-W1",
+      "title": "Ранжирование путей знакомства в профессиональных сетях",
+      "year": 2023,
+      "doi": "",
+      "url": "",
+      "coauthors": [
+        {
+          "name": "Анна Орлова",
+          "openalex_id": "",
+          "institutions": [
+            "НИУ ВШЭ"
+          ]
+        },
+        {
+          "name": "Виктор Галеев",
+          "openalex_id": "",
+          "institutions": [
+            "ТехноСфера"
+          ]
+        },
+        {
+          "name": "Полина Нечаева",
+          "openalex_id": "",
+          "institutions": [
+            "НИУ ВШЭ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "RU-W2",
+      "title": "Noisy-OR для слабых социальных связей",
+      "year": 2024,
+      "doi": "",
+      "url": "",
+      "coauthors": [
+        {
+          "name": "Анна Орлова",
+          "openalex_id": "",
+          "institutions": [
+            "НИУ ВШЭ"
+          ]
+        },
+        {
+          "name": "Леонид Брандт",
+          "openalex_id": "",
+          "institutions": []
+        }
+      ]
+    },
+    {
+      "id": "RU-W3",
+      "title": "Тёплые знакомства в масштабе",
+      "year": 2022,
+      "doi": "",
+      "url": "",
+      "coauthors": [
+        {
+          "name": "Виктор Галеев",
+          "openalex_id": "",
+          "institutions": [
+            "ТехноСфера"
+          ]
+        },
+        {
+          "name": "Семён Окунев",
+          "openalex_id": "",
+          "institutions": [
+            "ТехноСфера"
+          ]
+        }
+      ]
+    }
+  ],
+  "insiders": [],
+  "fictional": true
+}

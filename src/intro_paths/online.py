@@ -164,14 +164,17 @@ def check_online(
     else:
         key = (env.get(cfg.api_key_env) or "").strip()
         link = (env.get(cfg.base_url_env) or "").strip().rstrip("/")
+        if cfg.provider == "router_ai":
+            key = key or (env.get("ROUTERAI_API_KEY") or "").strip()
+            link = link or (env.get("ROUTERAI_BASE_URL") or "").strip().rstrip("/")
+        label = "Модель (RouterAI)" if cfg.provider == "router_ai" else "Модель (OpenAI-совместимый API)"
         if not key or not link:
-            add("Модель (OpenAI-совместимый API)", False,
-                f"не заданы {cfg.api_key_env} и/или {cfg.base_url_env} в .env")
+            add(label, False, f"не заданы {cfg.api_key_env} и/или {cfg.base_url_env} в .env")
         elif not link.startswith("https://"):
-            add("Модель (OpenAI-совместимый API)", False, f"{cfg.base_url_env} должен начинаться с https://")
+            add(label, False, f"{cfg.base_url_env} должен начинаться с https://")
         else:
             ok, detail = probe(f"{link}/models", {"Authorization": f"Bearer {key}"})
-            add("Модель (OpenAI-совместимый API)", ok or "404" in detail, f"ключ и адрес заданы; {detail}")
+            add(label, ok or "404" in detail, f"ключ и адрес заданы; {detail}")
     if not sec_agent or "@" not in sec_agent:
         add("SEC EDGAR", False, "не задан SEC_USER_AGENT («Имя Фамилия email») в .env")
     else:

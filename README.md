@@ -22,11 +22,17 @@
 запрашивают только **цель**, а не контакты. Экспериментальный скрипт `scripts/fetch_linkedin.py`
 (неофициальный API, нарушает ToS LinkedIn) в пакет не входит.
 
-## Д32 «Надёжный агент»
+## Промышленный стандарт агента (2025–2026) и Д32
 
-Добавлен HTTP API (FastAPI) с состоянием в SQLite, отдельным подтверждением человеком,
-защитой границы действий от prompt injection и пятью офлайн eval-сценариями.
-**[Запуск, демонстрация атаки и критерии проверки → docs/D32.md](docs/D32.md)**.
+Агент обновлён до промышленной архитектуры **Harness + MCP + Checkpoints + 3-уровневая память + Evals**:
+- **Единый Harness** для FastAPI, CLI и Streamlit: жёсткие лимиты шагов, вызовов, токенов, времени и бюджета (₽), трассы `traces`, пошаговые SQLite-чекпойнты и возобновление (`POST /runs/{id}/resume`).
+- **Read-Only MCP-сервер** (`intro-paths mcp-server`, JSON-RPC 2.0 stdio) с инструментами `enrich_target`, `find_intro_paths` и гибридным **`web_search`** (`Tavily`/`Brave` → `DuckDuckGo+Wikipedia` → офлайн-снимки), изоляцией секретов и **PII Leak Guard** (запрет отправки имён приватных контактов в веб-поиск).
+- **Типовые роли и CRM-аутрич:** флагманская роль **`bd_founder`** (*BD / Founder Warm-Intro Copilot*, плюс пресеты `recruiter` и `job_seeker`), **Double Opt-In Outreach Kit** (просьба + пересылаемый абзац + фоллоу-ап + talking points), **Plan A / Plan B** и трекер аутрича (`/outreach`, `/roles`) с защитой контактов от выгорания (**Cooldown Guard**).
+- **Workflow-first оркестрация** (5 паттернов Anthropic): Router, Prompt Chaining, Parallel Reads, Read-Only субагент-аналитик + Handoff и Evaluator–Optimizer.
+- **Defense in Depth:** Правило двух (Meta), усиленная защита от EchoLeak/утечек, HITL (`/confirm` и `/runs/{id}/actions/{action_id}/decision`) и долгосрочная память в SQLite с защитой от отравления OWASP ASI06 (`/memory`, `save_preference`, `<historical-context priority="low">`).
+- **Регрессионные YAML-evals:** 12 сценариев в [evals/scenarios.yaml](evals/scenarios.yaml) с проверками Уровня 1 и Уровня 2 (`LLMJudge`): `python run_evals.py` или `intro-paths eval`.
+
+Подробности: **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)** и **[docs/D32.md](docs/D32.md)**.
 
 ## Быстрый старт
 
@@ -118,7 +124,7 @@ intro-paths ui            # http://localhost:8501; другой порт: --port
 | `intro-paths import` | разбирает экспорт LinkedIn (и `enrichment.csv`) в `network.json` |
 | `intro-paths enrich-target` | загружает данные цели: SEC EDGAR для компании, OpenAlex/Crossref для человека |
 | `intro-paths paths` | ищет и ранжирует пути к цели (`--json` для машинного вывода) |
-| `intro-paths synth` | генерирует демо-набор в `data/demo/` |
+| `intro-paths synth` | генерирует синтетику: `--profile demo` → `data/demo/`, `--profile ru` → `data/ru/` (дефолт), `--contacts N` для нагрузки |
 | `intro-paths agent` | запускает LLM-агента |
 
 ```bash
@@ -259,6 +265,49 @@ SEC EDGAR (Apple) и OpenAlex (Geoffrey Hinton): имена директоров
 
 Каждый контакт помечен сценарием в `data/demo/scenarios.json` (например `obvious_board_member`,
 `obvious_former_colleague`, `obvious_cold_colleague`, `obvious_name_only`).
+
+## RU-синтетика (набор по умолчанию)
+
+Русскоязычный синтетический набор `data/ru/` — **дефолт интерфейса и рабочего конфига агента**
+(`config/agent.toml`). Все люди и связи вымышлены; цели (`Волга-Банк`, `ТехноСфера`, `Мария Соколова`,
+`Глобекс Корпорация`) помечены `fictional=True` — онлайн-источники (SEC EDGAR / OpenAlex) к ним не
+обращаются, снимки EDGAR/OpenAlex не нужны.
+
+```bash
+intro-paths synth --profile ru                       # data/ru, 1500 контактов, seed=7
+intro-paths synth --profile ru --contacts 10000 --out-dir data/load   # нагрузочный набор (не коммитится)
+intro-paths paths --network data/ru/network.json --target data/ru/targets/volga.json
+```
+
+1500 вымышленных контактов, ~4000 сообщений, ~1100 приглашений. Формат тот же, что у `data/demo/`
+(экспорт `export/` + `linkedin_export_ru.zip`, `enrichment.csv`, `network.json`, цели в `targets/`,
+`scenarios.json`, `demo_scenarios.json`, `DISCLAIMER.md`). Генератор детерминирован: один `seed` и
+`contacts` дают побайтово одинаковые файлы (тест `test_synthetic_ru.py` сверяет с закоммиченным набором).
+
+**Реалистичная структура графа.** Сообщества моделируются как небольшие организации/вузы (≤25 человек)
+с предпочтительным присоединением и пересечением членства (триадическое замыкание, модель в духе
+Holme–Kim / Toivonen), откалиброванная под реальные графы близкой тематики из Stanford SNAP:
+com-DBLP (соавторство, кластеризация ≈0.63), ca-GrQc (коллаборации, ≈0.53), email-Eu-core (деловая
+переписка, 42 департамента-сообщества). Замер синтетики: кластеризация ≈0.57, средняя степень ≈21,
+одна гигантская компонента, средняя длина пути ≈3 (small-world), ~137 организаций вместо звезды из
+гигантских хабов. Выведенные связи контакт↔контакт (`colleague`/`classmate`) включены в UI по умолчанию
+для RU-набора; тест `test_graph_is_realistic_community_structure` фиксирует эти свойства.
+
+Набор содержит намеренные edge-кейсы из архитектурного аудита (`docs/audit-decomposition.html`, §4):
+тёзки (`obvious_homonym_corroborated` / `obvious_name_only`), транслитерационные двойники
+(`ru_translit_cyrillic` / `ru_translit_latin`), алиасы организаций (`ru_alias_legal_form` — «ПАО Волга-Банк»
+совпадает; `ru_alias_gap` — «Волгабанк» НЕ совпадает), холодные и устаревшие связи. Пробелы entity
+resolution проверяются тестами как текущее поведение — после починки матчинга их нужно перевернуть.
+
+| Цель | Тип | Ожидается |
+|---|---|---|
+| Волга-Банк | компания | Марина Коваленко 0.88 (офицер + работодатель); тёплый коллега выше холодного |
+| ТехноСфера | компания | Роман Мельников 0.90 (совет директоров); Анна Бродская 0.84 (бывший член) |
+| Мария Соколова | человек | Анна Орлова 0.80 (вуз + соавторство); Виктор Галеев 0.78 (коллега + соавтор) |
+| Глобекс Корпорация | компания | «Путей не найдено» |
+
+Демо-набор `data/demo/` (Apple/Hinton, английский) сохранён без изменений для скриптовых офлайн-сценариев
+агента и тестов, согласованных с публичными снимками SEC/OpenAlex.
 
 ## Структура проекта
 

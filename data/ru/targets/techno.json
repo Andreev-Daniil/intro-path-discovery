@@ -1,0 +1,25 @@
+{
+  "name": "ТехноСфера",
+  "kind": "company",
+  "affiliations": [
+    {
+      "kind": "position",
+      "name": "ТехноСфера",
+      "norm": "техносфера",
+      "start": "2011-01-01",
+      "end": null,
+      "role": ""
+    },
+    {
+      "kind": "board",
+      "name": "ТехноСфера",
+      "norm": "техносфера",
+      "start": "2011-01-01",
+      "end": null,
+      "role": ""
+    }
+  ],
+  "works": [],
+  "insiders": [],
+  "fictional": true
+}

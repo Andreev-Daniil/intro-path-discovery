@@ -5,6 +5,11 @@
 data/.fetched.json
 data/.cache/
 data/outbox/
+data/calendar/
+data/notes/
+data/ui_state/
+data/logs/
+data/load/
 data/live_*.json
 data/enrichment_live.csv
 __pycache__/
