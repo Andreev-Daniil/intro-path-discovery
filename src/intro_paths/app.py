@@ -162,8 +162,8 @@ def load_target_online(key: str, offline: bool):
         return snapshot, [f"Сеть отключена ({OFFLINE_ENV}): офлайн-снимок цели"]
     fresh = Target(name=snapshot.name, affiliations=list(snapshot.affiliations), kind=snapshot.kind)
     target, notes = enrich_online(fresh, DEMO_TICKERS.get(key), snapshot_dir=DEMO_TARGETS)
-    if target is fresh:  # онлайн ничего не дал и снимка нет — остаёмся на снимке демо-набора
-        target = snapshot
+    if target is fresh and not (target.insiders or target.works):
+        return snapshot, [*notes, "Используется встроенный снимок демо-набора"]
     return target, notes
 
 

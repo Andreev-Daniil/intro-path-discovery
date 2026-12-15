@@ -11,6 +11,8 @@ from streamlit.testing.v1 import AppTest  # noqa: E402
 
 from intro_paths import app  # noqa: E402
 from intro_paths.graph import build_graph  # noqa: E402
+from intro_paths.models import Insider, Work  # noqa: E402
+from intro_paths.sources.http import HttpError  # noqa: E402
 from intro_paths.store import load_network, load_target  # noqa: E402
 from intro_paths.ui_graph import render_graph_html  # noqa: E402
 
@@ -40,6 +42,34 @@ def test_switching_to_hinton_dataset():
     labels = [e.label for e in at.expander]
     assert labels and "Max Marlowe" in labels[0]  # Hinton: общие работодатели + тёплая связь
     assert any("Ilya Sutskever" in l for l in labels)
+
+
+@pytest.mark.parametrize(("key", "ticker", "data_field", "item"), [
+    ("apple", "AAPL", "insiders", Insider("Jane Doe", is_director=True)),
+    ("hinton", None, "works", Work("W-live", title="Live publication")),
+])
+def test_demo_uses_online_data_and_falls_back_when_source_fails(monkeypatch, key, ticker, data_field, item):
+    from intro_paths import online
+
+    def load_live(target, query, **kwargs):
+        assert query == ticker
+        getattr(target, data_field).append(item)
+        return {"source": "Test source", "found": True,
+                "insiders": len(target.insiders), "works": len(target.works)}
+
+    def unavailable(*args, **kwargs):
+        raise HttpError("Источник недоступен")
+
+    monkeypatch.setattr(online, "live_enrich", load_live)
+    target, notes = app.load_target_online.__wrapped__(key, False)
+    assert getattr(target, data_field) == [item]
+    assert any(note.startswith("Онлайн: Test source") for note in notes)
+
+    monkeypatch.setattr(online, "live_enrich", unavailable)
+    target, notes = app.load_target_online.__wrapped__(key, False)
+    snapshot = load_target(DEMO / "targets" / f"{key}.json")
+    assert getattr(target, data_field) == getattr(snapshot, data_field)
+    assert any(note.startswith("Запасной офлайн-снимок") for note in notes)
 
 
 def test_weight_slider_changes_ranking():
